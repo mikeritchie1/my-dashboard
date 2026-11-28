@@ -2,6 +2,30 @@
   "source": "https://api.rawg.io/api/games",
   "new_releases": [
     {
+      "title": "Cucumber",
+      "url": "https://rawg.io/games/cucumber-2",
+      "image": "https://media.rawg.io/media/screenshots/9d3/9d3a061ee3492bb6f58c636ca89d6fda.jpg",
+      "release_date": "2026-11-25",
+      "rating": "0.0",
+      "platforms": "PC"
+    },
+    {
+      "title": "The Inconvenience Store",
+      "url": "https://rawg.io/games/the-inconvenience-store-2",
+      "image": "https://media.rawg.io/media/screenshots/5a8/5a824cab8db6be27086107ebf05966f1.jpg",
+      "release_date": "2026-11-25",
+      "rating": "0.0",
+      "platforms": "PC"
+    },
+    {
+      "title": "Pheles Rebirth",
+      "url": "https://rawg.io/games/pheles-rebirth",
+      "image": "https://media.rawg.io/media/screenshots/31f/31fa01032b9122c4329089e126eac340.jpg",
+      "release_date": "2026-11-23",
+      "rating": "0.0",
+      "platforms": "PC"
+    },
+    {
       "title": "Deluge: Raintime",
       "url": "https://rawg.io/games/deluge-raintime",
       "image": "https://media.rawg.io/media/screenshots/00e/00e77639e3b8a2b81ec079f8a03b2564.jpg",
@@ -80,6 +104,14 @@
       "release_date": "2026-11-16",
       "rating": "0.0",
       "platforms": "PC, Linux"
+    },
+    {
+      "title": "Dave: Leg it",
+      "url": "https://rawg.io/games/dave-leg-it",
+      "image": "https://media.rawg.io/media/screenshots/6b7/6b7199ab346730c4e63039a15b71f589.jpg",
+      "release_date": "2026-11-16",
+      "rating": "0.0",
+      "platforms": "PC"
     },
     {
       "title": "ParkingWars",
@@ -365,38 +397,6 @@
       "title": "Ultima VI: The False Prophet (2026)",
       "url": "https://rawg.io/games/ultima-vi-the-false-prophet-2026",
       "image": "https://media.rawg.io/media/screenshots/2e8/2e82d3014a02e3d72587856519bb9780.jpg",
-      "release_date": "2026-11-05",
-      "rating": "0.0",
-      "platforms": "PC"
-    },
-    {
-      "title": "Ultima II: The Revenge of the Enchantress (2026)",
-      "url": "https://rawg.io/games/ultima-ii-the-revenge-of-the-enchantress-2026",
-      "image": "https://media.rawg.io/media/screenshots/daa/daaf2aab273438331e32ef0b5b74c22d.jpg",
-      "release_date": "2026-11-05",
-      "rating": "0.0",
-      "platforms": "PC"
-    },
-    {
-      "title": "DriveGear",
-      "url": "https://rawg.io/games/drivegear",
-      "image": "https://media.rawg.io/media/screenshots/a26/a26dddd37911a9915b61cf41d605e962.jpg",
-      "release_date": "2026-11-05",
-      "rating": "0.0",
-      "platforms": "PC"
-    },
-    {
-      "title": "Ultima V: Warriors of Destiny (2026)",
-      "url": "https://rawg.io/games/ultima-v-warriors-of-destiny-2026",
-      "image": "https://media.rawg.io/media/screenshots/200/200c107a3a20b68feb69b2d277aa34a4.jpg",
-      "release_date": "2026-11-05",
-      "rating": "0.0",
-      "platforms": "PC"
-    },
-    {
-      "title": "Ultima I: The First Age of Darkness (2026)",
-      "url": "https://rawg.io/games/ultima-i-the-first-age-of-darkness-2026",
-      "image": "https://media.rawg.io/media/screenshots/138/138b2435fed69acd3fb8d087dd83b5cc.jpg",
       "release_date": "2026-11-05",
       "rating": "0.0",
       "platforms": "PC"
