@@ -90,20 +90,20 @@
       "platforms": "PC, macOS"
     },
     {
-      "title": "Monkeys!\u00a1",
-      "url": "https://rawg.io/games/monkeys-2",
-      "image": "https://media.rawg.io/media/screenshots/ce6/ce6b0ef84184a9c097fb6365b6dbe96b.jpg",
-      "release_date": "2026-11-16",
-      "rating": "0.0",
-      "platforms": "PC"
-    },
-    {
       "title": "Beehive Simulator",
       "url": "https://rawg.io/games/beehive-simulator-2",
       "image": "https://media.rawg.io/media/screenshots/dfa/dfa25ac8b373dfc36900b0e484199f3e.jpg",
       "release_date": "2026-11-16",
       "rating": "0.0",
       "platforms": "PC, Linux"
+    },
+    {
+      "title": "Monkeys!\u00a1",
+      "url": "https://rawg.io/games/monkeys-2",
+      "image": "https://media.rawg.io/media/screenshots/ce6/ce6b0ef84184a9c097fb6365b6dbe96b.jpg",
+      "release_date": "2026-11-16",
+      "rating": "0.0",
+      "platforms": "PC"
     },
     {
       "title": "Dave: Leg it",
@@ -266,20 +266,20 @@
       "platforms": "PC"
     },
     {
-      "title": "Void Reaver",
-      "url": "https://rawg.io/games/void-reaver",
-      "image": "https://media.rawg.io/media/screenshots/b0c/b0c4d5c8d8d268860775c0dfd231e93a.jpg",
-      "release_date": "2026-11-10",
-      "rating": "0.0",
-      "platforms": "PC"
-    },
-    {
       "title": "Thieves and Gold",
       "url": "https://rawg.io/games/thieves-and-gold",
       "image": "https://media.rawg.io/media/screenshots/664/6641629fc80a06fddd7d67f5fb3b0f06.jpg",
       "release_date": "2026-11-10",
       "rating": "0.0",
       "platforms": "PC, macOS"
+    },
+    {
+      "title": "Void Reaver",
+      "url": "https://rawg.io/games/void-reaver",
+      "image": "https://media.rawg.io/media/screenshots/b0c/b0c4d5c8d8d268860775c0dfd231e93a.jpg",
+      "release_date": "2026-11-10",
+      "rating": "0.0",
+      "platforms": "PC"
     },
     {
       "title": "After the Wane",
@@ -370,6 +370,14 @@
       "platforms": "PC"
     },
     {
+      "title": "Ultima Underworld II",
+      "url": "https://rawg.io/games/ultima-underworld-ii",
+      "image": "https://media.rawg.io/media/screenshots/0e3/0e3d6514300d857cec6bad4d305ac01b.jpg",
+      "release_date": "2026-11-05",
+      "rating": "0.0",
+      "platforms": "PC"
+    },
+    {
       "title": "Ultima III: Exodus (2026)",
       "url": "https://rawg.io/games/ultima-iii-exodus-2026",
       "image": "https://media.rawg.io/media/screenshots/a25/a25113f56d19025de3fab0d002edc1c3.jpg",
@@ -384,14 +392,6 @@
       "release_date": "2026-11-05",
       "rating": "0.0",
       "platforms": ""
-    },
-    {
-      "title": "Ultima Underworld II",
-      "url": "https://rawg.io/games/ultima-underworld-ii",
-      "image": "https://media.rawg.io/media/screenshots/0e3/0e3d6514300d857cec6bad4d305ac01b.jpg",
-      "release_date": "2026-11-05",
-      "rating": "0.0",
-      "platforms": "PC"
     },
     {
       "title": "Ultima VI: The False Prophet (2026)",
