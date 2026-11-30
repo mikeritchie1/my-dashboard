@@ -7,10 +7,10 @@
         "--source",
         "bandsintown"
       ],
-      "duration_seconds": 0.343,
+      "duration_seconds": 0.297,
       "error": "Command failed with exit code 1",
       "item_count": 1,
-      "last_scraped_at": "2026-11-29T13:28:07.338201+00:00",
+      "last_scraped_at": "2026-11-30T15:33:08.328750+00:00",
       "module": "events",
       "source": "bandsintown",
       "status": "error"
@@ -22,9 +22,9 @@
         "--source",
         "google-calendar"
       ],
-      "duration_seconds": 0.432,
+      "duration_seconds": 0.46,
       "item_count": 4,
-      "last_scraped_at": "2026-11-29T13:28:36.725970+00:00",
+      "last_scraped_at": "2026-11-30T15:33:38.108163+00:00",
       "module": "events",
       "source": "google-calendar",
       "status": "ok"
@@ -34,12 +34,13 @@
         "/opt/hostedtoolcache/Python/3.13.18/x64/bin/python",
         "services/events/geocode_event_locations.py"
       ],
-      "duration_seconds": 159.737,
-      "item_count": 579,
-      "last_scraped_at": "2026-11-29T13:31:16.468055+00:00",
+      "duration_seconds": 130.469,
+      "error": "Command failed with exit code 1",
+      "item_count": 590,
+      "last_scraped_at": "2026-11-30T15:35:48.580953+00:00",
       "module": "events",
       "source": "geocode",
-      "status": "ok"
+      "status": "error"
     },
     "docs/data/events/places.json": {
       "command": [
@@ -48,9 +49,9 @@
         "--source",
         "specials"
       ],
-      "duration_seconds": 1.252,
+      "duration_seconds": 1.26,
       "item_count": 110,
-      "last_scraped_at": "2026-11-29T13:28:06.990340+00:00",
+      "last_scraped_at": "2026-11-30T15:33:08.027792+00:00",
       "module": "events",
       "source": "specials",
       "status": "ok"
@@ -62,9 +63,9 @@
         "--source",
         "quicket"
       ],
-      "duration_seconds": 26.268,
-      "item_count": 150,
-      "last_scraped_at": "2026-11-29T13:28:33.609208+00:00",
+      "duration_seconds": 26.667,
+      "item_count": 174,
+      "last_scraped_at": "2026-11-30T15:33:34.997894+00:00",
       "module": "events",
       "source": "quicket",
       "status": "ok"
@@ -76,9 +77,9 @@
         "--source",
         "specials"
       ],
-      "duration_seconds": 1.252,
+      "duration_seconds": 1.26,
       "item_count": 24,
-      "last_scraped_at": "2026-11-29T13:28:06.990340+00:00",
+      "last_scraped_at": "2026-11-30T15:33:08.027792+00:00",
       "module": "events",
       "source": "specials",
       "status": "ok"
@@ -90,9 +91,9 @@
         "--source",
         "webtickets"
       ],
-      "duration_seconds": 2.674,
+      "duration_seconds": 2.641,
       "item_count": 0,
-      "last_scraped_at": "2026-11-29T13:28:36.290640+00:00",
+      "last_scraped_at": "2026-11-30T15:33:37.645678+00:00",
       "module": "events",
       "source": "webtickets",
       "status": "ok"
@@ -104,9 +105,9 @@
         "services.common.scheduled_source_tasks",
         "rawg"
       ],
-      "duration_seconds": 2.871,
+      "duration_seconds": 5.613,
       "item_count": 394,
-      "last_scraped_at": "2026-11-29T13:32:19.955646+00:00",
+      "last_scraped_at": "2026-11-30T15:37:06.972929+00:00",
       "module": "media",
       "source": "rawg",
       "status": "ok"
@@ -121,9 +122,9 @@
         "--type",
         "all"
       ],
-      "duration_seconds": 9.256,
+      "duration_seconds": 8.288,
       "item_count": 5,
-      "last_scraped_at": "2026-11-29T13:32:02.003574+00:00",
+      "last_scraped_at": "2026-11-30T15:36:40.938028+00:00",
       "module": "media",
       "source": "games",
       "status": "ok"
@@ -137,9 +138,9 @@
         "--type",
         "all"
       ],
-      "duration_seconds": 0.25,
+      "duration_seconds": 0.236,
       "item_count": 10,
-      "last_scraped_at": "2026-11-29T13:32:02.259837+00:00",
+      "last_scraped_at": "2026-11-30T15:36:41.179120+00:00",
       "module": "media",
       "source": "reading",
       "status": "ok"
@@ -154,9 +155,9 @@
         "--type",
         "all"
       ],
-      "duration_seconds": 5.606,
+      "duration_seconds": 5.935,
       "item_count": 5,
-      "last_scraped_at": "2026-11-29T13:31:52.738641+00:00",
+      "last_scraped_at": "2026-11-30T15:36:32.642948+00:00",
       "module": "media",
       "source": "watchlist",
       "status": "ok"
@@ -168,9 +169,9 @@
         "services.common.scheduled_source_tasks",
         "tmdb"
       ],
-      "duration_seconds": 14.738,
+      "duration_seconds": 20.028,
       "item_count": 966,
-      "last_scraped_at": "2026-11-29T13:32:17.019227+00:00",
+      "last_scraped_at": "2026-11-30T15:37:01.297247+00:00",
       "module": "media",
       "source": "tmdb",
       "status": "ok"
@@ -182,9 +183,9 @@
         "services.common.scheduled_source_tasks",
         "f1-snapshot"
       ],
-      "duration_seconds": 16.577,
+      "duration_seconds": 20.208,
       "item_count": 81,
-      "last_scraped_at": "2026-11-29T13:31:47.121171+00:00",
+      "last_scraped_at": "2026-11-30T15:36:26.695257+00:00",
       "module": "news",
       "source": "f1-snapshot",
       "status": "ok"
@@ -239,9 +240,9 @@
         "--type",
         "all"
       ],
-      "duration_seconds": 0.25,
+      "duration_seconds": 0.236,
       "item_count": 1,
-      "last_scraped_at": "2026-11-29T13:32:02.259837+00:00",
+      "last_scraped_at": "2026-11-30T15:36:41.179120+00:00",
       "module": "media",
       "source": "reading",
       "status": "ok"
@@ -253,9 +254,9 @@
         "--source",
         "coming-soon"
       ],
-      "duration_seconds": 0.455,
-      "item_count": 5,
-      "last_scraped_at": "2026-11-29T13:27:30.268794+00:00",
+      "duration_seconds": 0.505,
+      "item_count": 4,
+      "last_scraped_at": "2026-11-30T15:32:38.612057+00:00",
       "module": "release-radar",
       "source": "coming-soon",
       "status": "ok"
@@ -267,9 +268,9 @@
         "--source",
         "galileo"
       ],
-      "duration_seconds": 17.619,
-      "item_count": 8,
-      "last_scraped_at": "2026-11-29T13:28:00.909169+00:00",
+      "duration_seconds": 16.984,
+      "item_count": 10,
+      "last_scraped_at": "2026-11-30T15:33:02.390649+00:00",
       "module": "release-radar",
       "source": "galileo",
       "status": "ok"
@@ -281,9 +282,9 @@
         "--source",
         "games"
       ],
-      "duration_seconds": 11.796,
+      "duration_seconds": 4.785,
       "item_count": 50,
-      "last_scraped_at": "2026-11-29T13:27:42.068122+00:00",
+      "last_scraped_at": "2026-11-30T15:32:43.455715+00:00",
       "module": "release-radar",
       "source": "games",
       "status": "ok"
@@ -295,9 +296,9 @@
         "--source",
         "imax"
       ],
-      "duration_seconds": 1.215,
+      "duration_seconds": 1.702,
       "item_count": 1,
-      "last_scraped_at": "2026-11-29T13:27:43.286982+00:00",
+      "last_scraped_at": "2026-11-30T15:32:45.167750+00:00",
       "module": "release-radar",
       "source": "imax",
       "status": "ok"
@@ -309,9 +310,9 @@
         "--source",
         "labia"
       ],
-      "duration_seconds": 4.822,
+      "duration_seconds": 4.371,
       "item_count": 0,
-      "last_scraped_at": "2026-11-29T13:28:05.735044+00:00",
+      "last_scraped_at": "2026-11-30T15:33:06.764683+00:00",
       "module": "release-radar",
       "source": "labia",
       "status": "ok"
@@ -323,9 +324,9 @@
         "--source",
         "pahe"
       ],
-      "duration_seconds": 1.242,
+      "duration_seconds": 2.107,
       "item_count": 50,
-      "last_scraped_at": "2026-11-29T13:27:29.810004+00:00",
+      "last_scraped_at": "2026-11-30T15:32:38.053475+00:00",
       "module": "release-radar",
       "source": "pahe",
       "status": "ok"
@@ -337,9 +338,9 @@
         "--limit",
         "12"
       ],
-      "duration_seconds": 0.113,
+      "duration_seconds": 0.49,
       "item_count": 103,
-      "last_scraped_at": "2026-11-29T13:32:20.409852+00:00",
+      "last_scraped_at": "2026-11-30T15:37:07.780481+00:00",
       "module": "youtube",
       "source": "almost-friday-tv",
       "status": "ok"
@@ -351,9 +352,9 @@
         "--limit",
         "12"
       ],
-      "duration_seconds": 0.107,
-      "item_count": 70,
-      "last_scraped_at": "2026-11-29T13:32:20.632534+00:00",
+      "duration_seconds": 0.101,
+      "item_count": 71,
+      "last_scraped_at": "2026-11-30T15:37:08.009191+00:00",
       "module": "youtube",
       "source": "gameranx-tv",
       "status": "ok"
@@ -367,9 +368,9 @@
         "--limit",
         "12"
       ],
-      "duration_seconds": 0.307,
+      "duration_seconds": 0.289,
       "item_count": 6,
-      "last_scraped_at": "2026-11-29T13:32:20.285417+00:00",
+      "last_scraped_at": "2026-11-30T15:37:07.281128+00:00",
       "module": "youtube",
       "source": "one-piece",
       "status": "ok"
@@ -381,9 +382,9 @@
         "--limit",
         "12"
       ],
-      "duration_seconds": 0.106,
+      "duration_seconds": 0.103,
       "item_count": 71,
-      "last_scraped_at": "2026-11-29T13:32:20.520968+00:00",
+      "last_scraped_at": "2026-11-30T15:37:07.904252+00:00",
       "module": "youtube",
       "source": "thats-a-bad-idea",
       "status": "ok"
@@ -397,17 +398,17 @@
         "--source",
         "bandsintown"
       ],
-      "duration_seconds": 0.343,
+      "duration_seconds": 0.297,
       "error": "Command failed with exit code 1",
-      "finished_at": "2026-11-29T13:28:07.338201+00:00",
+      "finished_at": "2026-11-30T15:33:08.328750+00:00",
       "item_count": 1,
-      "last_scraped_at": "2026-11-29T13:28:07.338201+00:00",
+      "last_scraped_at": "2026-11-30T15:33:08.328750+00:00",
       "module": "events",
       "outputs": [
         "docs/data/events/bandsintown_events.json"
       ],
       "source": "bandsintown",
-      "started_at": "2026-11-29T13:28:06.995536+00:00",
+      "started_at": "2026-11-30T15:33:08.031860+00:00",
       "status": "error"
     },
     "events/geocode": {
@@ -415,8 +416,9 @@
         "/opt/hostedtoolcache/Python/3.13.18/x64/bin/python",
         "services/events/geocode_event_locations.py"
       ],
-      "duration_seconds": 159.737,
-      "finished_at": "2026-11-29T13:31:16.468055+00:00",
+      "duration_seconds": 130.469,
+      "error": "Command failed with exit code 1",
+      "finished_at": "2026-11-30T15:35:48.580953+00:00",
       "history": [
         {
           "added": 5,
@@ -446,15 +448,15 @@
           "started_at": "2026-11-29T13:28:36.730844+00:00"
         }
       ],
-      "item_count": 579,
-      "last_scraped_at": "2026-11-29T13:31:16.468055+00:00",
+      "item_count": 590,
+      "last_scraped_at": "2026-11-30T15:35:48.580953+00:00",
       "module": "events",
       "outputs": [
         "docs/data/events/locations.json"
       ],
       "source": "geocode",
-      "started_at": "2026-11-29T13:28:36.730844+00:00",
-      "status": "ok"
+      "started_at": "2026-11-30T15:33:38.112297+00:00",
+      "status": "error"
     },
     "events/google-calendar": {
       "command": [
@@ -463,18 +465,9 @@
         "--source",
         "google-calendar"
       ],
-      "duration_seconds": 0.432,
-      "finished_at": "2026-11-29T13:28:36.725970+00:00",
+      "duration_seconds": 0.46,
+      "finished_at": "2026-11-30T15:33:38.108163+00:00",
       "history": [
-        {
-          "added": 0,
-          "duration_seconds": 0.454,
-          "finished_at": "2026-11-27T13:56:18.421040+00:00",
-          "item_count": 4,
-          "removed": 0,
-          "scraped_at": "2026-11-27T13:56:18.421040+00:00",
-          "started_at": "2026-11-27T13:56:17.967385+00:00"
-        },
         {
           "added": 0,
           "duration_seconds": 0.386,
@@ -492,16 +485,25 @@
           "removed": 0,
           "scraped_at": "2026-11-29T13:28:36.725970+00:00",
           "started_at": "2026-11-29T13:28:36.294072+00:00"
+        },
+        {
+          "added": 0,
+          "duration_seconds": 0.46,
+          "finished_at": "2026-11-30T15:33:38.108163+00:00",
+          "item_count": 4,
+          "removed": 0,
+          "scraped_at": "2026-11-30T15:33:38.108163+00:00",
+          "started_at": "2026-11-30T15:33:37.648630+00:00"
         }
       ],
       "item_count": 4,
-      "last_scraped_at": "2026-11-29T13:28:36.725970+00:00",
+      "last_scraped_at": "2026-11-30T15:33:38.108163+00:00",
       "module": "events",
       "outputs": [
         "docs/data/events/google_calendar_events.json"
       ],
       "source": "google-calendar",
-      "started_at": "2026-11-29T13:28:36.294072+00:00",
+      "started_at": "2026-11-30T15:33:37.648630+00:00",
       "status": "ok"
     },
     "events/quicket": {
@@ -511,18 +513,9 @@
         "--source",
         "quicket"
       ],
-      "duration_seconds": 26.268,
-      "finished_at": "2026-11-29T13:28:33.609208+00:00",
+      "duration_seconds": 26.667,
+      "finished_at": "2026-11-30T15:33:34.997894+00:00",
       "history": [
-        {
-          "added": 14,
-          "duration_seconds": 27.305,
-          "finished_at": "2026-11-27T13:56:15.363010+00:00",
-          "item_count": 148,
-          "removed": 26,
-          "scraped_at": "2026-11-27T13:56:15.363010+00:00",
-          "started_at": "2026-11-27T13:55:48.057892+00:00"
-        },
         {
           "added": 42,
           "duration_seconds": 26.824,
@@ -540,16 +533,25 @@
           "removed": 46,
           "scraped_at": "2026-11-29T13:28:33.609208+00:00",
           "started_at": "2026-11-29T13:28:07.341002+00:00"
+        },
+        {
+          "added": 37,
+          "duration_seconds": 26.667,
+          "finished_at": "2026-11-30T15:33:34.997894+00:00",
+          "item_count": 174,
+          "removed": 13,
+          "scraped_at": "2026-11-30T15:33:34.997894+00:00",
+          "started_at": "2026-11-30T15:33:08.331260+00:00"
         }
       ],
-      "item_count": 150,
-      "last_scraped_at": "2026-11-29T13:28:33.609208+00:00",
+      "item_count": 174,
+      "last_scraped_at": "2026-11-30T15:33:34.997894+00:00",
       "module": "events",
       "outputs": [
         "docs/data/events/quicket_events.json"
       ],
       "source": "quicket",
-      "started_at": "2026-11-29T13:28:07.341002+00:00",
+      "started_at": "2026-11-30T15:33:08.331260+00:00",
       "status": "ok"
     },
     "events/specials": {
@@ -559,18 +561,9 @@
         "--source",
         "specials"
       ],
-      "duration_seconds": 1.252,
-      "finished_at": "2026-11-29T13:28:06.990340+00:00",
+      "duration_seconds": 1.26,
+      "finished_at": "2026-11-30T15:33:08.027792+00:00",
       "history": [
-        {
-          "added": 0,
-          "duration_seconds": 1.197,
-          "finished_at": "2026-11-27T13:55:47.795053+00:00",
-          "item_count": 121,
-          "removed": 0,
-          "scraped_at": "2026-11-27T13:55:47.795053+00:00",
-          "started_at": "2026-11-27T13:55:46.597595+00:00"
-        },
         {
           "added": 0,
           "duration_seconds": 1.214,
@@ -588,17 +581,26 @@
           "removed": 0,
           "scraped_at": "2026-11-29T13:28:06.990340+00:00",
           "started_at": "2026-11-29T13:28:05.738762+00:00"
+        },
+        {
+          "added": 0,
+          "duration_seconds": 1.26,
+          "finished_at": "2026-11-30T15:33:08.027792+00:00",
+          "item_count": 121,
+          "removed": 0,
+          "scraped_at": "2026-11-30T15:33:08.027792+00:00",
+          "started_at": "2026-11-30T15:33:06.767815+00:00"
         }
       ],
       "item_count": 121,
-      "last_scraped_at": "2026-11-29T13:28:06.990340+00:00",
+      "last_scraped_at": "2026-11-30T15:33:08.027792+00:00",
       "module": "events",
       "outputs": [
         "docs/data/events/specials.json",
         "docs/data/events/places.json"
       ],
       "source": "specials",
-      "started_at": "2026-11-29T13:28:05.738762+00:00",
+      "started_at": "2026-11-30T15:33:06.767815+00:00",
       "status": "ok"
     },
     "events/webtickets": {
@@ -608,18 +610,9 @@
         "--source",
         "webtickets"
       ],
-      "duration_seconds": 2.674,
-      "finished_at": "2026-11-29T13:28:36.290640+00:00",
+      "duration_seconds": 2.641,
+      "finished_at": "2026-11-30T15:33:37.645678+00:00",
       "history": [
-        {
-          "added": 0,
-          "duration_seconds": 2.594,
-          "finished_at": "2026-11-27T13:56:17.964088+00:00",
-          "item_count": 0,
-          "removed": 0,
-          "scraped_at": "2026-11-27T13:56:17.964088+00:00",
-          "started_at": "2026-11-27T13:56:15.369986+00:00"
-        },
         {
           "added": 0,
           "duration_seconds": 2.497,
@@ -637,16 +630,25 @@
           "removed": 0,
           "scraped_at": "2026-11-29T13:28:36.290640+00:00",
           "started_at": "2026-11-29T13:28:33.616468+00:00"
+        },
+        {
+          "added": 0,
+          "duration_seconds": 2.641,
+          "finished_at": "2026-11-30T15:33:37.645678+00:00",
+          "item_count": 0,
+          "removed": 0,
+          "scraped_at": "2026-11-30T15:33:37.645678+00:00",
+          "started_at": "2026-11-30T15:33:35.004376+00:00"
         }
       ],
       "item_count": 0,
-      "last_scraped_at": "2026-11-29T13:28:36.290640+00:00",
+      "last_scraped_at": "2026-11-30T15:33:37.645678+00:00",
       "module": "events",
       "outputs": [
         "docs/data/events/webtickets_wc_events.json"
       ],
       "source": "webtickets",
-      "started_at": "2026-11-29T13:28:33.616468+00:00",
+      "started_at": "2026-11-30T15:33:35.004376+00:00",
       "status": "ok"
     },
     "media/games": {
@@ -659,18 +661,9 @@
         "--type",
         "all"
       ],
-      "duration_seconds": 9.256,
-      "finished_at": "2026-11-29T13:32:02.003574+00:00",
+      "duration_seconds": 8.288,
+      "finished_at": "2026-11-30T15:36:40.938028+00:00",
       "history": [
-        {
-          "added": 0,
-          "duration_seconds": 9.333,
-          "finished_at": "2026-11-27T13:59:21.161633+00:00",
-          "item_count": 368,
-          "removed": 0,
-          "scraped_at": "2026-11-27T13:59:21.161633+00:00",
-          "started_at": "2026-11-27T13:59:11.829031+00:00"
-        },
         {
           "added": 0,
           "duration_seconds": 7.022,
@@ -688,16 +681,25 @@
           "removed": 0,
           "scraped_at": "2026-11-29T13:32:02.003574+00:00",
           "started_at": "2026-11-29T13:31:52.747600+00:00"
+        },
+        {
+          "added": 0,
+          "duration_seconds": 8.288,
+          "finished_at": "2026-11-30T15:36:40.938028+00:00",
+          "item_count": 368,
+          "removed": 0,
+          "scraped_at": "2026-11-30T15:36:40.938028+00:00",
+          "started_at": "2026-11-30T15:36:32.650121+00:00"
         }
       ],
       "item_count": 368,
-      "last_scraped_at": "2026-11-29T13:32:02.003574+00:00",
+      "last_scraped_at": "2026-11-30T15:36:40.938028+00:00",
       "module": "media",
       "outputs": [
         "docs/data/media/gameslist.json"
       ],
       "source": "games",
-      "started_at": "2026-11-29T13:31:52.747600+00:00",
+      "started_at": "2026-11-30T15:36:32.650121+00:00",
       "status": "ok"
     },
     "media/rawg": {
@@ -707,18 +709,9 @@
         "services.common.scheduled_source_tasks",
         "rawg"
       ],
-      "duration_seconds": 2.871,
-      "finished_at": "2026-11-29T13:32:19.955646+00:00",
+      "duration_seconds": 5.613,
+      "finished_at": "2026-11-30T15:37:06.972929+00:00",
       "history": [
-        {
-          "added": 0,
-          "duration_seconds": 2.772,
-          "finished_at": "2026-11-27T13:59:38.971717+00:00",
-          "item_count": 394,
-          "removed": 0,
-          "scraped_at": "2026-11-27T13:59:38.971717+00:00",
-          "started_at": "2026-11-27T13:59:36.199783+00:00"
-        },
         {
           "added": 0,
           "duration_seconds": 2.166,
@@ -736,16 +729,25 @@
           "removed": 0,
           "scraped_at": "2026-11-29T13:32:19.955646+00:00",
           "started_at": "2026-11-29T13:32:17.085000+00:00"
+        },
+        {
+          "added": 0,
+          "duration_seconds": 5.613,
+          "finished_at": "2026-11-30T15:37:06.972929+00:00",
+          "item_count": 394,
+          "removed": 0,
+          "scraped_at": "2026-11-30T15:37:06.972929+00:00",
+          "started_at": "2026-11-30T15:37:01.359994+00:00"
         }
       ],
       "item_count": 394,
-      "last_scraped_at": "2026-11-29T13:32:19.955646+00:00",
+      "last_scraped_at": "2026-11-30T15:37:06.972929+00:00",
       "module": "media",
       "outputs": [
         "docs/data/media/games_details.json"
       ],
       "source": "rawg",
-      "started_at": "2026-11-29T13:32:17.085000+00:00",
+      "started_at": "2026-11-30T15:37:01.359994+00:00",
       "status": "ok"
     },
     "media/reading": {
@@ -757,18 +759,9 @@
         "--type",
         "all"
       ],
-      "duration_seconds": 0.25,
-      "finished_at": "2026-11-29T13:32:02.259837+00:00",
+      "duration_seconds": 0.236,
+      "finished_at": "2026-11-30T15:36:41.179120+00:00",
       "history": [
-        {
-          "added": 0,
-          "duration_seconds": 0.229,
-          "finished_at": "2026-11-27T13:59:21.397009+00:00",
-          "item_count": 20,
-          "removed": 0,
-          "scraped_at": "2026-11-27T13:59:21.397009+00:00",
-          "started_at": "2026-11-27T13:59:21.167517+00:00"
-        },
         {
           "added": 0,
           "duration_seconds": 0.461,
@@ -786,17 +779,26 @@
           "removed": 0,
           "scraped_at": "2026-11-29T13:32:02.259837+00:00",
           "started_at": "2026-11-29T13:32:02.009806+00:00"
+        },
+        {
+          "added": 0,
+          "duration_seconds": 0.236,
+          "finished_at": "2026-11-30T15:36:41.179120+00:00",
+          "item_count": 20,
+          "removed": 0,
+          "scraped_at": "2026-11-30T15:36:41.179120+00:00",
+          "started_at": "2026-11-30T15:36:40.943223+00:00"
         }
       ],
       "item_count": 20,
-      "last_scraped_at": "2026-11-29T13:32:02.259837+00:00",
+      "last_scraped_at": "2026-11-30T15:36:41.179120+00:00",
       "module": "media",
       "outputs": [
         "docs/data/reading_list.json",
         "docs/data/media/reading_details.json"
       ],
       "source": "reading",
-      "started_at": "2026-11-29T13:32:02.009806+00:00",
+      "started_at": "2026-11-30T15:36:40.943223+00:00",
       "status": "ok"
     },
     "media/tmdb": {
@@ -806,18 +808,9 @@
         "services.common.scheduled_source_tasks",
         "tmdb"
       ],
-      "duration_seconds": 14.738,
-      "finished_at": "2026-11-29T13:32:17.019227+00:00",
+      "duration_seconds": 20.028,
+      "finished_at": "2026-11-30T15:37:01.297247+00:00",
       "history": [
-        {
-          "added": 0,
-          "duration_seconds": 14.721,
-          "finished_at": "2026-11-27T13:59:36.137864+00:00",
-          "item_count": 966,
-          "removed": 0,
-          "scraped_at": "2026-11-27T13:59:36.137864+00:00",
-          "started_at": "2026-11-27T13:59:21.416472+00:00"
-        },
         {
           "added": 0,
           "duration_seconds": 12.665,
@@ -835,16 +828,25 @@
           "removed": 0,
           "scraped_at": "2026-11-29T13:32:17.019227+00:00",
           "started_at": "2026-11-29T13:32:02.281428+00:00"
+        },
+        {
+          "added": 0,
+          "duration_seconds": 20.028,
+          "finished_at": "2026-11-30T15:37:01.297247+00:00",
+          "item_count": 966,
+          "removed": 0,
+          "scraped_at": "2026-11-30T15:37:01.297247+00:00",
+          "started_at": "2026-11-30T15:36:41.269044+00:00"
         }
       ],
       "item_count": 966,
-      "last_scraped_at": "2026-11-29T13:32:17.019227+00:00",
+      "last_scraped_at": "2026-11-30T15:37:01.297247+00:00",
       "module": "media",
       "outputs": [
         "docs/data/media/watchlist_movie_details.json"
       ],
       "source": "tmdb",
-      "started_at": "2026-11-29T13:32:02.281428+00:00",
+      "started_at": "2026-11-30T15:36:41.269044+00:00",
       "status": "ok"
     },
     "media/watchlist": {
@@ -857,18 +859,9 @@
         "--type",
         "all"
       ],
-      "duration_seconds": 5.606,
-      "finished_at": "2026-11-29T13:31:52.738641+00:00",
+      "duration_seconds": 5.935,
+      "finished_at": "2026-11-30T15:36:32.642948+00:00",
       "history": [
-        {
-          "added": 0,
-          "duration_seconds": 6.04,
-          "finished_at": "2026-11-27T13:59:11.820288+00:00",
-          "item_count": 703,
-          "removed": 0,
-          "scraped_at": "2026-11-27T13:59:11.820288+00:00",
-          "started_at": "2026-11-27T13:59:05.780021+00:00"
-        },
         {
           "added": 0,
           "duration_seconds": 7.768,
@@ -886,16 +879,25 @@
           "removed": 0,
           "scraped_at": "2026-11-29T13:31:52.738641+00:00",
           "started_at": "2026-11-29T13:31:47.132850+00:00"
+        },
+        {
+          "added": 0,
+          "duration_seconds": 5.935,
+          "finished_at": "2026-11-30T15:36:32.642948+00:00",
+          "item_count": 703,
+          "removed": 0,
+          "scraped_at": "2026-11-30T15:36:32.642948+00:00",
+          "started_at": "2026-11-30T15:36:26.708153+00:00"
         }
       ],
       "item_count": 703,
-      "last_scraped_at": "2026-11-29T13:31:52.738641+00:00",
+      "last_scraped_at": "2026-11-30T15:36:32.642948+00:00",
       "module": "media",
       "outputs": [
         "docs/data/media/watchlist.json"
       ],
       "source": "watchlist",
-      "started_at": "2026-11-29T13:31:47.132850+00:00",
+      "started_at": "2026-11-30T15:36:26.708153+00:00",
       "status": "ok"
     },
     "news/f1-snapshot": {
@@ -905,18 +907,9 @@
         "services.common.scheduled_source_tasks",
         "f1-snapshot"
       ],
-      "duration_seconds": 16.577,
-      "finished_at": "2026-11-29T13:31:47.121171+00:00",
+      "duration_seconds": 20.208,
+      "finished_at": "2026-11-30T15:36:26.695257+00:00",
       "history": [
-        {
-          "added": 0,
-          "duration_seconds": 15.399,
-          "finished_at": "2026-11-26T14:00:20.502213+00:00",
-          "item_count": 1,
-          "removed": 0,
-          "scraped_at": "2026-11-26T14:00:20.502213+00:00",
-          "started_at": "2026-11-26T14:00:05.103035+00:00"
-        },
         {
           "added": 0,
           "duration_seconds": 18.521,
@@ -934,16 +927,25 @@
           "removed": 0,
           "scraped_at": "2026-11-29T13:31:47.121171+00:00",
           "started_at": "2026-11-29T13:31:30.544157+00:00"
+        },
+        {
+          "added": 0,
+          "duration_seconds": 20.208,
+          "finished_at": "2026-11-30T15:36:26.695257+00:00",
+          "item_count": 1,
+          "removed": 0,
+          "scraped_at": "2026-11-30T15:36:26.695257+00:00",
+          "started_at": "2026-11-30T15:36:06.486951+00:00"
         }
       ],
       "item_count": 1,
-      "last_scraped_at": "2026-11-29T13:31:47.121171+00:00",
+      "last_scraped_at": "2026-11-30T15:36:26.695257+00:00",
       "module": "news",
       "outputs": [
         "docs/data/news/news.json"
       ],
       "source": "f1-snapshot",
-      "started_at": "2026-11-29T13:31:30.544157+00:00",
+      "started_at": "2026-11-30T15:36:06.486951+00:00",
       "status": "ok"
     },
     "news/local-file": {
@@ -953,18 +955,9 @@
         "--source",
         "local-file"
       ],
-      "duration_seconds": 0.09,
-      "finished_at": "2026-11-29T13:31:30.528390+00:00",
+      "duration_seconds": 0.078,
+      "finished_at": "2026-11-30T15:36:06.472766+00:00",
       "history": [
-        {
-          "added": 0,
-          "duration_seconds": 0.089,
-          "finished_at": "2026-11-27T13:58:47.231897+00:00",
-          "item_count": 81,
-          "removed": 0,
-          "scraped_at": "2026-11-27T13:58:47.231897+00:00",
-          "started_at": "2026-11-27T13:58:47.143371+00:00"
-        },
         {
           "added": 0,
           "duration_seconds": 0.067,
@@ -982,16 +975,25 @@
           "removed": 0,
           "scraped_at": "2026-11-29T13:31:30.528390+00:00",
           "started_at": "2026-11-29T13:31:30.438211+00:00"
+        },
+        {
+          "added": 0,
+          "duration_seconds": 0.078,
+          "finished_at": "2026-11-30T15:36:06.472766+00:00",
+          "item_count": 81,
+          "removed": 0,
+          "scraped_at": "2026-11-30T15:36:06.472766+00:00",
+          "started_at": "2026-11-30T15:36:06.395231+00:00"
         }
       ],
       "item_count": 81,
-      "last_scraped_at": "2026-11-29T13:31:30.528390+00:00",
+      "last_scraped_at": "2026-11-30T15:36:06.472766+00:00",
       "module": "news",
       "outputs": [
         "docs/data/news/news.json"
       ],
       "source": "local-file",
-      "started_at": "2026-11-29T13:31:30.438211+00:00",
+      "started_at": "2026-11-30T15:36:06.395231+00:00",
       "status": "ok"
     },
     "news/rss": {
@@ -1002,18 +1004,9 @@
         "rss",
         "--skip-f1"
       ],
-      "duration_seconds": 13.945,
-      "finished_at": "2026-11-29T13:31:30.423457+00:00",
+      "duration_seconds": 17.796,
+      "finished_at": "2026-11-30T15:36:06.381352+00:00",
       "history": [
-        {
-          "added": 70,
-          "duration_seconds": 16.492,
-          "finished_at": "2026-11-27T13:58:47.130782+00:00",
-          "item_count": 80,
-          "removed": 60,
-          "scraped_at": "2026-11-27T13:58:47.130782+00:00",
-          "started_at": "2026-11-27T13:58:30.638549+00:00"
-        },
         {
           "added": 61,
           "duration_seconds": 14.582,
@@ -1031,16 +1024,25 @@
           "removed": 60,
           "scraped_at": "2026-11-29T13:31:30.423457+00:00",
           "started_at": "2026-11-29T13:31:16.478004+00:00"
+        },
+        {
+          "added": 62,
+          "duration_seconds": 17.796,
+          "finished_at": "2026-11-30T15:36:06.381352+00:00",
+          "item_count": 80,
+          "removed": 62,
+          "scraped_at": "2026-11-30T15:36:06.381352+00:00",
+          "started_at": "2026-11-30T15:35:48.585493+00:00"
         }
       ],
       "item_count": 80,
-      "last_scraped_at": "2026-11-29T13:31:30.423457+00:00",
+      "last_scraped_at": "2026-11-30T15:36:06.381352+00:00",
       "module": "news",
       "outputs": [
         "docs/data/news/news.json"
       ],
       "source": "rss",
-      "started_at": "2026-11-29T13:31:16.478004+00:00",
+      "started_at": "2026-11-30T15:35:48.585493+00:00",
       "status": "ok"
     },
     "one-piece/all": {
@@ -1423,18 +1425,9 @@
         "--source",
         "coming-soon"
       ],
-      "duration_seconds": 0.455,
-      "finished_at": "2026-11-29T13:27:30.268794+00:00",
+      "duration_seconds": 0.505,
+      "finished_at": "2026-11-30T15:32:38.612057+00:00",
       "history": [
-        {
-          "added": 0,
-          "duration_seconds": 0.486,
-          "finished_at": "2026-11-27T13:55:19.870744+00:00",
-          "item_count": 8,
-          "removed": 0,
-          "scraped_at": "2026-11-27T13:55:19.870744+00:00",
-          "started_at": "2026-11-27T13:55:19.384380+00:00"
-        },
         {
           "added": 0,
           "duration_seconds": 0.44,
@@ -1452,16 +1445,25 @@
           "removed": 0,
           "scraped_at": "2026-11-29T13:27:30.268794+00:00",
           "started_at": "2026-11-29T13:27:29.814150+00:00"
+        },
+        {
+          "added": 0,
+          "duration_seconds": 0.505,
+          "finished_at": "2026-11-30T15:32:38.612057+00:00",
+          "item_count": 4,
+          "removed": 1,
+          "scraped_at": "2026-11-30T15:32:38.612057+00:00",
+          "started_at": "2026-11-30T15:32:38.106639+00:00"
         }
       ],
-      "item_count": 5,
-      "last_scraped_at": "2026-11-29T13:27:30.268794+00:00",
+      "item_count": 4,
+      "last_scraped_at": "2026-11-30T15:32:38.612057+00:00",
       "module": "release-radar",
       "outputs": [
         "docs/data/release_radar/coming_soon.json"
       ],
       "source": "coming-soon",
-      "started_at": "2026-11-29T13:27:29.814150+00:00",
+      "started_at": "2026-11-30T15:32:38.106639+00:00",
       "status": "ok"
     },
     "release-radar/galileo": {
@@ -1471,18 +1473,9 @@
         "--source",
         "galileo"
       ],
-      "duration_seconds": 17.619,
-      "finished_at": "2026-11-29T13:28:00.909169+00:00",
+      "duration_seconds": 16.984,
+      "finished_at": "2026-11-30T15:33:02.390649+00:00",
       "history": [
-        {
-          "added": 1,
-          "duration_seconds": 17.031,
-          "finished_at": "2026-11-27T13:55:42.670779+00:00",
-          "item_count": 10,
-          "removed": 1,
-          "scraped_at": "2026-11-27T13:55:42.670779+00:00",
-          "started_at": "2026-11-27T13:55:25.640046+00:00"
-        },
         {
           "added": 0,
           "duration_seconds": 14.736,
@@ -1500,16 +1493,25 @@
           "removed": 1,
           "scraped_at": "2026-11-29T13:28:00.909169+00:00",
           "started_at": "2026-11-29T13:27:43.290415+00:00"
+        },
+        {
+          "added": 2,
+          "duration_seconds": 16.984,
+          "finished_at": "2026-11-30T15:33:02.390649+00:00",
+          "item_count": 10,
+          "removed": 0,
+          "scraped_at": "2026-11-30T15:33:02.390649+00:00",
+          "started_at": "2026-11-30T15:32:45.406852+00:00"
         }
       ],
-      "item_count": 8,
-      "last_scraped_at": "2026-11-29T13:28:00.909169+00:00",
+      "item_count": 10,
+      "last_scraped_at": "2026-11-30T15:33:02.390649+00:00",
       "module": "release-radar",
       "outputs": [
         "docs/data/release_radar/galileo_movies.json"
       ],
       "source": "galileo",
-      "started_at": "2026-11-29T13:27:43.290415+00:00",
+      "started_at": "2026-11-30T15:32:45.406852+00:00",
       "status": "ok"
     },
     "release-radar/games": {
@@ -1519,18 +1521,9 @@
         "--source",
         "games"
       ],
-      "duration_seconds": 11.796,
-      "finished_at": "2026-11-29T13:27:42.068122+00:00",
+      "duration_seconds": 4.785,
+      "finished_at": "2026-11-30T15:32:43.455715+00:00",
       "history": [
-        {
-          "added": 0,
-          "duration_seconds": 2.984,
-          "finished_at": "2026-11-27T13:55:22.857909+00:00",
-          "item_count": 50,
-          "removed": 0,
-          "scraped_at": "2026-11-27T13:55:22.857909+00:00",
-          "started_at": "2026-11-27T13:55:19.873998+00:00"
-        },
         {
           "added": 4,
           "duration_seconds": 6.276,
@@ -1548,16 +1541,25 @@
           "removed": 0,
           "scraped_at": "2026-11-29T13:27:42.068122+00:00",
           "started_at": "2026-11-29T13:27:30.272195+00:00"
+        },
+        {
+          "added": 0,
+          "duration_seconds": 4.785,
+          "finished_at": "2026-11-30T15:32:43.455715+00:00",
+          "item_count": 50,
+          "removed": 0,
+          "scraped_at": "2026-11-30T15:32:43.455715+00:00",
+          "started_at": "2026-11-30T15:32:38.670331+00:00"
         }
       ],
       "item_count": 50,
-      "last_scraped_at": "2026-11-29T13:27:42.068122+00:00",
+      "last_scraped_at": "2026-11-30T15:32:43.455715+00:00",
       "module": "release-radar",
       "outputs": [
         "docs/data/release_radar/game_releases.json"
       ],
       "source": "games",
-      "started_at": "2026-11-29T13:27:30.272195+00:00",
+      "started_at": "2026-11-30T15:32:38.670331+00:00",
       "status": "ok"
     },
     "release-radar/imax": {
@@ -1567,18 +1569,9 @@
         "--source",
         "imax"
       ],
-      "duration_seconds": 1.215,
-      "finished_at": "2026-11-29T13:27:43.286982+00:00",
+      "duration_seconds": 1.702,
+      "finished_at": "2026-11-30T15:32:45.167750+00:00",
       "history": [
-        {
-          "added": 0,
-          "duration_seconds": 1.366,
-          "finished_at": "2026-11-26T13:56:35.642675+00:00",
-          "item_count": 1,
-          "removed": 0,
-          "scraped_at": "2026-11-26T13:56:35.642675+00:00",
-          "started_at": "2026-11-26T13:56:34.276289+00:00"
-        },
         {
           "added": 1,
           "duration_seconds": 2.775,
@@ -1596,16 +1589,25 @@
           "removed": 0,
           "scraped_at": "2026-11-29T13:27:43.286982+00:00",
           "started_at": "2026-11-29T13:27:42.071885+00:00"
+        },
+        {
+          "added": 0,
+          "duration_seconds": 1.702,
+          "finished_at": "2026-11-30T15:32:45.167750+00:00",
+          "item_count": 1,
+          "removed": 0,
+          "scraped_at": "2026-11-30T15:32:45.167750+00:00",
+          "started_at": "2026-11-30T15:32:43.465584+00:00"
         }
       ],
       "item_count": 1,
-      "last_scraped_at": "2026-11-29T13:27:43.286982+00:00",
+      "last_scraped_at": "2026-11-30T15:32:45.167750+00:00",
       "module": "release-radar",
       "outputs": [
         "docs/data/release_radar/imax_waterfront.json"
       ],
       "source": "imax",
-      "started_at": "2026-11-29T13:27:42.071885+00:00",
+      "started_at": "2026-11-30T15:32:43.465584+00:00",
       "status": "ok"
     },
     "release-radar/labia": {
@@ -1615,18 +1617,9 @@
         "--source",
         "labia"
       ],
-      "duration_seconds": 4.822,
-      "finished_at": "2026-11-29T13:28:05.735044+00:00",
+      "duration_seconds": 4.371,
+      "finished_at": "2026-11-30T15:33:06.764683+00:00",
       "history": [
-        {
-          "added": 0,
-          "duration_seconds": 3.92,
-          "finished_at": "2026-11-27T13:55:46.594064+00:00",
-          "item_count": 0,
-          "removed": 0,
-          "scraped_at": "2026-11-27T13:55:46.594064+00:00",
-          "started_at": "2026-11-27T13:55:42.674218+00:00"
-        },
         {
           "added": 0,
           "duration_seconds": 4.13,
@@ -1644,16 +1637,25 @@
           "removed": 0,
           "scraped_at": "2026-11-29T13:28:05.735044+00:00",
           "started_at": "2026-11-29T13:28:00.912729+00:00"
+        },
+        {
+          "added": 0,
+          "duration_seconds": 4.371,
+          "finished_at": "2026-11-30T15:33:06.764683+00:00",
+          "item_count": 0,
+          "removed": 0,
+          "scraped_at": "2026-11-30T15:33:06.764683+00:00",
+          "started_at": "2026-11-30T15:33:02.393673+00:00"
         }
       ],
       "item_count": 0,
-      "last_scraped_at": "2026-11-29T13:28:05.735044+00:00",
+      "last_scraped_at": "2026-11-30T15:33:06.764683+00:00",
       "module": "release-radar",
       "outputs": [
         "docs/data/release_radar/labia_showtimes.json"
       ],
       "source": "labia",
-      "started_at": "2026-11-29T13:28:00.912729+00:00",
+      "started_at": "2026-11-30T15:33:02.393673+00:00",
       "status": "ok"
     },
     "release-radar/pahe": {
@@ -1663,18 +1665,9 @@
         "--source",
         "pahe"
       ],
-      "duration_seconds": 1.242,
-      "finished_at": "2026-11-29T13:27:29.810004+00:00",
+      "duration_seconds": 2.107,
+      "finished_at": "2026-11-30T15:32:38.053475+00:00",
       "history": [
-        {
-          "added": 0,
-          "duration_seconds": 1.167,
-          "finished_at": "2026-11-27T13:55:19.380342+00:00",
-          "item_count": 50,
-          "removed": 0,
-          "scraped_at": "2026-11-27T13:55:19.380342+00:00",
-          "started_at": "2026-11-27T13:55:18.213743+00:00"
-        },
         {
           "added": 1,
           "duration_seconds": 2.496,
@@ -1692,16 +1685,25 @@
           "removed": 0,
           "scraped_at": "2026-11-29T13:27:29.810004+00:00",
           "started_at": "2026-11-29T13:27:28.567976+00:00"
+        },
+        {
+          "added": 1,
+          "duration_seconds": 2.107,
+          "finished_at": "2026-11-30T15:32:38.053475+00:00",
+          "item_count": 50,
+          "removed": 1,
+          "scraped_at": "2026-11-30T15:32:38.053475+00:00",
+          "started_at": "2026-11-30T15:32:35.946082+00:00"
         }
       ],
       "item_count": 50,
-      "last_scraped_at": "2026-11-29T13:27:29.810004+00:00",
+      "last_scraped_at": "2026-11-30T15:32:38.053475+00:00",
       "module": "release-radar",
       "outputs": [
         "docs/data/release_radar/pahe_latest.json"
       ],
       "source": "pahe",
-      "started_at": "2026-11-29T13:27:28.567976+00:00",
+      "started_at": "2026-11-30T15:32:35.946082+00:00",
       "status": "ok"
     },
     "youtube/almost-friday-tv": {
@@ -1711,18 +1713,9 @@
         "--limit",
         "12"
       ],
-      "duration_seconds": 0.113,
-      "finished_at": "2026-11-29T13:32:20.409852+00:00",
+      "duration_seconds": 0.49,
+      "finished_at": "2026-11-30T15:37:07.780481+00:00",
       "history": [
-        {
-          "added": 0,
-          "duration_seconds": 0.337,
-          "finished_at": "2026-11-27T13:59:39.579504+00:00",
-          "item_count": 103,
-          "removed": 0,
-          "scraped_at": "2026-11-27T13:59:39.579504+00:00",
-          "started_at": "2026-11-27T13:59:39.242738+00:00"
-        },
         {
           "added": 0,
           "duration_seconds": 0.1,
@@ -1740,16 +1733,25 @@
           "removed": 0,
           "scraped_at": "2026-11-29T13:32:20.409852+00:00",
           "started_at": "2026-11-29T13:32:20.297284+00:00"
+        },
+        {
+          "added": 0,
+          "duration_seconds": 0.49,
+          "finished_at": "2026-11-30T15:37:07.780481+00:00",
+          "item_count": 103,
+          "removed": 0,
+          "scraped_at": "2026-11-30T15:37:07.780481+00:00",
+          "started_at": "2026-11-30T15:37:07.290560+00:00"
         }
       ],
       "item_count": 103,
-      "last_scraped_at": "2026-11-29T13:32:20.409852+00:00",
+      "last_scraped_at": "2026-11-30T15:37:07.780481+00:00",
       "module": "youtube",
       "outputs": [
         "docs/data/youtube/almost_friday_tv.json"
       ],
       "source": "almost-friday-tv",
-      "started_at": "2026-11-29T13:32:20.297284+00:00",
+      "started_at": "2026-11-30T15:37:07.290560+00:00",
       "status": "ok"
     },
     "youtube/gameranx-tv": {
@@ -1759,18 +1761,9 @@
         "--limit",
         "12"
       ],
-      "duration_seconds": 0.107,
-      "finished_at": "2026-11-29T13:32:20.632534+00:00",
+      "duration_seconds": 0.101,
+      "finished_at": "2026-11-30T15:37:08.009191+00:00",
       "history": [
-        {
-          "added": 1,
-          "duration_seconds": 0.099,
-          "finished_at": "2026-11-27T13:59:39.791626+00:00",
-          "item_count": 68,
-          "removed": 0,
-          "scraped_at": "2026-11-27T13:59:39.791626+00:00",
-          "started_at": "2026-11-27T13:59:39.692669+00:00"
-        },
         {
           "added": 1,
           "duration_seconds": 0.096,
@@ -1788,16 +1781,25 @@
           "removed": 0,
           "scraped_at": "2026-11-29T13:32:20.632534+00:00",
           "started_at": "2026-11-29T13:32:20.525675+00:00"
+        },
+        {
+          "added": 1,
+          "duration_seconds": 0.101,
+          "finished_at": "2026-11-30T15:37:08.009191+00:00",
+          "item_count": 71,
+          "removed": 0,
+          "scraped_at": "2026-11-30T15:37:08.009191+00:00",
+          "started_at": "2026-11-30T15:37:07.908298+00:00"
         }
       ],
-      "item_count": 70,
-      "last_scraped_at": "2026-11-29T13:32:20.632534+00:00",
+      "item_count": 71,
+      "last_scraped_at": "2026-11-30T15:37:08.009191+00:00",
       "module": "youtube",
       "outputs": [
         "docs/data/youtube/gameranx_tv.json"
       ],
       "source": "gameranx-tv",
-      "started_at": "2026-11-29T13:32:20.525675+00:00",
+      "started_at": "2026-11-30T15:37:07.908298+00:00",
       "status": "ok"
     },
     "youtube/one-piece": {
@@ -1809,18 +1811,9 @@
         "--limit",
         "12"
       ],
-      "duration_seconds": 0.307,
-      "finished_at": "2026-11-29T13:32:20.285417+00:00",
+      "duration_seconds": 0.289,
+      "finished_at": "2026-11-30T15:37:07.281128+00:00",
       "history": [
-        {
-          "added": 0,
-          "duration_seconds": 0.238,
-          "finished_at": "2026-11-27T13:59:39.231312+00:00",
-          "item_count": 212,
-          "removed": 0,
-          "scraped_at": "2026-11-27T13:59:39.231312+00:00",
-          "started_at": "2026-11-27T13:59:38.993294+00:00"
-        },
         {
           "added": 1,
           "duration_seconds": 0.298,
@@ -1838,16 +1831,25 @@
           "removed": 0,
           "scraped_at": "2026-11-29T13:32:20.285417+00:00",
           "started_at": "2026-11-29T13:32:19.978800+00:00"
+        },
+        {
+          "added": 0,
+          "duration_seconds": 0.289,
+          "finished_at": "2026-11-30T15:37:07.281128+00:00",
+          "item_count": 213,
+          "removed": 0,
+          "scraped_at": "2026-11-30T15:37:07.281128+00:00",
+          "started_at": "2026-11-30T15:37:06.992115+00:00"
         }
       ],
       "item_count": 213,
-      "last_scraped_at": "2026-11-29T13:32:20.285417+00:00",
+      "last_scraped_at": "2026-11-30T15:37:07.281128+00:00",
       "module": "youtube",
       "outputs": [
         "docs/data/youtube/latest_uploads.json"
       ],
       "source": "one-piece",
-      "started_at": "2026-11-29T13:32:19.978800+00:00",
+      "started_at": "2026-11-30T15:37:06.992115+00:00",
       "status": "ok"
     },
     "youtube/thats-a-bad-idea": {
@@ -1857,18 +1859,9 @@
         "--limit",
         "12"
       ],
-      "duration_seconds": 0.106,
-      "finished_at": "2026-11-29T13:32:20.520968+00:00",
+      "duration_seconds": 0.103,
+      "finished_at": "2026-11-30T15:37:07.904252+00:00",
       "history": [
-        {
-          "added": 0,
-          "duration_seconds": 0.101,
-          "finished_at": "2026-11-27T13:59:39.687173+00:00",
-          "item_count": 71,
-          "removed": 0,
-          "scraped_at": "2026-11-27T13:59:39.687173+00:00",
-          "started_at": "2026-11-27T13:59:39.586155+00:00"
-        },
         {
           "added": 0,
           "duration_seconds": 0.091,
@@ -1886,19 +1879,28 @@
           "removed": 0,
           "scraped_at": "2026-11-29T13:32:20.520968+00:00",
           "started_at": "2026-11-29T13:32:20.415027+00:00"
+        },
+        {
+          "added": 0,
+          "duration_seconds": 0.103,
+          "finished_at": "2026-11-30T15:37:07.904252+00:00",
+          "item_count": 71,
+          "removed": 0,
+          "scraped_at": "2026-11-30T15:37:07.904252+00:00",
+          "started_at": "2026-11-30T15:37:07.801033+00:00"
         }
       ],
       "item_count": 71,
-      "last_scraped_at": "2026-11-29T13:32:20.520968+00:00",
+      "last_scraped_at": "2026-11-30T15:37:07.904252+00:00",
       "module": "youtube",
       "outputs": [
         "docs/data/youtube/thats_a_bad_idea.json"
       ],
       "source": "thats-a-bad-idea",
-      "started_at": "2026-11-29T13:32:20.415027+00:00",
+      "started_at": "2026-11-30T15:37:07.801033+00:00",
       "status": "ok"
     }
   },
-  "updated_at": "2026-11-30T04:36:07.597163+00:00",
+  "updated_at": "2026-11-30T15:37:08.009191+00:00",
   "version": 1
 }
