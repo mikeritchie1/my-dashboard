@@ -18003,6 +18003,91 @@
       "Sarah Cooper"
     ]
   },
+  "movie:the hunger games": {
+    "title": "The Hunger Games",
+    "media_type": "movie",
+    "description": null,
+    "tmdb_id": null,
+    "runtime_minutes": null,
+    "trailer_url": null,
+    "release_date": null,
+    "directors": null,
+    "tmdb_url": null,
+    "number_of_seasons": null,
+    "genres": null,
+    "overview": null,
+    "actors": null,
+    "rating": null,
+    "poster_url": null
+  },
+  "movie:the hunger games catching fire": {
+    "title": "The Hunger Games: Catching Fire",
+    "media_type": "movie",
+    "description": null,
+    "tmdb_id": null,
+    "runtime_minutes": null,
+    "trailer_url": null,
+    "release_date": null,
+    "directors": null,
+    "tmdb_url": null,
+    "number_of_seasons": null,
+    "genres": null,
+    "overview": null,
+    "actors": null,
+    "rating": null,
+    "poster_url": null
+  },
+  "movie:the hunger games mockingjay part 1": {
+    "title": "The Hunger Games: Mockingjay Part 1",
+    "media_type": "movie",
+    "description": null,
+    "tmdb_id": null,
+    "runtime_minutes": null,
+    "trailer_url": null,
+    "release_date": null,
+    "directors": null,
+    "tmdb_url": null,
+    "number_of_seasons": null,
+    "genres": null,
+    "overview": null,
+    "actors": null,
+    "rating": null,
+    "poster_url": null
+  },
+  "movie:the hunger games mockingjay part 2": {
+    "title": "The Hunger Games: Mockingjay Part 2",
+    "media_type": "movie",
+    "description": null,
+    "tmdb_id": null,
+    "runtime_minutes": null,
+    "trailer_url": null,
+    "release_date": null,
+    "directors": null,
+    "tmdb_url": null,
+    "number_of_seasons": null,
+    "genres": null,
+    "overview": null,
+    "actors": null,
+    "rating": null,
+    "poster_url": null
+  },
+  "movie:the hunger games the ballad of songbirds and snakes": {
+    "title": "The Hunger Games: The Ballad of Songbirds and Snakes",
+    "media_type": "movie",
+    "description": null,
+    "tmdb_id": null,
+    "runtime_minutes": null,
+    "trailer_url": null,
+    "release_date": null,
+    "directors": null,
+    "tmdb_url": null,
+    "number_of_seasons": null,
+    "genres": null,
+    "overview": null,
+    "actors": null,
+    "rating": null,
+    "poster_url": null
+  },
   "movie:the incomer": {
     "title": "The Incomer",
     "media_type": "movie",
@@ -24321,34 +24406,6 @@
     "runtime_minutes": null,
     "genres": null
   },
-  "series:south park": {
-    "title": "South Park",
-    "media_type": "series",
-    "directors": [
-      "Trey Parker",
-      "Matt Stone"
-    ],
-    "description": "Follow the misadventures of four irreverent grade-schoolers in the quiet, dysfunctional town of South Park, Colorado.",
-    "tmdb_url": "https://www.themoviedb.org/tv/2190",
-    "tmdb_id": 2190,
-    "poster_url": "https://image.tmdb.org/t/p/w342/1CGwZCFX2qerXaXQJJUB3qUvxq7.jpg",
-    "release_date": "1997-08-13",
-    "runtime_minutes": null,
-    "rating": 8.3,
-    "trailer_url": "https://www.youtube.com/watch?v=oUIK01ek-Ko",
-    "overview": "Follow the misadventures of four irreverent grade-schoolers in the quiet, dysfunctional town of South Park, Colorado.",
-    "genres": [
-      "Animation",
-      "Comedy"
-    ],
-    "actors": [
-      "Trey Parker",
-      "Matt Stone",
-      "Mona Marshall",
-      "Jennifer Howell"
-    ],
-    "number_of_seasons": 28
-  },
   "series:spidernoir": {
     "title": "Spider-Noir",
     "media_type": "series",
@@ -24811,22 +24868,22 @@
     ],
     "number_of_seasons": 1
   },
-  "series:the gentleman 02": {
-    "title": "The Gentleman ,02",
+  "series:the gentleman": {
+    "title": "The Gentleman",
     "media_type": "series",
-    "release_date": null,
-    "actors": null,
-    "tmdb_id": null,
-    "number_of_seasons": null,
-    "trailer_url": null,
-    "directors": null,
-    "poster_url": null,
-    "overview": null,
-    "tmdb_url": null,
     "description": null,
-    "rating": null,
+    "tmdb_id": null,
     "runtime_minutes": null,
-    "genres": null
+    "trailer_url": null,
+    "release_date": null,
+    "directors": null,
+    "tmdb_url": null,
+    "number_of_seasons": null,
+    "genres": null,
+    "overview": null,
+    "actors": null,
+    "rating": null,
+    "poster_url": null
   },
   "series:the inspired unemployed impractical jokers": {
     "title": "The Inspired Unemployed Impractical Jokers",

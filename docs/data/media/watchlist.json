@@ -41,19 +41,11 @@
         "opinion": ""
       },
       {
-        "title": "Evil",
-        "opinion": ""
-      },
-      {
-        "title": "The Gentleman ,02",
-        "opinion": ""
-      },
-      {
         "title": "Family Guy",
         "opinion": ""
       },
       {
-        "title": "South Park",
+        "title": "Arrested Development",
         "opinion": ""
       }
     ],
@@ -1403,6 +1395,31 @@
           "opinion": ""
         },
         {
+          "type": "movie",
+          "title": "The Hunger Games",
+          "opinion": ""
+        },
+        {
+          "type": "movie",
+          "title": "The Hunger Games: Catching Fire",
+          "opinion": ""
+        },
+        {
+          "type": "movie",
+          "title": "The Hunger Games: Mockingjay Part 1",
+          "opinion": ""
+        },
+        {
+          "type": "movie",
+          "title": "The Hunger Games: Mockingjay Part 2",
+          "opinion": ""
+        },
+        {
+          "type": "movie",
+          "title": "The Hunger Games: The Ballad of Songbirds and Snakes",
+          "opinion": ""
+        },
+        {
           "type": "series",
           "title": "Stranger Things",
           "opinion": ""
@@ -1525,6 +1542,16 @@
         {
           "type": "series",
           "title": "It’s Always Sunny In Philadelphia",
+          "opinion": ""
+        },
+        {
+          "type": "series",
+          "title": "The Gentleman",
+          "opinion": ""
+        },
+        {
+          "type": "series",
+          "title": "Evil",
           "opinion": ""
         }
       ]
