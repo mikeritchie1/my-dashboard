@@ -2,6 +2,38 @@
   "source": "https://api.rawg.io/api/games",
   "new_releases": [
     {
+      "title": "Cronos: Lazarus",
+      "url": "https://rawg.io/games/cronos-lazarus",
+      "image": "https://media.rawg.io/media/screenshots/931/9310c67fb825c90ff9f992c7795c119c.jpg",
+      "release_date": "2026-12-03",
+      "rating": "0.0",
+      "platforms": "PC, PlayStation 5, Xbox Series S/X"
+    },
+    {
+      "title": "Rayman Legends Retold",
+      "url": "https://rawg.io/games/rayman-legends-retold",
+      "image": "https://media.rawg.io/media/games/ed9/ed92bdc98d563301e94ae3e9663e8107.jpg",
+      "release_date": "2026-12-03",
+      "rating": "0.0",
+      "platforms": "PC, PlayStation 5, Xbox Series S/X"
+    },
+    {
+      "title": "SOMBRAS: negative frames",
+      "url": "https://rawg.io/games/sombras-negative-frames",
+      "image": "https://media.rawg.io/media/screenshots/c27/c27aaf1ec5a4156cf93b906f29bb34a3.jpg",
+      "release_date": "2026-12-02",
+      "rating": "0.0",
+      "platforms": "PC"
+    },
+    {
+      "title": "Thief: The Dark Project Remastered",
+      "url": "https://rawg.io/games/thief-the-dark-project-remastered",
+      "image": "https://media.rawg.io/media/screenshots/4c9/4c97ab19daed5334875e4af1b10d5732.jpg",
+      "release_date": "2026-12-02",
+      "rating": "0.0",
+      "platforms": "PC"
+    },
+    {
       "title": "Beautiful Light",
       "url": "https://rawg.io/games/beautiful-light",
       "image": "https://media.rawg.io/media/screenshots/3c5/3c511506ba31902bbdcbf963219ef77c.jpg",
@@ -368,73 +400,9 @@
       "release_date": "2026-11-09",
       "rating": "0.0",
       "platforms": ""
-    },
-    {
-      "title": "The Adventures of Tango Rio",
-      "url": "https://rawg.io/games/the-adventures-of-tango-rio",
-      "image": "https://media.rawg.io/media/screenshots/b93/b93bed000b3077732e6d496ba7351ac0.jpg",
-      "release_date": "2026-11-09",
-      "rating": "0.0",
-      "platforms": "PC, macOS, Linux"
-    },
-    {
-      "title": "Warhammer Survivors",
-      "url": "https://rawg.io/games/warhammer-survivors",
-      "image": "https://media.rawg.io/media/screenshots/bb7/bb7fca4136eccec5e2e82b8a19849489.jpg",
-      "release_date": "2026-11-09",
-      "rating": "0.0",
-      "platforms": "PC"
-    },
-    {
-      "title": "Grim Deck",
-      "url": "https://rawg.io/games/grim-deck",
-      "image": "https://media.rawg.io/media/screenshots/3e4/3e48aa032b949617e788bbf0e288c6c5.jpg",
-      "release_date": "2026-11-09",
-      "rating": "0.0",
-      "platforms": "PC, macOS"
-    },
-    {
-      "title": "Vampire: The Masquerade - Oaths & Ashes",
-      "url": "https://rawg.io/games/vampire-the-masquerade-oaths-ashes",
-      "image": "https://media.rawg.io/media/screenshots/6d8/6d8c0c86ce7b2c3626497d7758a15a2c.jpg",
-      "release_date": "2026-11-09",
-      "rating": "0.0",
-      "platforms": "PC"
     }
   ],
   "coming_soon": [
-    {
-      "title": "SOMBRAS: negative frames",
-      "url": "https://rawg.io/games/sombras-negative-frames",
-      "image": "https://media.rawg.io/media/screenshots/c27/c27aaf1ec5a4156cf93b906f29bb34a3.jpg",
-      "release_date": "2026-12-02",
-      "rating": "0.0",
-      "platforms": "PC"
-    },
-    {
-      "title": "Thief: The Dark Project Remastered",
-      "url": "https://rawg.io/games/thief-the-dark-project-remastered",
-      "image": "https://media.rawg.io/media/screenshots/4c9/4c97ab19daed5334875e4af1b10d5732.jpg",
-      "release_date": "2026-12-02",
-      "rating": "0.0",
-      "platforms": "PC"
-    },
-    {
-      "title": "Cronos: Lazarus",
-      "url": "https://rawg.io/games/cronos-lazarus",
-      "image": "https://media.rawg.io/media/screenshots/931/9310c67fb825c90ff9f992c7795c119c.jpg",
-      "release_date": "2026-12-03",
-      "rating": "0.0",
-      "platforms": "PC, PlayStation 5, Xbox Series S/X"
-    },
-    {
-      "title": "Rayman Legends Retold",
-      "url": "https://rawg.io/games/rayman-legends-retold",
-      "image": "https://media.rawg.io/media/games/ed9/ed92bdc98d563301e94ae3e9663e8107.jpg",
-      "release_date": "2026-12-03",
-      "rating": "0.0",
-      "platforms": "PC, PlayStation 5, Xbox Series S/X"
-    },
     {
       "title": "Always With You: Meow & Mystery",
       "url": "https://rawg.io/games/always-with-you-meow-mystery",
