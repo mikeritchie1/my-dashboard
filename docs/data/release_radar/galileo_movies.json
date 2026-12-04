@@ -3,35 +3,6 @@
   "theatre": "The Galileo Open Air Cinema",
   "items": [
     {
-      "title": "Pirates Of The Caribbean Dead Man’s Chest",
-      "detail_title": "Pirates Of The Caribbean Dead Man’s Chest",
-      "url": "https://thegalileo.co.za/movie/pirates-of-the-caribbean-dead-mans-chest/",
-      "source": "The Galileo Open Air Cinema",
-      "status": "open_air_cinema",
-      "status_label": "Open air cinema",
-      "release_date": "2026-12-03",
-      "event_date_text": "3 December 2026",
-      "day": "Thursday",
-      "venue": "Kirstenbosch Garden",
-      "doors_open": "18h00",
-      "movie_starts": "20h15",
-      "cinema_type": "PICNIC",
-      "age_restriction": "10 V",
-      "run_time": "2h31",
-      "runtime_minutes": "151",
-      "genre": "Action , Adventure , Fantasy",
-      "genres": [
-        "Action , Adventure , Fantasy"
-      ],
-      "overview": "Pirates of the Caribbean: Dead Man’s Chest is a 2006 fantasy action-adventure film and the second instalment in the Pirates of the Caribbean series. Captain Jack Sparrow (Johnny Depp) owes a debt to Davy Jones and is pursued by the fearsome Kraken, while Will Turner (Orlando Bloom) and Elizabeth Swann (Keira Knightley) are drawn into the hunt for the legendary Dead Man’s Chest.",
-      "synopsis": "Pirates of the Caribbean: Dead Man’s Chest is a 2006 fantasy action-adventure film and the second instalment in the Pirates of the Caribbean series. Captain Jack Sparrow (Johnny Depp) owes a debt to Davy Jones and is pursued by the fearsome Kraken, while Will Turner (Orlando Bloom) and Elizabeth Swann (Keira Knightley) are drawn into the hunt for the legendary Dead Man’s Chest.",
-      "image": "https://thegalileo.co.za/wp-content/uploads/2025/09/Pirates-Of-The-Caribbean_-Dead-Mans-Chest-copy-686x1030.webp",
-      "poster_url": "https://thegalileo.co.za/wp-content/uploads/2025/09/Pirates-Of-The-Caribbean_-Dead-Mans-Chest-copy-686x1030.webp",
-      "trailer_url": "https://www.youtube.com/watch?v=SNA-Ezahmok",
-      "book_url": "https://www.webtickets.co.za/galileo-lineup",
-      "location_label": "Playing at Kirstenbosch Garden"
-    },
-    {
       "title": "Star Wars: Empire Strikes Back",
       "detail_title": "Star Wars: Empire Strikes Back",
       "url": "https://thegalileo.co.za/movie/star-wars-empire-strikes-back/",
@@ -262,6 +233,35 @@
       "trailer_url": "https://www.youtube.com/watch?v=wr6N_hZyBCk",
       "book_url": "https://www.webtickets.co.za/galileo-lineup",
       "location_label": "Playing at Claremont Cricket Club"
+    },
+    {
+      "title": "Love Actually",
+      "detail_title": "Love Actually",
+      "url": "https://thegalileo.co.za/movie/love-actually-2/",
+      "source": "The Galileo Open Air Cinema",
+      "status": "open_air_cinema",
+      "status_label": "Open air cinema",
+      "release_date": "2026-12-15",
+      "event_date_text": "15 December 2026",
+      "day": "Tuesday",
+      "venue": "Kirstenbosch Garden",
+      "doors_open": "18h00",
+      "movie_starts": "20h30",
+      "cinema_type": "PICNIC",
+      "age_restriction": "13 L N S",
+      "run_time": "2h15",
+      "runtime_minutes": "135",
+      "genre": "Comedy , Drama , Rom-Com , Romance",
+      "genres": [
+        "Comedy , Drama , Rom-Com , Romance"
+      ],
+      "overview": "Love Actually is a 2003 Christmas rom-com-drama featuring a beloved British ensemble cast. Set in the lead-up to Christmas, the story weaves together tales of first crushes, unexpected romance, enduring friendships and lasting love. Start the countdown to Christmas and Cape Town’s Dezemba season with this festive favourite under the stars.",
+      "synopsis": "Love Actually is a 2003 Christmas rom-com-drama featuring a beloved British ensemble cast. Set in the lead-up to Christmas, the story weaves together tales of first crushes, unexpected romance, enduring friendships and lasting love. Start the countdown to Christmas and Cape Town’s Dezemba season with this festive favourite under the stars.",
+      "image": "https://thegalileo.co.za/wp-content/uploads/2025/09/Love-Actually-copy-686x1030.webp",
+      "poster_url": "https://thegalileo.co.za/wp-content/uploads/2025/09/Love-Actually-copy-686x1030.webp",
+      "trailer_url": "https://www.youtube.com/watch?v=PP3g0WzGdQY",
+      "book_url": "https://www.webtickets.co.za/galileo-lineup",
+      "location_label": "Playing at Kirstenbosch Garden"
     }
   ]
 }

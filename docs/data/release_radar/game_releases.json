@@ -18,9 +18,9 @@
       "platforms": "PC, PlayStation 5, Xbox Series S/X"
     },
     {
-      "title": "SOMBRAS: negative frames",
-      "url": "https://rawg.io/games/sombras-negative-frames",
-      "image": "https://media.rawg.io/media/screenshots/c27/c27aaf1ec5a4156cf93b906f29bb34a3.jpg",
+      "title": "Barotrauma - Home & Harbor Expansion",
+      "url": "https://rawg.io/games/barotrauma-home-harbor-expansion",
+      "image": "https://media.rawg.io/media/screenshots/338/3383c7c3be06f29cf420301f8f12949f.jpg",
       "release_date": "2026-12-02",
       "rating": "0.0",
       "platforms": "PC"
@@ -29,6 +29,14 @@
       "title": "Thief: The Dark Project Remastered",
       "url": "https://rawg.io/games/thief-the-dark-project-remastered",
       "image": "https://media.rawg.io/media/screenshots/4c9/4c97ab19daed5334875e4af1b10d5732.jpg",
+      "release_date": "2026-12-02",
+      "rating": "0.0",
+      "platforms": "PC"
+    },
+    {
+      "title": "SOMBRAS: negative frames",
+      "url": "https://rawg.io/games/sombras-negative-frames",
+      "image": "https://media.rawg.io/media/screenshots/c27/c27aaf1ec5a4156cf93b906f29bb34a3.jpg",
       "release_date": "2026-12-02",
       "rating": "0.0",
       "platforms": "PC"
@@ -392,14 +400,6 @@
       "release_date": "2026-11-09",
       "rating": "0.0",
       "platforms": "PC, macOS, Linux"
-    },
-    {
-      "title": "The Big Suck",
-      "url": "https://rawg.io/games/the-big-suck",
-      "image": "https://media.rawg.io/media/screenshots/659/659ef1194c6e762a183b4d4a01928395.jpg",
-      "release_date": "2026-11-09",
-      "rating": "0.0",
-      "platforms": ""
     }
   ],
   "coming_soon": [
@@ -570,6 +570,22 @@
       "release_date": "2027-02-23",
       "rating": "3.5",
       "platforms": "PC, PlayStation 5, Xbox Series S/X"
+    },
+    {
+      "title": "Trine 6: Together in Time",
+      "url": "https://rawg.io/games/trine-6-together-in-time",
+      "image": "https://media.rawg.io/media/screenshots/a1f/a1f4f1730429302fa1a4c674737b1644.jpg",
+      "release_date": "2027-03-04",
+      "rating": "0.0",
+      "platforms": "PC, PlayStation 5, Xbox Series S/X, Nintendo Switch"
+    },
+    {
+      "title": "Eternal Anima",
+      "url": "https://rawg.io/games/eternal-anima",
+      "image": "https://media.rawg.io/media/screenshots/e43/e43b547155e69d9f3df4c243d238a0a3.jpg",
+      "release_date": "2027-03-04",
+      "rating": "0.0",
+      "platforms": ""
     }
   ]
 }
