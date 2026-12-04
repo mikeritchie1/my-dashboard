@@ -1,6 +1,6 @@
 {
   "source": "https://en.onepiece-cardgame.com/products/",
-  "scraped_at": "2026-12-03T05:42:45.625311Z",
+  "scraped_at": "2026-12-04T06:25:39.555007Z",
   "pages_scraped": 1,
   "items": [
     {
@@ -2380,7 +2380,7 @@
       "image_url": "https://en.onepiece-cardgame.com/onepiececg/bccard/en/products/2026/11/04/7B0vYufQvcjBWFMS/img_item01.webp?_=89b69cb87f4b3d0766fb5e0d1efc7705",
       "source_page": 1,
       "image_local_url": "./data/one_piece/product_images/ib10_img-item01.webp",
-      "is_released": false,
+      "is_released": true,
       "added_at": "2026-11-06T11:39:50.302056Z"
     },
     {
@@ -2394,7 +2394,7 @@
       "image_url": "https://en.onepiece-cardgame.com/onepiececg/bccard/en/products/2026/11/04/bl2oKSAxfhgY3mKH/img_item01.webp?_=89b69cb87f4b3d0766fb5e0d1efc7705",
       "source_page": 1,
       "image_local_url": "./data/one_piece/product_images/ib09_img-item01.webp",
-      "is_released": false,
+      "is_released": true,
       "added_at": "2026-11-06T11:39:50.302056Z"
     },
     {
