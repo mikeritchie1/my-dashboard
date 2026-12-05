@@ -3,35 +3,6 @@
   "theatre": "The Galileo Open Air Cinema",
   "items": [
     {
-      "title": "Star Wars: Empire Strikes Back",
-      "detail_title": "Star Wars: Empire Strikes Back",
-      "url": "https://thegalileo.co.za/movie/star-wars-empire-strikes-back/",
-      "source": "The Galileo Open Air Cinema",
-      "status": "open_air_cinema",
-      "status_label": "Open air cinema",
-      "release_date": "2026-12-04",
-      "event_date_text": "4 December 2026",
-      "day": "Friday",
-      "venue": "Kirstenbosch Garden",
-      "doors_open": "18h00",
-      "movie_starts": "20h15",
-      "cinema_type": "PICNIC",
-      "age_restriction": "PG",
-      "run_time": "2h04",
-      "runtime_minutes": "124",
-      "genre": "Adventure , Fantasy , Sci-Fi",
-      "genres": [
-        "Adventure , Fantasy , Sci-Fi"
-      ],
-      "overview": "The Empire Strikes Back is a 1980 epic space fantasy and the second instalment of the original Star Wars trilogy. Luke Skywalker begins his Jedi training while Darth Vader relentlessly hunts the heroes, leading to a dramatic confrontation that changes everything. ⭐ May the Force be with you! Watch this legendary classic under the stars.",
-      "synopsis": "The Empire Strikes Back is a 1980 epic space fantasy and the second instalment of the original Star Wars trilogy. Luke Skywalker begins his Jedi training while Darth Vader relentlessly hunts the heroes, leading to a dramatic confrontation that changes everything. ⭐ May the Force be with you! Watch this legendary classic under the stars.",
-      "image": "https://thegalileo.co.za/wp-content/uploads/2025/09/Star-Wars_-The-Empire-Strikes-Back-copy-686x1030.webp",
-      "poster_url": "https://thegalileo.co.za/wp-content/uploads/2025/09/Star-Wars_-The-Empire-Strikes-Back-copy-686x1030.webp",
-      "trailer_url": "https://www.youtube.com/watch?v=JNwNXF9Y6kY",
-      "book_url": "https://www.webtickets.co.za/galileo-lineup",
-      "location_label": "Playing at Kirstenbosch Garden"
-    },
-    {
       "title": "Mamma Mia! Here We Go Again",
       "detail_title": "Mamma Mia! Here We Go Again",
       "url": "https://thegalileo.co.za/movie/mamma-miah-here-we-go-again-2/",
@@ -262,6 +233,64 @@
       "trailer_url": "https://www.youtube.com/watch?v=PP3g0WzGdQY",
       "book_url": "https://www.webtickets.co.za/galileo-lineup",
       "location_label": "Playing at Kirstenbosch Garden"
+    },
+    {
+      "title": "The Secret Garden",
+      "detail_title": "The Secret Garden",
+      "url": "https://thegalileo.co.za/movie/the-secret-garden/",
+      "source": "The Galileo Open Air Cinema",
+      "status": "open_air_cinema",
+      "status_label": "Open air cinema",
+      "release_date": "2026-12-16",
+      "event_date_text": "16 December 2026",
+      "day": "Wednesday",
+      "venue": "Battery Park, V&A Waterfront",
+      "doors_open": "18h00",
+      "movie_starts": "20h30",
+      "cinema_type": "PICNIC",
+      "age_restriction": "A",
+      "run_time": "1h39",
+      "runtime_minutes": "99",
+      "genre": "Adventure , Family Friendly , Fantasy",
+      "genres": [
+        "Adventure , Family Friendly , Fantasy"
+      ],
+      "overview": "The Secret Garden is a 2020 British fantasy mystery adventure based on the beloved 1911 novel. Set in 1947 England, it follows a young orphan sent to live on her uncle’s mysterious country estate, where she discovers a hidden, magical garden filled with secrets and wonder. The film stars Dixie Egerickx, Colin Firth and Julie Walters.",
+      "synopsis": "The Secret Garden is a 2020 British fantasy mystery adventure based on the beloved 1911 novel. Set in 1947 England, it follows a young orphan sent to live on her uncle’s mysterious country estate, where she discovers a hidden, magical garden filled with secrets and wonder. The film stars Dixie Egerickx, Colin Firth and Julie Walters.",
+      "image": "https://thegalileo.co.za/wp-content/uploads/2024/09/The-Galileo-Open-Air-Cinema-Movie-secret-garden-686x1030.webp",
+      "poster_url": "https://thegalileo.co.za/wp-content/uploads/2024/09/The-Galileo-Open-Air-Cinema-Movie-secret-garden-686x1030.webp",
+      "trailer_url": "https://www.youtube.com/watch?v=7vC0LTLRIco",
+      "book_url": "https://www.webtickets.co.za/galileo-lineup",
+      "location_label": "Playing at Battery Park, V&A Waterfront"
+    },
+    {
+      "title": "The Vow",
+      "detail_title": "The Vow",
+      "url": "https://thegalileo.co.za/movie/the-vow/",
+      "source": "The Galileo Open Air Cinema",
+      "status": "open_air_cinema",
+      "status_label": "Open air cinema",
+      "release_date": "2026-12-17",
+      "event_date_text": "17 December 2026",
+      "day": "Thursday",
+      "venue": "Nederburg Wine Farm",
+      "doors_open": "18h00",
+      "movie_starts": "20h30",
+      "cinema_type": "PICNIC",
+      "age_restriction": "13 PG",
+      "run_time": "1h44",
+      "runtime_minutes": "104",
+      "genre": "Drama , Romance",
+      "genres": [
+        "Drama , Romance"
+      ],
+      "overview": "The Vow is 2012 romantic drama starring Channing Tatum and Rachel McAdams. A car accident put Paige in a coma, and when she wakes up with severe memory loss, her husband Leo works to win her heart again. The scenes of how they courted, became engaged and married at the Art Institute of Chicago and share a kiss under the Cloud Gate are interwoven with the present.",
+      "synopsis": "The Vow is 2012 romantic drama starring Channing Tatum and Rachel McAdams. A car accident put Paige in a coma, and when she wakes up with severe memory loss, her husband Leo works to win her heart again. The scenes of how they courted, became engaged and married at the Art Institute of Chicago and share a kiss under the Cloud Gate are interwoven with the present.",
+      "image": "https://thegalileo.co.za/wp-content/uploads/2025/09/The-Vow-copy-686x1030.webp",
+      "poster_url": "https://thegalileo.co.za/wp-content/uploads/2025/09/The-Vow-copy-686x1030.webp",
+      "trailer_url": "https://www.youtube.com/watch?v=PcL24s-S6ns",
+      "book_url": "https://www.webtickets.co.za/galileo-lineup",
+      "location_label": "Playing at Nederburg Wine Farm"
     }
   ]
 }
