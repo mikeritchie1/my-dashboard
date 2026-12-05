@@ -4,11 +4,12 @@
   "sources": {
     "one-piece/bigbang": {
       "label": "Big Bang",
-      "runs": 2,
-      "item_count": 90,
+      "runs": 3,
+      "item_count": 89,
       "added": {},
       "removed": {
-        "docs/data/one_piece/missing_cards.json|https://bigbangshop.co.za/collections/one-piece-single-cards/products/don-card-alternate-art-gold-extra-booster-one-piece-heroines-edition-vol-2-foil": "DON!! Card (Alternate Art) (Gold) - Extra Booster: One Piece Heroines Edition Vol. 2 Foil"
+        "docs/data/one_piece/missing_cards.json|https://bigbangshop.co.za/collections/one-piece-single-cards/products/don-card-alternate-art-gold-extra-booster-one-piece-heroines-edition-vol-2-foil": "DON!! Card (Alternate Art) (Gold) - Extra Booster: One Piece Heroines Edition Vol. 2 Foil",
+        "docs/data/one_piece/missing_cards.json|https://bigbangshop.co.za/collections/one-piece-single-cards/products/gravity-blade-raging-tiger-wings-of-the-captain": "Gravity Blade Raging Tiger [Wings of the Captain]"
       },
       "updated": {
         "docs/data/one_piece/missing_cards.json|https://bigbangshop.co.za/collections/one-piece-single-cards/products/enel-sp-eb02-052-adventure-on-kamis-island-foil": "Enel (SP) (EB02-052) - Adventure on Kami's Island Foil",
@@ -20,12 +21,19 @@
         "docs/data/one_piece/missing_cards.json|https://bigbangshop.co.za/collections/one-piece-single-cards/products/uta-st05-004-premium-card-collection-uta-one-piece-promotion-cards": "Uta (ST05-004) (Premium Card Collection -Uta-) [One Piece Promotion Cards]",
         "docs/data/one_piece/missing_cards.json|https://bigbangshop.co.za/collections/one-piece-single-cards/products/krieg-op15-008-alternate-art-op15-008-adventure-on-kamis-island-foil": "Krieg (OP15-008) (Alternate Art) (OP15-008) - Adventure on Kami's Island Foil",
         "docs/data/one_piece/missing_cards.json|https://bigbangshop.co.za/collections/one-piece-single-cards/products/sanji-royal-blood": "Sanji [Royal Blood]",
-        "docs/data/one_piece/missing_cards.json|https://bigbangshop.co.za/collections/one-piece-single-cards/products/uta-starter-deck-red-shanks": "Uta [Starter Deck: Red Shanks]"
+        "docs/data/one_piece/missing_cards.json|https://bigbangshop.co.za/collections/one-piece-single-cards/products/uta-starter-deck-red-shanks": "Uta [Starter Deck: Red Shanks]",
+        "docs/data/one_piece/missing_cards.json|https://bigbangshop.co.za/collections/one-piece-single-cards/products/loki-alternate-art-op17-119-the-worlds-strongest-warriors-foil": "Loki (Alternate Art) (OP17-119) - The World's Strongest Warriors Foil",
+        "docs/data/one_piece/missing_cards.json|https://bigbangshop.co.za/collections/one-piece-single-cards/products/tony-tony-chopper-st01-006-jolly-roger-foil-premium-booster-the-best": "Tony Tony.Chopper (ST01-006) (Jolly Roger Foil) [Premium Booster -The Best-]",
+        "docs/data/one_piece/missing_cards.json|https://bigbangshop.co.za/collections/one-piece-single-cards/products/smoker-starter-deck-absolute-justice": "Smoker [Starter Deck: Absolute Justice]",
+        "docs/data/one_piece/missing_cards.json|https://bigbangshop.co.za/collections/one-piece-single-cards/products/monkey-d-luffy-p-055-jolly-roger-foil-premium-booster-the-best": "Monkey.D.Luffy (P-055) (Jolly Roger Foil) [Premium Booster -The Best-]",
+        "docs/data/one_piece/missing_cards.json|https://bigbangshop.co.za/collections/one-piece-single-cards/products/usopp-alternate-art-op17-080-the-worlds-strongest-warriors-foil": "Usopp (Alternate Art) (OP17-080) - The World's Strongest Warriors Foil",
+        "docs/data/one_piece/missing_cards.json|https://bigbangshop.co.za/collections/one-piece-single-cards/products/shanks-022-alternate-art-op17-022-the-worlds-strongest-warriors-foil": "Shanks (022) (Alternate Art) (OP17-022) - The World's Strongest Warriors Foil",
+        "docs/data/one_piece/missing_cards.json|https://bigbangshop.co.za/collections/one-piece-single-cards/products/shanks-022-op17-022-the-worlds-strongest-warriors-foil": "Shanks (022) (OP17-022) - The World's Strongest Warriors Foil"
       }
     },
     "one-piece/collectiverse": {
       "label": "Collectiverse",
-      "runs": 2,
+      "runs": 3,
       "item_count": 1,
       "added": {},
       "removed": {},
@@ -33,7 +41,7 @@
     },
     "one-piece/geekhaven": {
       "label": "Geek Haven",
-      "runs": 2,
+      "runs": 3,
       "item_count": 0,
       "added": {},
       "removed": {},
@@ -41,7 +49,7 @@
     },
     "one-piece/knightly": {
       "label": "Knightly Gaming",
-      "runs": 2,
+      "runs": 3,
       "item_count": 28,
       "added": {},
       "removed": {},
@@ -60,7 +68,7 @@
     },
     "one-piece/tanuki": {
       "label": "Tanuki Games",
-      "runs": 2,
+      "runs": 3,
       "item_count": 2,
       "added": {},
       "removed": {},
@@ -68,7 +76,7 @@
     },
     "one-piece/products": {
       "label": "Official products",
-      "runs": 2,
+      "runs": 3,
       "item_count": 194,
       "added": {},
       "removed": {},
