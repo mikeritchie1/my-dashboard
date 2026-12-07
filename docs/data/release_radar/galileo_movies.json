@@ -233,6 +233,64 @@
       "trailer_url": "https://www.youtube.com/watch?v=PcL24s-S6ns",
       "book_url": "https://www.webtickets.co.za/galileo-lineup",
       "location_label": "Playing at Nederburg Wine Farm"
+    },
+    {
+      "title": "Hoppers",
+      "detail_title": "Hoppers",
+      "url": "https://thegalileo.co.za/movie/hoppers/",
+      "source": "The Galileo Open Air Cinema",
+      "status": "open_air_cinema",
+      "status_label": "Open air cinema",
+      "release_date": "2026-12-18",
+      "event_date_text": "18 December 2026",
+      "day": "Friday",
+      "venue": "Meerendal Wine Estate",
+      "doors_open": "18h00",
+      "movie_starts": "20h30",
+      "cinema_type": "PICNIC",
+      "age_restriction": "7 - 9 PG V",
+      "run_time": "1h44",
+      "runtime_minutes": "104",
+      "genre": "Adventure , Animation , Family Friendly",
+      "genres": [
+        "Adventure , Animation , Family Friendly"
+      ],
+      "overview": "Hoppers is a 2026 animated sci-fi comedy following Mabel Tanaka, an animal-loving college student who transfers her consciousness into a robotic beaver. Able to communicate with animals, she sets out to save their habitat from destruction, unexpectedly sparking an animal uprising along the way.",
+      "synopsis": "Hoppers is a 2026 animated sci-fi comedy following Mabel Tanaka, an animal-loving college student who transfers her consciousness into a robotic beaver. Able to communicate with animals, she sets out to save their habitat from destruction, unexpectedly sparking an animal uprising along the way.",
+      "image": "https://thegalileo.co.za/wp-content/uploads/2026/09/Hoppers-copy-687x1030.webp",
+      "poster_url": "https://thegalileo.co.za/wp-content/uploads/2026/09/Hoppers-copy-687x1030.webp",
+      "trailer_url": "https://www.youtube.com/watch?v=PypDSyIRRSs",
+      "book_url": "https://www.webtickets.co.za/galileo-lineup",
+      "location_label": "Playing at Meerendal Wine Estate"
+    },
+    {
+      "title": "The Greatest Showman",
+      "detail_title": "The Greatest Showman",
+      "url": "https://thegalileo.co.za/movie/the-greatest-showman-3/",
+      "source": "The Galileo Open Air Cinema",
+      "status": "open_air_cinema",
+      "status_label": "Open air cinema",
+      "release_date": "2026-12-19",
+      "event_date_text": "19 December 2026",
+      "day": "Saturday",
+      "venue": "Allée Bleue Wine Estate",
+      "doors_open": "17h00",
+      "movie_starts": "20h30",
+      "cinema_type": "PICNIC",
+      "age_restriction": "10 -12 PG PV",
+      "run_time": "1h45",
+      "runtime_minutes": "105",
+      "genre": "Biographical , Drama , Musical/Dance",
+      "genres": [
+        "Biographical , Drama , Musical/Dance"
+      ],
+      "overview": "The Greatest Showman is a biographical musical about young Phineas T. Barnum’s life as a child, entrepreneur, museum owner, circus producer, and entertainment producer. Celebrating the birth of show business and tells of a visionary who rose from nothing to create a spectacle that became a worldwide sensation.",
+      "synopsis": "The Greatest Showman is a biographical musical about young Phineas T. Barnum’s life as a child, entrepreneur, museum owner, circus producer, and entertainment producer. Celebrating the birth of show business and tells of a visionary who rose from nothing to create a spectacle that became a worldwide sensation.",
+      "image": "https://thegalileo.co.za/wp-content/uploads/2024/09/The-Galileo-Open-Air-Cinema-Movie-greatest-showman-v3-686x1030.webp",
+      "poster_url": "https://thegalileo.co.za/wp-content/uploads/2024/09/The-Galileo-Open-Air-Cinema-Movie-greatest-showman-v3-686x1030.webp",
+      "trailer_url": "https://www.youtube.com/watch?v=kTXV-7-Qt7I",
+      "book_url": "https://www.webtickets.co.za/galileo-lineup",
+      "location_label": "Playing at Allée Bleue Wine Estate"
     }
   ]
 }

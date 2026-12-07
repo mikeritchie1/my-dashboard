@@ -2,12 +2,20 @@
   "source": "https://api.rawg.io/api/games",
   "new_releases": [
     {
-      "title": "Cronos: Lazarus",
-      "url": "https://rawg.io/games/cronos-lazarus",
-      "image": "https://media.rawg.io/media/screenshots/931/9310c67fb825c90ff9f992c7795c119c.jpg",
-      "release_date": "2026-12-03",
+      "title": "Always With You: Meow & Mystery",
+      "url": "https://rawg.io/games/always-with-you-meow-mystery",
+      "image": "https://media.rawg.io/media/screenshots/dd7/dd77766183d10d2f5a450970502fb5fd.jpg",
+      "release_date": "2026-12-07",
       "rating": "0.0",
-      "platforms": "PC, PlayStation 5, Xbox Series S/X"
+      "platforms": "PC"
+    },
+    {
+      "title": "Elements Destiny",
+      "url": "https://rawg.io/games/elements-destiny",
+      "image": "https://media.rawg.io/media/screenshots/afd/afd48dc02c76ee43edf376c4f9e7788e.jpg",
+      "release_date": "2026-12-07",
+      "rating": "0.0",
+      "platforms": "PC, macOS, Linux"
     },
     {
       "title": "Backrooms: The Forgotten Ones",
@@ -32,6 +40,14 @@
       "release_date": "2026-12-03",
       "rating": "0.0",
       "platforms": "PC"
+    },
+    {
+      "title": "Cronos: Lazarus",
+      "url": "https://rawg.io/games/cronos-lazarus",
+      "image": "https://media.rawg.io/media/screenshots/931/9310c67fb825c90ff9f992c7795c119c.jpg",
+      "release_date": "2026-12-03",
+      "rating": "0.0",
+      "platforms": "PC, PlayStation 5, Xbox Series S/X"
     },
     {
       "title": "Rayman Legends Retold",
@@ -230,7 +246,7 @@
       "url": "https://rawg.io/games/grand-theft-aito-vi",
       "image": "https://media.rawg.io/media/games/734/7342a1cd82c8997ec620084ae4c2e7e4.jpg",
       "release_date": "2026-11-19",
-      "rating": "4.0",
+      "rating": "3.9",
       "platforms": "PlayStation 5, Xbox Series S/X"
     },
     {
@@ -384,41 +400,9 @@
       "release_date": "2026-11-12",
       "rating": "0.0",
       "platforms": "PC, macOS, Linux"
-    },
-    {
-      "title": "\u4ed9\u9014\u6709\u7ea6",
-      "url": "https://rawg.io/games/xian-tu-you-yue",
-      "image": "https://media.rawg.io/media/screenshots/09e/09e2cc74bb68935619ab3192e35055f4.jpg",
-      "release_date": "2026-11-12",
-      "rating": "0.0",
-      "platforms": "PC"
-    },
-    {
-      "title": "The unwinnable fight of Debuffs against Succubi",
-      "url": "https://rawg.io/games/the-unwinnable-fight-of-debuffs-against-succubi",
-      "image": "https://media.rawg.io/media/screenshots/71e/71e369d747dec2e71cf7cf4ed65a93e6.jpg",
-      "release_date": "2026-11-12",
-      "rating": "0.0",
-      "platforms": "PC"
     }
   ],
   "coming_soon": [
-    {
-      "title": "Always With You: Meow & Mystery",
-      "url": "https://rawg.io/games/always-with-you-meow-mystery",
-      "image": "https://media.rawg.io/media/screenshots/dd7/dd77766183d10d2f5a450970502fb5fd.jpg",
-      "release_date": "2026-12-07",
-      "rating": "0.0",
-      "platforms": "PC"
-    },
-    {
-      "title": "Elements Destiny",
-      "url": "https://rawg.io/games/elements-destiny",
-      "image": "https://media.rawg.io/media/screenshots/afd/afd48dc02c76ee43edf376c4f9e7788e.jpg",
-      "release_date": "2026-12-07",
-      "rating": "0.0",
-      "platforms": "PC, macOS, Linux"
-    },
     {
       "title": "Rig'n'Roll: GOLD",
       "url": "https://rawg.io/games/rignroll-gold",
