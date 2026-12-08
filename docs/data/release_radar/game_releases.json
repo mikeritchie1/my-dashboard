@@ -2,6 +2,38 @@
   "source": "https://api.rawg.io/api/games",
   "new_releases": [
     {
+      "title": "Rig'n'Roll: GOLD",
+      "url": "https://rawg.io/games/rignroll-gold",
+      "image": "https://media.rawg.io/media/screenshots/4ad/4ad39f0e603cee695bc1e14c84a29271.jpg",
+      "release_date": "2026-12-08",
+      "rating": "0.0",
+      "platforms": "PC"
+    },
+    {
+      "title": "HavenCraft",
+      "url": "https://rawg.io/games/havencraft",
+      "image": "https://media.rawg.io/media/screenshots/928/928f941b3ea455cd3d8b46a8e862c040.jpg",
+      "release_date": "2026-12-08",
+      "rating": "0.0",
+      "platforms": "PC"
+    },
+    {
+      "title": "Theatre of War: Rearmed",
+      "url": "https://rawg.io/games/theatre-of-war-rearmed",
+      "image": "https://media.rawg.io/media/screenshots/f88/f886302d8a2f201068590f834858673a.jpg",
+      "release_date": "2026-12-08",
+      "rating": "0.0",
+      "platforms": "PC"
+    },
+    {
+      "title": "Guns of Eschaton",
+      "url": "https://rawg.io/games/guns-of-eschaton",
+      "image": "https://media.rawg.io/media/games/b03/b03195ee349fdfe45e12a0352adb3162.jpg",
+      "release_date": "2026-12-08",
+      "rating": "0.0",
+      "platforms": "PC, PlayStation 5, Xbox Series S/X"
+    },
+    {
       "title": "Always With You: Meow & Mystery",
       "url": "https://rawg.io/games/always-with-you-meow-mystery",
       "image": "https://media.rawg.io/media/screenshots/dd7/dd77766183d10d2f5a450970502fb5fd.jpg",
@@ -16,6 +48,22 @@
       "release_date": "2026-12-07",
       "rating": "0.0",
       "platforms": "PC, macOS, Linux"
+    },
+    {
+      "title": "Terrified Gorillas",
+      "url": "https://rawg.io/games/terrified-gorillas",
+      "image": "https://media.rawg.io/media/screenshots/d87/d87ec50412478af60a533afb2974e717.jpg",
+      "release_date": "2026-12-04",
+      "rating": "0.0",
+      "platforms": "PC"
+    },
+    {
+      "title": "CREAMPIE GIRLS",
+      "url": "https://rawg.io/games/creampie-girls",
+      "image": "https://media.rawg.io/media/screenshots/28c/28cc9e31a5436094064ec1786654b958.jpg",
+      "release_date": "2026-12-04",
+      "rating": "0.0",
+      "platforms": "PC"
     },
     {
       "title": "Backrooms: The Forgotten Ones",
@@ -352,89 +400,9 @@
       "release_date": "2026-11-13",
       "rating": "0.0",
       "platforms": "PC, macOS, Linux"
-    },
-    {
-      "title": "Dub With Friends",
-      "url": "https://rawg.io/games/dub-with-friends",
-      "image": "https://media.rawg.io/media/screenshots/da3/da372911c2cae0755983912b00414c05.jpg",
-      "release_date": "2026-11-13",
-      "rating": "0.0",
-      "platforms": "PC"
-    },
-    {
-      "title": "Backrooms: The Undying",
-      "url": "https://rawg.io/games/backrooms-the-undying",
-      "image": "https://media.rawg.io/media/screenshots/4e4/4e4890a17ee2d80c0dcc5b3264002200.jpg",
-      "release_date": "2026-11-13",
-      "rating": "0.0",
-      "platforms": "PC"
-    },
-    {
-      "title": "Dice Hoarder",
-      "url": "https://rawg.io/games/dice-hoarder",
-      "image": "https://media.rawg.io/media/screenshots/ebb/ebb77e7714fafa7e12d488e15e8a89e0.jpg",
-      "release_date": "2026-11-13",
-      "rating": "0.0",
-      "platforms": ""
-    },
-    {
-      "title": "Dungeons & Dragons: Enhanced Classics Ultimate Bundle",
-      "url": "https://rawg.io/games/dungeons-dragons-enhanced-classics-ultimate-bundle",
-      "image": "https://media.rawg.io/media/screenshots/0ff/0ff67ab1a5bf8048d8f53b62caf8cbce.jpg",
-      "release_date": "2026-11-12",
-      "rating": "0.0",
-      "platforms": "PC, Linux"
-    },
-    {
-      "title": "DERELIKT",
-      "url": "https://rawg.io/games/derelikt",
-      "image": "https://media.rawg.io/media/screenshots/96f/96fea960e706051d65722789e7e4a1d5.jpg",
-      "release_date": "2026-11-12",
-      "rating": "0.0",
-      "platforms": "PC"
-    },
-    {
-      "title": "Dungeons & Dragons: Enhanced Classics Bundle",
-      "url": "https://rawg.io/games/dungeons-dragons-enhanced-classics-bundle",
-      "image": "https://media.rawg.io/media/screenshots/9a7/9a752723cb762f731678959879f576f5.jpg",
-      "release_date": "2026-11-12",
-      "rating": "0.0",
-      "platforms": "PC, macOS, Linux"
     }
   ],
   "coming_soon": [
-    {
-      "title": "Rig'n'Roll: GOLD",
-      "url": "https://rawg.io/games/rignroll-gold",
-      "image": "https://media.rawg.io/media/screenshots/4ad/4ad39f0e603cee695bc1e14c84a29271.jpg",
-      "release_date": "2026-12-08",
-      "rating": "0.0",
-      "platforms": "PC"
-    },
-    {
-      "title": "HavenCraft",
-      "url": "https://rawg.io/games/havencraft",
-      "image": "https://media.rawg.io/media/screenshots/928/928f941b3ea455cd3d8b46a8e862c040.jpg",
-      "release_date": "2026-12-08",
-      "rating": "0.0",
-      "platforms": "PC"
-    },
-    {
-      "title": "Theatre of War: Rearmed",
-      "url": "https://rawg.io/games/theatre-of-war-rearmed",
-      "image": "https://media.rawg.io/media/screenshots/f88/f886302d8a2f201068590f834858673a.jpg",
-      "release_date": "2026-12-08",
-      "rating": "0.0",
-      "platforms": "PC"
-    },
-    {
-      "title": "Guns of Eschaton",
-      "url": "https://rawg.io/games/guns-of-eschaton",
-      "image": "https://media.rawg.io/media/games/b03/b03195ee349fdfe45e12a0352adb3162.jpg",
-      "release_date": "2026-12-08",
-      "rating": "0.0",
-      "platforms": "PC, PlayStation 5, Xbox Series S/X"
-    },
     {
       "title": "Taboo University Book Two",
       "url": "https://rawg.io/games/taboo-university-book-two",

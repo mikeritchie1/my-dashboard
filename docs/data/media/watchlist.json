@@ -3,6 +3,10 @@
   "currently_watching": {
     "movies": [
       {
+        "title": "Clayface",
+        "opinion": ""
+      },
+      {
         "title": "Resident Evil",
         "opinion": ""
       },
@@ -36,6 +40,10 @@
       }
     ],
     "series": [
+      {
+        "title": "Stick",
+        "opinion": ""
+      },
       {
         "title": "Widows Bay",
         "opinion": ""
@@ -1812,11 +1820,6 @@
         {
           "type": "series",
           "title": "Aunty Donna's Coffee Cafe",
-          "opinion": ""
-        },
-        {
-          "type": "series",
-          "title": "Stick",
           "opinion": ""
         },
         {
