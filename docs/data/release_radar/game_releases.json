@@ -2,6 +2,14 @@
   "source": "https://api.rawg.io/api/games",
   "new_releases": [
     {
+      "title": "Taboo University Book Two",
+      "url": "https://rawg.io/games/taboo-university-book-two",
+      "image": "https://media.rawg.io/media/screenshots/b55/b55a2ff7380808c2d7bbafd6216cd716.jpg",
+      "release_date": "2026-12-10",
+      "rating": "0.0",
+      "platforms": "PC, macOS, Linux"
+    },
+    {
       "title": "Rig'n'Roll: GOLD",
       "url": "https://rawg.io/games/rignroll-gold",
       "image": "https://media.rawg.io/media/screenshots/4ad/4ad39f0e603cee695bc1e14c84a29271.jpg",
@@ -378,39 +386,23 @@
       "platforms": "PC"
     },
     {
+      "title": "Trees Hate You",
+      "url": "https://rawg.io/games/trees-hate-you",
+      "image": "https://media.rawg.io/media/screenshots/61d/61d28c01f1f75ae976bc47dc813cbb10.jpg",
+      "release_date": "2026-11-16",
+      "rating": "0.0",
+      "platforms": "PC"
+    },
+    {
       "title": "ParkingWars",
       "url": "https://rawg.io/games/parkingwars",
       "image": "https://media.rawg.io/media/screenshots/6d3/6d3265c10b0ef3aa14a4ab9069634d68.jpg",
       "release_date": "2026-11-15",
       "rating": "0.0",
       "platforms": "PC"
-    },
-    {
-      "title": "Aetherlob",
-      "url": "https://rawg.io/games/aetherlob",
-      "image": "https://media.rawg.io/media/screenshots/6d2/6d2dd8d7b0bbccb18bf5841ae6a2f73f.jpg",
-      "release_date": "2026-11-14",
-      "rating": "0.0",
-      "platforms": "PC"
-    },
-    {
-      "title": "Gooning for Gold",
-      "url": "https://rawg.io/games/gooning-for-gold",
-      "image": "https://media.rawg.io/media/screenshots/f68/f68b4ba8a2ba39c98445b93830ddaf65.jpg",
-      "release_date": "2026-11-13",
-      "rating": "0.0",
-      "platforms": "PC, macOS, Linux"
     }
   ],
   "coming_soon": [
-    {
-      "title": "Taboo University Book Two",
-      "url": "https://rawg.io/games/taboo-university-book-two",
-      "image": "https://media.rawg.io/media/screenshots/b55/b55a2ff7380808c2d7bbafd6216cd716.jpg",
-      "release_date": "2026-12-10",
-      "rating": "0.0",
-      "platforms": "PC, macOS, Linux"
-    },
     {
       "title": "Path of Exile 2",
       "url": "https://rawg.io/games/path-of-exile-2",
@@ -554,6 +546,14 @@
       "release_date": "2027-01-28",
       "rating": "0.0",
       "platforms": "PlayStation 5"
+    },
+    {
+      "title": "Fate/Extra Record",
+      "url": "https://rawg.io/games/fateextra-record",
+      "image": "https://media.rawg.io/media/screenshots/47f/47f31d81b54f801f61c350c82aea5bd4.jpg",
+      "release_date": "2027-01-28",
+      "rating": "0.0",
+      "platforms": "PC, PlayStation 5, PlayStation 4, Nintendo Switch"
     },
     {
       "title": "Metro 2039",

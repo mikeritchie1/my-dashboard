@@ -8,12 +8,7 @@
           "opinion": ""
         }
       ],
-      "indie": [
-        {
-          "title": "Reanimal",
-          "opinion": ""
-        }
-      ],
+      "indie": [],
       "coop": [
         {
           "title": "Path of Exile 2",
@@ -28,33 +23,13 @@
           "opinion": ""
         },
         {
-          "title": "Far Far West [Waiting for Final Area]",
-          "opinion": ""
-        },
-        {
-          "title": "How To Fish",
-          "opinion": ""
-        },
-        {
-          "title": "Bombanana",
+          "title": "Gunfire Reborn",
           "opinion": ""
         }
       ],
       "couch_coop": [
         {
           "title": "Minecraft Dungeons",
-          "opinion": ""
-        },
-        {
-          "title": "Reanimal",
-          "opinion": ""
-        },
-        {
-          "title": "Moving Out 2",
-          "opinion": ""
-        },
-        {
-          "title": "Sonic Racing: CrossWorlds",
           "opinion": ""
         },
         {
@@ -237,6 +212,10 @@
       {
         "title": "Mio: Memories in Orbit",
         "opinion": ""
+      },
+      {
+        "title": "Reanimal",
+        "opinion": ""
       }
     ],
     "game_coop": [
@@ -332,6 +311,21 @@
         {
           "type": "game_coop",
           "title": "Risk of Rain 2",
+          "opinion": ""
+        },
+        {
+          "type": "game_coop",
+          "title": "How To Fish",
+          "opinion": ""
+        },
+        {
+          "type": "game_coop",
+          "title": "Far Far West",
+          "opinion": ""
+        },
+        {
+          "type": "game_coop",
+          "title": "Cracked",
           "opinion": ""
         }
       ]

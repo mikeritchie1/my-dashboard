@@ -3,35 +3,6 @@
   "theatre": "The Galileo Open Air Cinema",
   "items": [
     {
-      "title": "Call Me By Your Name",
-      "detail_title": "Call Me By Your Name",
-      "url": "https://thegalileo.co.za/movie/call-me-by-your-name/",
-      "source": "The Galileo Open Air Cinema",
-      "status": "open_air_cinema",
-      "status_label": "Open air cinema",
-      "release_date": "2026-12-09",
-      "event_date_text": "9 December 2026",
-      "day": "Wednesday",
-      "venue": "Battery Park, V&A Waterfront",
-      "doors_open": "18h00",
-      "movie_starts": "20h15",
-      "cinema_type": "PICNIC",
-      "age_restriction": "16 D L N S",
-      "run_time": "2h12",
-      "runtime_minutes": "132",
-      "genre": "Drama , Romance , Teen/Coming of Age",
-      "genres": [
-        "Drama , Romance , Teen/Coming of Age"
-      ],
-      "overview": "Call Me by Your Name is a 2017 LGBTQ+ coming-of-age romantic drama directed by Luca Guadagnino. Set in northern Italy in 1983, it follows 17-year-old Elio (Timothée Chalamet) and Oliver (Armie Hammer), a graduate student staying with Elio’s family, as friendship develops into a tender summer romance and an awakening of first love.",
-      "synopsis": "Call Me by Your Name is a 2017 LGBTQ+ coming-of-age romantic drama directed by Luca Guadagnino. Set in northern Italy in 1983, it follows 17-year-old Elio (Timothée Chalamet) and Oliver (Armie Hammer), a graduate student staying with Elio’s family, as friendship develops into a tender summer romance and an awakening of first love.",
-      "image": "https://thegalileo.co.za/wp-content/uploads/2025/09/Call-Me-By-Your-Name-copy-686x1030.webp",
-      "poster_url": "https://thegalileo.co.za/wp-content/uploads/2025/09/Call-Me-By-Your-Name-copy-686x1030.webp",
-      "trailer_url": "https://www.youtube.com/watch?v=5rgO_TyyOoU",
-      "book_url": "https://www.webtickets.co.za/galileo-lineup",
-      "location_label": "Playing at Battery Park, V&A Waterfront"
-    },
-    {
       "title": "The Proposal",
       "detail_title": "The Proposal",
       "url": "https://thegalileo.co.za/movie/the-proposal-3/",
@@ -291,6 +262,35 @@
       "trailer_url": "https://www.youtube.com/watch?v=kTXV-7-Qt7I",
       "book_url": "https://www.webtickets.co.za/galileo-lineup",
       "location_label": "Playing at Allée Bleue Wine Estate"
+    },
+    {
+      "title": "Love Actually",
+      "detail_title": "Love Actually",
+      "url": "https://thegalileo.co.za/movie/love-actually/",
+      "source": "The Galileo Open Air Cinema",
+      "status": "open_air_cinema",
+      "status_label": "Open air cinema",
+      "release_date": "2026-12-20",
+      "event_date_text": "20 December 2026",
+      "day": "Sunday",
+      "venue": "Plaisir Wine Estate",
+      "doors_open": "17h00",
+      "movie_starts": "20h30",
+      "cinema_type": "PICNIC",
+      "age_restriction": "13 L N S",
+      "run_time": "2h15",
+      "runtime_minutes": "135",
+      "genre": "Comedy , Drama , Rom-Com , Romance",
+      "genres": [
+        "Comedy , Drama , Rom-Com , Romance"
+      ],
+      "overview": "Love Actually is a 2003 Christmas rom-com-drama featuring a beloved British ensemble cast. Set in the lead-up to Christmas, the story weaves together tales of first crushes, unexpected romance, enduring friendships and lasting love. Start the countdown to Christmas and Cape Town’s Dezemba season with this festive favourite under the stars.",
+      "synopsis": "Love Actually is a 2003 Christmas rom-com-drama featuring a beloved British ensemble cast. Set in the lead-up to Christmas, the story weaves together tales of first crushes, unexpected romance, enduring friendships and lasting love. Start the countdown to Christmas and Cape Town’s Dezemba season with this festive favourite under the stars.",
+      "image": "https://thegalileo.co.za/wp-content/uploads/2025/09/Love-Actually-2-copy-686x1030.webp",
+      "poster_url": "https://thegalileo.co.za/wp-content/uploads/2025/09/Love-Actually-2-copy-686x1030.webp",
+      "trailer_url": "https://www.youtube.com/watch?v=PP3g0WzGdQY",
+      "book_url": "https://www.webtickets.co.za/galileo-lineup",
+      "location_label": "Playing at Plaisir Wine Estate"
     }
   ]
 }

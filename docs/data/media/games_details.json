@@ -6190,24 +6190,6 @@
     ],
     "playtime_hours": 6
   },
-  "game_coop:bombanana": {
-    "title": "Bombanana",
-    "media_type": "game_coop",
-    "rawg_url": "https://rawg.io/games/bombanana",
-    "publishers": [],
-    "rating": 0.0,
-    "developers": [],
-    "genres": [
-      "Simulation"
-    ],
-    "metacritic": null,
-    "platforms": [],
-    "website_url": "",
-    "playtime_hours": 0,
-    "poster_url": "https://media.rawg.io/media/games/87f/87f93fdc4f0b2a2f0f40b494ac7395ca.jpg",
-    "release_date": "2026-09-02",
-    "description": "Bombanana! is a simulation game. It was originally released in 2026. Most rawgers rated the game as \"Recommended\"."
-  },
   "game_coop:borderlands": {
     "title": "Borderlands",
     "media_type": "game_coop",
@@ -6395,6 +6377,32 @@
     "metacritic": null,
     "description": "Film your friends doing scary things to become SpöökTube famous! (strongly advised to not go alone)."
   },
+  "game_coop:cracked": {
+    "title": "Cracked",
+    "media_type": "game_coop",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Indie"
+    ],
+    "platforms": [
+      "PC"
+    ],
+    "description": "Feedback on Discord About the GameWishlist and follow, if you're interested in Cracked Cracked is a difficult 2D Platformer. Dominate the leaderboards by completing the maps as fast as possible. Explore the abandoned Factory, the desert Pyramid and the jungle Temple.EXPLORE VARIOUS LOCATIONSFrom all the locations, you can choose which one to explore first.CUSTOMIZE YOUR CHARACTERIt's up to you how you want to customize your character.DOMINATE THE LEADERBOARDSFinish the maps as fast as you can and put your name on the leaderboard. You can either compete against your own personal best, your friends or the world.DEFEAT THE BOSSSave your friends by defeating the boss in every campaign's last map, and unlock them as a playable character. It's your choice who you think is worthy of being saved first. https://store.steampowered.com/app/2130750/Cracked/",
+    "rating": 0.0,
+    "playtime_hours": 0,
+    "website_url": "",
+    "release_date": "2022-10-12",
+    "rawg_url": "https://rawg.io/games/cracked-3",
+    "poster_url": "https://media.rawg.io/media/screenshots/f34/f34d2bd63e1423a8803bc67956fc75b9.jpg",
+    "metacritic": null,
+    "developers": [
+      "Void Chamber"
+    ],
+    "publishers": [
+      "Void Chamber"
+    ]
+  },
   "game_coop:deep rock galactic": {
     "title": "Deep Rock Galactic",
     "media_type": "game_coop",
@@ -6527,34 +6535,31 @@
     ],
     "playtime_hours": 0
   },
-  "game_coop:far far west waiting for final area": {
-    "title": "Far Far West [Waiting for Final Area]",
+  "game_coop:far far west": {
+    "title": "Far Far West",
     "media_type": "game_coop",
-    "rawg_url": "https://rawg.io/games/far-cry-2-fortunes-edition",
-    "publishers": [
-      "Ubisoft Entertainment"
-    ],
-    "rating": 3.5,
-    "developers": [
-      "Ubisoft",
-      "Ubisoft Montreal"
-    ],
     "genres": [
       "Action",
-      "Shooter"
+      "Adventure",
+      "Indie"
     ],
-    "metacritic": 85,
     "platforms": [
-      "Xbox 360",
-      "PC",
-      "PlayStation 3",
-      "Xbox One"
+      "PC"
     ],
-    "website_url": "http://farcry.us.ubi.com",
-    "playtime_hours": 2,
-    "poster_url": "https://media.rawg.io/media/games/89e/89e913f4ba5260cfb8b775667f81c23a.jpg",
-    "release_date": "2008-10-21",
-    "description": "Jump in the boots of a mercenary sent to an African country where the civil war breaks out. Your target is a notorious arms dealer that supplies both sides of the conflict. As the player arrives at the hotel, they pass out due to malaria. Waking up, you find your target standing over you, reading the mission briefing. The player is too weak to eliminate the arms dealer due to malaria-induced weakness. The Protagonist is left for dead by their target as shooting begins outside the hotel. Get out there, find the target and eliminate him. Far Cry 2 is the first game to feature an open world. It offers a large set of means of transportation. A day-night cycle is also featured. Far Cry 2 is a very realistic game featuring weapon degradation, dynamic weather, simulated fire, vegetation regeneration, the players even have to take out the physical map and GPS in order to find their way in the game world. A class-based multiplayer mode with up to 16 players is also featured."
+    "description": "Yee-haw, Cowboys! Team up in this chaotic 1-4 player co-op shooter. Journey to the Far Far West to blast monsters, sling spells, complete missions, and collect bounties. Work as a team to get in, get paid and get out (mostly) alive.",
+    "rating": 0.0,
+    "playtime_hours": 0,
+    "website_url": "",
+    "release_date": "2026-04-28",
+    "rawg_url": "https://rawg.io/games/far-far-west",
+    "poster_url": "https://media.rawg.io/media/screenshots/b1c/b1c249429ecaf020027f327c87ecd49c.jpg",
+    "metacritic": null,
+    "developers": [
+      "Evil Raptor"
+    ],
+    "publishers": [
+      "Fireshine Games"
+    ]
   },
   "game_coop:grounded 2": {
     "title": "Grounded 2",
@@ -6582,6 +6587,38 @@
       "Eidos Montreal"
     ],
     "playtime_hours": 12
+  },
+  "game_coop:gunfire reborn": {
+    "title": "Gunfire Reborn",
+    "media_type": "game_coop",
+    "genres": [
+      "Action",
+      "Shooter",
+      "Adventure",
+      "RPG",
+      "Indie"
+    ],
+    "platforms": [
+      "iOS",
+      "PC"
+    ],
+    "description": "About This Game: Gunfire Reborn is an Adventure level-based game featured with FPS, Roguelite and RPG. Players can control heros with different abilities to experience diverse Build gameplay, use randomly dropped weapons to adventure in random levels. This game can be played by single player, or Co-op up to four. In this game, players' experience in each level is random. Every restart means brand new experience. You will meet different heroes' talents, weapons and items, different checkpoints and combat rhythms in different levels. The game is still in Early Access. In the following time, we will gradually fix the bug, add more contents, and come up with new gameplays. Thanks all for your support! We will try our best to optimize our game.",
+    "rating": 3.9,
+    "playtime_hours": 7,
+    "website_url": "",
+    "release_date": "2020-05-22",
+    "rawg_url": "https://rawg.io/games/gunfire-reborn",
+    "poster_url": "https://media.rawg.io/media/screenshots/108/108628a1f93b1bceeaf3a2cb0146f103.jpg",
+    "metacritic": null,
+    "developers": [
+      "Duoyi",
+      "Duoyi (Hong Kong) Interactive Entertainment",
+      "Liwei Network"
+    ],
+    "publishers": [
+      "Duoyi (Hong Kong) Interactive Entertainment",
+      "Guangdong Liwei Network Technology"
+    ]
   },
   "game_coop:helldivers 2": {
     "title": "Helldivers 2",
@@ -7321,34 +7358,6 @@
     ],
     "playtime_hours": 0
   },
-  "game_couch_coop:moving out 2": {
-    "title": "Moving Out 2",
-    "media_type": "game_couch_coop",
-    "website_url": "https://www.movingout2.com/",
-    "rawg_url": "https://rawg.io/games/moving-out-2-2",
-    "rating": 3.8,
-    "metacritic": null,
-    "description": "Moving Out 2 is the wacky sequel to the world-famous physics-based moving simulator. Working as a solo F.A.R.T, or with up to three friends, slip into your Smooth Moves uniform and help the residents of Packmore, and beyond, to pack up and ship out! MULTI-DIMENSIONAL LOCAL & ONLINE MULTIPLAYER Friends who move together, groove together! Whether you fancy some local co-op action or a cross-play online multiplayer session, we’ve got you signed, sealed and delivered! NEW ADVENTURE We’re not in Packmore anymore… Via inter-dimensional portals you will explore new worlds filled with hilariously silly challenges and chaotic, rib-tickling action. FRESH CHARACTERS & RETURNING FAVOURITES Moving Out 2 features an entire new cast of extra lovable characters because Smooth Moves have signed up some new F.A.R.T recruits! Not to worry though, Rye Yu and Sidney are still on the payroll… IT'S FOR EVERYONE! Assist mode?! Check! A wide array of accessibility options?! Check! Loads of characters and countless finely tailored fits and skins for all you fashionistas?! Check! Check! Check!",
-    "genres": [
-      "Action",
-      "Simulation",
-      "Casual",
-      "Indie"
-    ],
-    "publishers": [
-      "Team17 Digital"
-    ],
-    "developers": [
-      "SMG Studio",
-      "Devm Games"
-    ],
-    "playtime_hours": 1,
-    "release_date": "2023-08-15",
-    "poster_url": "https://media.rawg.io/media/screenshots/775/7759b5cb0b6151184784a48474a165bb.jpg",
-    "platforms": [
-      "PC"
-    ]
-  },
   "game_couch_coop:overcooked": {
     "title": "Overcooked",
     "media_type": "game_couch_coop",
@@ -7468,34 +7477,6 @@
     ],
     "playtime_hours": 5
   },
-  "game_couch_coop:reanimal": {
-    "title": "Reanimal",
-    "media_type": "game_couch_coop",
-    "rating": 0.0,
-    "poster_url": "https://media.rawg.io/media/screenshots/85e/85e3adff9ccfa6713ea51d90bd797655.jpg",
-    "platforms": [
-      "PC",
-      "macOS",
-      "Linux"
-    ],
-    "website_url": "https://reanimal.thqnordic.com/",
-    "release_date": "2022-01-16",
-    "description": "The original creators of Little Nightmares™ & Little Nightmares™ II have returned to take you on a more terrifying journey than ever before. In this co-op horror adventure game, you play as a brother & sister who go through hell to rescue their missing friends. Exploring by boat and on land, you must use your wits to survive, work together to escape the hellish island, and the dark secret that haunts you.",
-    "genres": [
-      "Adventure"
-    ],
-    "rawg_url": "https://rawg.io/games/reanimated",
-    "developers": [
-      "Tarsier Studios"
-    ],
-    "metacritic": null,
-    "publishers": [
-      "THQ Nordic",
-      "Amplifier Studios",
-      "Amplifier Game Invest"
-    ],
-    "playtime_hours": 5
-  },
   "game_couch_coop:rocket league": {
     "title": "Rocket League",
     "media_type": "game_couch_coop",
@@ -7526,35 +7507,6 @@
       "Psyonix"
     ],
     "playtime_hours": 21
-  },
-  "game_couch_coop:sonic racing crossworlds": {
-    "title": "Sonic Racing: CrossWorlds",
-    "media_type": "game_couch_coop",
-    "rating": 3.2,
-    "poster_url": "https://media.rawg.io/media/games/8e8/8e839d5e075f0b94cd064c7d5e46f945.jpg",
-    "platforms": [
-      "PC",
-      "PlayStation 5",
-      "PlayStation 4",
-      "Nintendo Switch"
-    ],
-    "website_url": "https://asia.sega.com/SonicRacingCrossWorlds/en/",
-    "release_date": "2025-09-25",
-    "description": "Get ready for races that transcend dimensions! Sonic has traveled to all kinds of worlds over the years, but when the Travel Rings bring him to the multiverse, a brand-new adventure, unpredivtable races, and wild competitions await!",
-    "genres": [
-      "Racing",
-      "Adventure",
-      "Action"
-    ],
-    "rawg_url": "https://rawg.io/games/sonic-racing-crossworlds",
-    "developers": [
-      "Sonic Team"
-    ],
-    "metacritic": null,
-    "publishers": [
-      "SEGA"
-    ],
-    "playtime_hours": 71
   },
   "game_couch_coop:split fiction": {
     "title": "Split Fiction",
