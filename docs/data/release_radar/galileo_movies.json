@@ -3,35 +3,6 @@
   "theatre": "The Galileo Open Air Cinema",
   "items": [
     {
-      "title": "The Proposal",
-      "detail_title": "The Proposal",
-      "url": "https://thegalileo.co.za/movie/the-proposal-3/",
-      "source": "The Galileo Open Air Cinema",
-      "status": "open_air_cinema",
-      "status_label": "Open air cinema",
-      "release_date": "2026-12-10",
-      "event_date_text": "10 December 2026",
-      "day": "Thursday",
-      "venue": "Kirstenbosch Garden",
-      "doors_open": "18h00",
-      "movie_starts": "20h15",
-      "cinema_type": "PICNIC",
-      "age_restriction": "13 PG L",
-      "run_time": "1h44",
-      "runtime_minutes": "104",
-      "genre": "Comedy , Rom-Com , Romance",
-      "genres": [
-        "Comedy , Rom-Com , Romance"
-      ],
-      "overview": "The Proposal is a 2009 romantic comedy starring Sandra Bullock and Ryan Reynolds. When a demanding book editor faces deportation to Canada, she convinces her unsuspecting assistant to marry her so she can stay in the U.S. What begins as a marriage of convenience soon becomes hilariously complicated. The film also stars Betty White, Mary Steenburgen and Craig T. Nelson.",
-      "synopsis": "The Proposal is a 2009 romantic comedy starring Sandra Bullock and Ryan Reynolds. When a demanding book editor faces deportation to Canada, she convinces her unsuspecting assistant to marry her so she can stay in the U.S. What begins as a marriage of convenience soon becomes hilariously complicated. The film also stars Betty White, Mary Steenburgen and Craig T. Nelson.",
-      "image": "https://thegalileo.co.za/wp-content/uploads/2025/09/The-Proposal-copy-686x1030.webp",
-      "poster_url": "https://thegalileo.co.za/wp-content/uploads/2025/09/The-Proposal-copy-686x1030.webp",
-      "trailer_url": "https://www.youtube.com/watch?v=jHraHCjK094",
-      "book_url": "https://www.webtickets.co.za/galileo-lineup",
-      "location_label": "Playing at Kirstenbosch Garden"
-    },
-    {
       "title": "How To Train Your Dragon",
       "detail_title": "How To Train Your Dragon",
       "url": "https://thegalileo.co.za/movie/how-to-train-your-dragon/",
@@ -291,6 +262,35 @@
       "trailer_url": "https://www.youtube.com/watch?v=PP3g0WzGdQY",
       "book_url": "https://www.webtickets.co.za/galileo-lineup",
       "location_label": "Playing at Plaisir Wine Estate"
+    },
+    {
+      "title": "Spirited",
+      "detail_title": "Spirited",
+      "url": "https://thegalileo.co.za/movie/spirited/",
+      "source": "The Galileo Open Air Cinema",
+      "status": "open_air_cinema",
+      "status_label": "Open air cinema",
+      "release_date": "2026-12-21",
+      "event_date_text": "21 December 2026",
+      "day": "Monday",
+      "venue": "Kirstenbosch Garden",
+      "doors_open": "18h00",
+      "movie_starts": "20h30",
+      "cinema_type": "PICNIC",
+      "age_restriction": "PG",
+      "run_time": "2h07",
+      "runtime_minutes": "127",
+      "genre": "Comedy , Musical/Dance",
+      "genres": [
+        "Comedy , Musical/Dance"
+      ],
+      "overview": "Spirited is a 2022 Christmas musical comedy starring Will Ferrell and Ryan Reynolds. A modern twist on Charles Dickens’s A Christmas Carol , it follows the Ghost of Christmas Present as he sets out to redeem the seemingly unredeemable Clint Briggs, only to find his own past unexpectedly brought into the spotlight.",
+      "synopsis": "Spirited is a 2022 Christmas musical comedy starring Will Ferrell and Ryan Reynolds. A modern twist on Charles Dickens’s A Christmas Carol , it follows the Ghost of Christmas Present as he sets out to redeem the seemingly unredeemable Clint Briggs, only to find his own past unexpectedly brought into the spotlight.",
+      "image": "https://thegalileo.co.za/wp-content/uploads/2024/09/The-Galileo-Open-Air-Cinema-Movie-spirited-686x1030.webp",
+      "poster_url": "https://thegalileo.co.za/wp-content/uploads/2024/09/The-Galileo-Open-Air-Cinema-Movie-spirited-686x1030.webp",
+      "trailer_url": "https://www.youtube.com/watch?v=Hmh6nGYKCEs",
+      "book_url": "https://www.webtickets.co.za/galileo-lineup",
+      "location_label": "Playing at Kirstenbosch Garden"
     }
   ]
 }

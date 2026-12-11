@@ -2,6 +2,14 @@
   "source": "https://api.rawg.io/api/games",
   "new_releases": [
     {
+      "title": "Path of Exile 2",
+      "url": "https://rawg.io/games/path-of-exile-2",
+      "image": "https://media.rawg.io/media/games/401/4010e56adceb7db58ba42d1189796d5e.jpg",
+      "release_date": "2026-12-11",
+      "rating": "3.5",
+      "platforms": "PC"
+    },
+    {
       "title": "Taboo University Book Two",
       "url": "https://rawg.io/games/taboo-university-book-two",
       "image": "https://media.rawg.io/media/screenshots/b55/b55a2ff7380808c2d7bbafd6216cd716.jpg",
@@ -392,25 +400,9 @@
       "release_date": "2026-11-16",
       "rating": "0.0",
       "platforms": "PC"
-    },
-    {
-      "title": "ParkingWars",
-      "url": "https://rawg.io/games/parkingwars",
-      "image": "https://media.rawg.io/media/screenshots/6d3/6d3265c10b0ef3aa14a4ab9069634d68.jpg",
-      "release_date": "2026-11-15",
-      "rating": "0.0",
-      "platforms": "PC"
     }
   ],
   "coming_soon": [
-    {
-      "title": "Path of Exile 2",
-      "url": "https://rawg.io/games/path-of-exile-2",
-      "image": "https://media.rawg.io/media/games/401/4010e56adceb7db58ba42d1189796d5e.jpg",
-      "release_date": "2026-12-11",
-      "rating": "3.5",
-      "platforms": "PC"
-    },
     {
       "title": "Sanitarium Enhanced",
       "url": "https://rawg.io/games/sanitarium-enhanced",
@@ -506,6 +498,14 @@
       "release_date": "2027-01-20",
       "rating": "0.0",
       "platforms": "PC"
+    },
+    {
+      "title": "Forza Horizon 6: Racers Paradise",
+      "url": "https://rawg.io/games/forza-horizon-6-racers-paradise",
+      "image": "https://media.rawg.io/media/screenshots/b3d/b3d6797c718f5b51e6859306914364c8.jpg",
+      "release_date": "2027-01-21",
+      "rating": "0.0",
+      "platforms": "PC, PlayStation 5, Xbox Series S/X"
     },
     {
       "title": "Ardenfall",
@@ -610,6 +610,14 @@
       "release_date": "2027-03-05",
       "rating": "0.0",
       "platforms": ""
+    },
+    {
+      "title": "Clutch (2027)",
+      "url": "https://rawg.io/games/clutch-2027",
+      "image": "https://media.rawg.io/media/screenshots/ec8/ec89db4b4184dc1850b265b324faf4bf.jpg",
+      "release_date": "2027-03-08",
+      "rating": "0.0",
+      "platforms": "PC, PlayStation 5, Xbox Series S/X"
     },
     {
       "title": "Trainwatch",
