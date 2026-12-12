@@ -1,5 +1,74 @@
 {
   "window_started_at": "2026-12-11T21:01:24.941790+00:00",
   "last_sent_at": "2026-12-11T21:01:24.941790+00:00",
-  "sources": {}
+  "sources": {
+    "one-piece/bigbang": {
+      "label": "Big Bang",
+      "runs": 1,
+      "item_count": 138,
+      "added": {},
+      "removed": {
+        "docs/data/one_piece/missing_cards.json|https://bigbangshop.co.za/collections/one-piece-single-cards/products/mr-2-bon-kureibentham-tr-op18-049-the-dominance-of-god-foil": "Mr.2.Bon.Kurei(Bentham) (TR) (OP18-049) - The Dominance of God Foil",
+        "docs/data/one_piece/missing_cards.json|https://bigbangshop.co.za/collections/one-piece-single-cards/products/ill-make-the-call-alternate-art-op18-096-the-dominance-of-god-foil": "I'll Make the Call (Alternate Art) (OP18-096) - The Dominance of God Foil",
+        "docs/data/one_piece/missing_cards.json|https://bigbangshop.co.za/collections/one-piece-single-cards/products/don-card-extra-booster-one-piece-heroines-edition-vol-2-foil": "DON!! Card - Extra Booster: One Piece Heroines Edition Vol. 2 Foil"
+      },
+      "updated": {
+        "docs/data/one_piece/missing_cards.json|https://bigbangshop.co.za/collections/one-piece-single-cards/products/saint-gunko-065-op18-065-the-dominance-of-god-foil": "Saint Gunko (065) (OP18-065) - The Dominance of God Foil",
+        "docs/data/one_piece/missing_cards.json|https://bigbangshop.co.za/collections/one-piece-single-cards/products/don-card-alternate-art-extra-booster-one-piece-heroines-edition-vol-2-foil": "DON!! Card (Alternate Art) - Extra Booster: One Piece Heroines Edition Vol. 2 Foil",
+        "docs/data/one_piece/missing_cards.json|https://bigbangshop.co.za/collections/one-piece-single-cards/products/loki-op17-119-the-worlds-strongest-warriors-foil": "Loki (OP17-119) - The World's Strongest Warriors Foil",
+        "docs/data/one_piece/missing_cards.json|https://bigbangshop.co.za/collections/one-piece-single-cards/products/saint-gunko-084-alternate-art-op18-084-the-dominance-of-god-foil": "Saint Gunko (084) (Alternate Art) (OP18-084) - The Dominance of God Foil",
+        "docs/data/one_piece/missing_cards.json|https://bigbangshop.co.za/collections/one-piece-single-cards/products/saint-gunko-084-sp-op18-084-the-dominance-of-god-foil": "Saint Gunko (084) (SP) (OP18-084) - The Dominance of God Foil",
+        "docs/data/one_piece/missing_cards.json|https://bigbangshop.co.za/collections/one-piece-single-cards/products/iceburg-alternate-art-op18-061-the-dominance-of-god-foil": "Iceburg (Alternate Art) (OP18-061) - The Dominance of God Foil",
+        "docs/data/one_piece/missing_cards.json|https://bigbangshop.co.za/collections/one-piece-single-cards/products/monkey-d-luffy-eb02-061-reprint-premium-booster-the-best-vol-2": "Monkey.D.Luffy (EB02-061) (Reprint) [Premium Booster -The Best- Vol. 2]",
+        "docs/data/one_piece/missing_cards.json|https://bigbangshop.co.za/collections/one-piece-single-cards/products/karoo-004-alternate-art-op18-004-the-dominance-of-god-foil": "Karoo (004) (Alternate Art) (OP18-004) - The Dominance of God Foil"
+      }
+    },
+    "one-piece/collectiverse": {
+      "label": "Collectiverse",
+      "runs": 1,
+      "item_count": 1,
+      "added": {},
+      "removed": {},
+      "updated": {}
+    },
+    "one-piece/geekhaven": {
+      "label": "Geek Haven",
+      "runs": 1,
+      "item_count": 0,
+      "added": {},
+      "removed": {},
+      "updated": {}
+    },
+    "one-piece/knightly": {
+      "label": "Knightly Gaming",
+      "runs": 1,
+      "item_count": 28,
+      "added": {},
+      "removed": {},
+      "updated": {
+        "docs/data/one_piece/missing_cards.json|https://www.knightlygaming.co.za/collections/one-piece-singles/products/trafalgar-law-p-088-pirate-foil-premium-booster-the-best-vol-2": "Trafalgar Law (P-088) (Pirate Foil) [Premium Booster -The Best- Vol. 2]",
+        "docs/data/one_piece/missing_cards.json|https://www.knightlygaming.co.za/collections/one-piece-singles/products/thousand-sunny-starter-deck-red-monkey-d-luffy": "Thousand Sunny [Starter Deck: RED Monkey.D.Luffy]",
+        "docs/data/one_piece/missing_cards.json|https://www.knightlygaming.co.za/collections/one-piece-singles/products/trafalgar-law-alternate-art-extra-booster-one-piece-heroines-edition": "Trafalgar Law (Alternate Art) [Extra Booster: One Piece Heroines Edition]",
+        "docs/data/one_piece/missing_cards.json|https://www.knightlygaming.co.za/collections/one-piece-singles/products/sanji-pudding-extra-booster-memorial-collection": "Sanji & Pudding [Extra Booster: Anime 25th Collection]",
+        "docs/data/one_piece/missing_cards.json|https://www.knightlygaming.co.za/collections/one-piece-singles/products/donquixote-doflamingo-parallel-royal-blood": "Donquixote Doflamingo (Parallel) [Royal Blood]",
+        "docs/data/one_piece/missing_cards.json|https://www.knightlygaming.co.za/collections/one-piece-singles/products/don-card-alternate-art-legacy-of-the-master": "DON!! Card (Alternate Art) [Legacy of the Master]"
+      }
+    },
+    "one-piece/tanuki": {
+      "label": "Tanuki Games",
+      "runs": 1,
+      "item_count": 1,
+      "added": {},
+      "removed": {},
+      "updated": {}
+    },
+    "one-piece/products": {
+      "label": "Official products",
+      "runs": 1,
+      "item_count": 194,
+      "added": {},
+      "removed": {},
+      "updated": {}
+    }
+  }
 }

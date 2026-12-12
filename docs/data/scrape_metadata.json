@@ -194,9 +194,9 @@
         "/opt/hostedtoolcache/Python/3.13.18/x64/bin/python",
         "services/one_piece/update_collection.py"
       ],
-      "duration_seconds": 1.432,
+      "duration_seconds": 1.251,
       "item_count": 2,
-      "last_scraped_at": "2026-12-11T11:13:21.817504+00:00",
+      "last_scraped_at": "2026-12-12T04:37:12.250843+00:00",
       "module": "one-piece",
       "source": "collection",
       "status": "ok"
@@ -209,9 +209,9 @@
         "tanuki",
         "--skip-products"
       ],
-      "duration_seconds": 3.077,
-      "item_count": 173,
-      "last_scraped_at": "2026-12-11T11:13:23.426207+00:00",
+      "duration_seconds": 19.222,
+      "item_count": 170,
+      "last_scraped_at": "2026-12-12T04:37:30.185655+00:00",
       "module": "one-piece",
       "source": "tanuki",
       "status": "ok"
@@ -223,9 +223,9 @@
         "--pages",
         "1"
       ],
-      "duration_seconds": 1.045,
+      "duration_seconds": 1.176,
       "item_count": 194,
-      "last_scraped_at": "2026-12-11T11:13:24.481847+00:00",
+      "last_scraped_at": "2026-12-12T04:37:31.388390+00:00",
       "module": "one-piece",
       "source": "products",
       "status": "ok"
@@ -1066,18 +1066,9 @@
         "bigbang",
         "--skip-products"
       ],
-      "duration_seconds": 6.737,
-      "finished_at": "2026-12-11T11:13:03.850860+00:00",
+      "duration_seconds": 5.709,
+      "finished_at": "2026-12-12T04:36:58.093404+00:00",
       "history": [
-        {
-          "added": 3,
-          "duration_seconds": 5.577,
-          "finished_at": "2026-12-10T04:44:05.367211+00:00",
-          "item_count": 89,
-          "removed": 1,
-          "scraped_at": "2026-12-10T04:44:05.367211+00:00",
-          "started_at": "2026-12-10T04:43:59.789844+00:00"
-        },
         {
           "added": 56,
           "duration_seconds": 80.887,
@@ -1095,16 +1086,25 @@
           "removed": 2,
           "scraped_at": "2026-12-11T11:13:03.850860+00:00",
           "started_at": "2026-12-11T11:12:57.113827+00:00"
+        },
+        {
+          "added": 0,
+          "duration_seconds": 5.709,
+          "finished_at": "2026-12-12T04:36:58.093404+00:00",
+          "item_count": 138,
+          "removed": 3,
+          "scraped_at": "2026-12-12T04:36:58.093404+00:00",
+          "started_at": "2026-12-12T04:36:52.384887+00:00"
         }
       ],
-      "item_count": 141,
-      "last_scraped_at": "2026-12-11T11:13:03.850860+00:00",
+      "item_count": 138,
+      "last_scraped_at": "2026-12-12T04:36:58.093404+00:00",
       "module": "one-piece",
       "outputs": [
         "docs/data/one_piece/missing_cards.json"
       ],
       "source": "bigbang",
-      "started_at": "2026-12-11T11:12:57.113827+00:00",
+      "started_at": "2026-12-12T04:36:52.384887+00:00",
       "status": "ok"
     },
     "one-piece/collection": {
@@ -1112,8 +1112,8 @@
         "/opt/hostedtoolcache/Python/3.13.18/x64/bin/python",
         "services/one_piece/update_collection.py"
       ],
-      "duration_seconds": 1.432,
-      "finished_at": "2026-12-11T11:13:21.817504+00:00",
+      "duration_seconds": 1.251,
+      "finished_at": "2026-12-12T04:37:12.250843+00:00",
       "history": [
         {
           "added": null,
@@ -1125,13 +1125,13 @@
         }
       ],
       "item_count": 2,
-      "last_scraped_at": "2026-12-11T11:13:21.817504+00:00",
+      "last_scraped_at": "2026-12-12T04:37:12.250843+00:00",
       "module": "one-piece",
       "outputs": [
         "docs/data/one_piece/collection.json"
       ],
       "source": "collection",
-      "started_at": "2026-12-11T11:13:20.385868+00:00",
+      "started_at": "2026-12-12T04:37:10.999999+00:00",
       "status": "ok"
     },
     "one-piece/collectiverse": {
@@ -1142,18 +1142,9 @@
         "collectiverse",
         "--skip-products"
       ],
-      "duration_seconds": 5.441,
-      "finished_at": "2026-12-11T11:13:09.299562+00:00",
+      "duration_seconds": 3.459,
+      "finished_at": "2026-12-12T04:37:01.586522+00:00",
       "history": [
-        {
-          "added": 0,
-          "duration_seconds": 3.568,
-          "finished_at": "2026-12-10T04:44:08.944228+00:00",
-          "item_count": 1,
-          "removed": 0,
-          "scraped_at": "2026-12-10T04:44:08.944228+00:00",
-          "started_at": "2026-12-10T04:44:05.376020+00:00"
-        },
         {
           "added": 0,
           "duration_seconds": 6.115,
@@ -1171,16 +1162,25 @@
           "removed": 0,
           "scraped_at": "2026-12-11T11:13:09.299562+00:00",
           "started_at": "2026-12-11T11:13:03.858511+00:00"
+        },
+        {
+          "added": 0,
+          "duration_seconds": 3.459,
+          "finished_at": "2026-12-12T04:37:01.586522+00:00",
+          "item_count": 1,
+          "removed": 0,
+          "scraped_at": "2026-12-12T04:37:01.586522+00:00",
+          "started_at": "2026-12-12T04:36:58.127389+00:00"
         }
       ],
       "item_count": 1,
-      "last_scraped_at": "2026-12-11T11:13:09.299562+00:00",
+      "last_scraped_at": "2026-12-12T04:37:01.586522+00:00",
       "module": "one-piece",
       "outputs": [
         "docs/data/one_piece/missing_cards.json"
       ],
       "source": "collectiverse",
-      "started_at": "2026-12-11T11:13:03.858511+00:00",
+      "started_at": "2026-12-12T04:36:58.127389+00:00",
       "status": "ok"
     },
     "one-piece/geekhaven": {
@@ -1191,18 +1191,9 @@
         "geekhaven",
         "--skip-products"
       ],
-      "duration_seconds": 3.58,
-      "finished_at": "2026-12-11T11:13:12.886779+00:00",
+      "duration_seconds": 2.842,
+      "finished_at": "2026-12-12T04:37:04.456550+00:00",
       "history": [
-        {
-          "added": 0,
-          "duration_seconds": 3.064,
-          "finished_at": "2026-12-10T04:44:12.023566+00:00",
-          "item_count": 0,
-          "removed": 0,
-          "scraped_at": "2026-12-10T04:44:12.023566+00:00",
-          "started_at": "2026-12-10T04:44:08.959544+00:00"
-        },
         {
           "added": 0,
           "duration_seconds": 3.671,
@@ -1220,16 +1211,25 @@
           "removed": 0,
           "scraped_at": "2026-12-11T11:13:12.886779+00:00",
           "started_at": "2026-12-11T11:13:09.306618+00:00"
+        },
+        {
+          "added": 0,
+          "duration_seconds": 2.842,
+          "finished_at": "2026-12-12T04:37:04.456550+00:00",
+          "item_count": 0,
+          "removed": 0,
+          "scraped_at": "2026-12-12T04:37:04.456550+00:00",
+          "started_at": "2026-12-12T04:37:01.614068+00:00"
         }
       ],
       "item_count": 0,
-      "last_scraped_at": "2026-12-11T11:13:12.886779+00:00",
+      "last_scraped_at": "2026-12-12T04:37:04.456550+00:00",
       "module": "one-piece",
       "outputs": [
         "docs/data/one_piece/missing_cards.json"
       ],
       "source": "geekhaven",
-      "started_at": "2026-12-11T11:13:09.306618+00:00",
+      "started_at": "2026-12-12T04:37:01.614068+00:00",
       "status": "ok"
     },
     "one-piece/knightly": {
@@ -1240,18 +1240,9 @@
         "knightly",
         "--skip-products"
       ],
-      "duration_seconds": 7.448,
-      "finished_at": "2026-12-11T11:13:20.341847+00:00",
+      "duration_seconds": 6.467,
+      "finished_at": "2026-12-12T04:37:10.949806+00:00",
       "history": [
-        {
-          "added": 0,
-          "duration_seconds": 7.924,
-          "finished_at": "2026-12-10T04:44:19.961231+00:00",
-          "item_count": 28,
-          "removed": 0,
-          "scraped_at": "2026-12-10T04:44:19.961231+00:00",
-          "started_at": "2026-12-10T04:44:12.036786+00:00"
-        },
         {
           "added": 0,
           "duration_seconds": 6.132,
@@ -1269,16 +1260,25 @@
           "removed": 0,
           "scraped_at": "2026-12-11T11:13:20.341847+00:00",
           "started_at": "2026-12-11T11:13:12.893986+00:00"
+        },
+        {
+          "added": 0,
+          "duration_seconds": 6.467,
+          "finished_at": "2026-12-12T04:37:10.949806+00:00",
+          "item_count": 28,
+          "removed": 0,
+          "scraped_at": "2026-12-12T04:37:10.949806+00:00",
+          "started_at": "2026-12-12T04:37:04.482771+00:00"
         }
       ],
       "item_count": 28,
-      "last_scraped_at": "2026-12-11T11:13:20.341847+00:00",
+      "last_scraped_at": "2026-12-12T04:37:10.949806+00:00",
       "module": "one-piece",
       "outputs": [
         "docs/data/one_piece/missing_cards.json"
       ],
       "source": "knightly",
-      "started_at": "2026-12-11T11:13:12.893986+00:00",
+      "started_at": "2026-12-12T04:37:04.482771+00:00",
       "status": "ok"
     },
     "one-piece/marvellous": {
@@ -1326,18 +1326,9 @@
         "--pages",
         "1"
       ],
-      "duration_seconds": 1.045,
-      "finished_at": "2026-12-11T11:13:24.481847+00:00",
+      "duration_seconds": 1.176,
+      "finished_at": "2026-12-12T04:37:31.388390+00:00",
       "history": [
-        {
-          "added": 0,
-          "duration_seconds": 1.419,
-          "finished_at": "2026-12-10T04:44:42.848449+00:00",
-          "item_count": 194,
-          "removed": 0,
-          "scraped_at": "2026-12-10T04:44:42.848449+00:00",
-          "started_at": "2026-12-10T04:44:41.429532+00:00"
-        },
         {
           "added": 0,
           "duration_seconds": 0.805,
@@ -1355,16 +1346,25 @@
           "removed": 0,
           "scraped_at": "2026-12-11T11:13:24.481847+00:00",
           "started_at": "2026-12-11T11:13:23.437106+00:00"
+        },
+        {
+          "added": 0,
+          "duration_seconds": 1.176,
+          "finished_at": "2026-12-12T04:37:31.388390+00:00",
+          "item_count": 194,
+          "removed": 0,
+          "scraped_at": "2026-12-12T04:37:31.388390+00:00",
+          "started_at": "2026-12-12T04:37:30.212425+00:00"
         }
       ],
       "item_count": 194,
-      "last_scraped_at": "2026-12-11T11:13:24.481847+00:00",
+      "last_scraped_at": "2026-12-12T04:37:31.388390+00:00",
       "module": "one-piece",
       "outputs": [
         "docs/data/one_piece/products.json"
       ],
       "source": "products",
-      "started_at": "2026-12-11T11:13:23.437106+00:00",
+      "started_at": "2026-12-12T04:37:30.212425+00:00",
       "status": "ok"
     },
     "one-piece/tanuki": {
@@ -1375,18 +1375,9 @@
         "tanuki",
         "--skip-products"
       ],
-      "duration_seconds": 3.077,
-      "finished_at": "2026-12-11T11:13:23.426207+00:00",
+      "duration_seconds": 19.222,
+      "finished_at": "2026-12-12T04:37:30.185655+00:00",
       "history": [
-        {
-          "added": 0,
-          "duration_seconds": 21.459,
-          "finished_at": "2026-12-10T04:44:41.424411+00:00",
-          "item_count": 1,
-          "removed": 0,
-          "scraped_at": "2026-12-10T04:44:41.424411+00:00",
-          "started_at": "2026-12-10T04:44:19.965780+00:00"
-        },
         {
           "added": 0,
           "duration_seconds": 15.097,
@@ -1404,16 +1395,25 @@
           "removed": 0,
           "scraped_at": "2026-12-11T11:13:23.426207+00:00",
           "started_at": "2026-12-11T11:13:20.349133+00:00"
+        },
+        {
+          "added": 0,
+          "duration_seconds": 19.222,
+          "finished_at": "2026-12-12T04:37:30.185655+00:00",
+          "item_count": 1,
+          "removed": 0,
+          "scraped_at": "2026-12-12T04:37:30.185655+00:00",
+          "started_at": "2026-12-12T04:37:10.963881+00:00"
         }
       ],
       "item_count": 1,
-      "last_scraped_at": "2026-12-11T11:13:23.426207+00:00",
+      "last_scraped_at": "2026-12-12T04:37:30.185655+00:00",
       "module": "one-piece",
       "outputs": [
         "docs/data/one_piece/missing_cards.json"
       ],
       "source": "tanuki",
-      "started_at": "2026-12-11T11:13:20.349133+00:00",
+      "started_at": "2026-12-12T04:37:10.963881+00:00",
       "status": "ok"
     },
     "release-radar/coming-soon": {
@@ -1899,6 +1899,6 @@
       "status": "ok"
     }
   },
-  "updated_at": "2026-12-11T21:01:23.693777+00:00",
+  "updated_at": "2026-12-12T04:37:31.388390+00:00",
   "version": 1
 }
