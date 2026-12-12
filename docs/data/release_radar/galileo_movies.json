@@ -3,35 +3,6 @@
   "theatre": "The Galileo Open Air Cinema",
   "items": [
     {
-      "title": "How To Train Your Dragon",
-      "detail_title": "How To Train Your Dragon",
-      "url": "https://thegalileo.co.za/movie/how-to-train-your-dragon/",
-      "source": "The Galileo Open Air Cinema",
-      "status": "open_air_cinema",
-      "status_label": "Open air cinema",
-      "release_date": "2026-12-11",
-      "event_date_text": "11 December 2026",
-      "day": "Friday",
-      "venue": "Rhebokskloof Wine Estate",
-      "doors_open": "18h00",
-      "movie_starts": "20h15",
-      "cinema_type": "PICNIC",
-      "age_restriction": "10-12 PG",
-      "run_time": "2h05",
-      "runtime_minutes": "125",
-      "genre": "Adventure , Animation , Family Friendly",
-      "genres": [
-        "Adventure , Animation , Family Friendly"
-      ],
-      "overview": "How to Train Your Dragon is a 2010 animated fantasy adventure set in the mythical Viking village of Berk. Hiccup, a young Viking determined to become a dragon slayer, befriends a rare Night Fury dragon named Toothless and soon discovers that everything his village believes about dragons may be wrong.",
-      "synopsis": "How to Train Your Dragon is a 2010 animated fantasy adventure set in the mythical Viking village of Berk. Hiccup, a young Viking determined to become a dragon slayer, befriends a rare Night Fury dragon named Toothless and soon discovers that everything his village believes about dragons may be wrong.",
-      "image": "https://thegalileo.co.za/wp-content/uploads/2026/09/How-To-Train-Your-Dragon.webp",
-      "poster_url": "https://thegalileo.co.za/wp-content/uploads/2026/09/How-To-Train-Your-Dragon.webp",
-      "trailer_url": "https://www.youtube.com/watch?v=1huZhKwhIQc",
-      "book_url": "https://www.webtickets.co.za/galileo-lineup",
-      "location_label": "Playing at Rhebokskloof Wine Estate"
-    },
-    {
       "title": "Jurassic Park",
       "detail_title": "Jurassic Park",
       "url": "https://thegalileo.co.za/movie/jurassic-park/",
@@ -90,8 +61,8 @@
       "location_label": "Playing at Claremont Cricket Club"
     },
     {
-      "title": "Love Actually",
-      "detail_title": "Love Actually",
+      "title": "Love Actually – SOLD OUT",
+      "detail_title": "Love Actually – SOLD OUT",
       "url": "https://thegalileo.co.za/movie/love-actually-2/",
       "source": "The Galileo Open Air Cinema",
       "status": "open_air_cinema",
@@ -289,6 +260,35 @@
       "image": "https://thegalileo.co.za/wp-content/uploads/2024/09/The-Galileo-Open-Air-Cinema-Movie-spirited-686x1030.webp",
       "poster_url": "https://thegalileo.co.za/wp-content/uploads/2024/09/The-Galileo-Open-Air-Cinema-Movie-spirited-686x1030.webp",
       "trailer_url": "https://www.youtube.com/watch?v=Hmh6nGYKCEs",
+      "book_url": "https://www.webtickets.co.za/galileo-lineup",
+      "location_label": "Playing at Kirstenbosch Garden"
+    },
+    {
+      "title": "The Holiday",
+      "detail_title": "The Holiday",
+      "url": "https://thegalileo.co.za/movie/the-holiday/",
+      "source": "The Galileo Open Air Cinema",
+      "status": "open_air_cinema",
+      "status_label": "Open air cinema",
+      "release_date": "2026-12-22",
+      "event_date_text": "22 December 2026",
+      "day": "Tuesday",
+      "venue": "Kirstenbosch Garden",
+      "doors_open": "18h00",
+      "movie_starts": "20h30",
+      "cinema_type": "PICNIC",
+      "age_restriction": "PG L",
+      "run_time": "2h16",
+      "runtime_minutes": "136",
+      "genre": "Drama , Rom-Com , Romance",
+      "genres": [
+        "Drama , Rom-Com , Romance"
+      ],
+      "overview": "The Holiday is a romantic comedy filmed in both California and England and stars Kate Winslet and Cameron Diaz as Iris and Amanda. The two lovelorn women from opposite sides of the Atlantic Ocean, arrange a house-swop to escape heartbreak during the Christmas and holiday season. However, their lives change unexpectedly when they meet and fall in love.",
+      "synopsis": "The Holiday is a romantic comedy filmed in both California and England and stars Kate Winslet and Cameron Diaz as Iris and Amanda. The two lovelorn women from opposite sides of the Atlantic Ocean, arrange a house-swop to escape heartbreak during the Christmas and holiday season. However, their lives change unexpectedly when they meet and fall in love.",
+      "image": "https://thegalileo.co.za/wp-content/uploads/2024/09/The-Galileo-Open-Air-Cinema-Movie-the-holiday--686x1030.webp",
+      "poster_url": "https://thegalileo.co.za/wp-content/uploads/2024/09/The-Galileo-Open-Air-Cinema-Movie-the-holiday--686x1030.webp",
+      "trailer_url": "https://www.youtube.com/watch?v=wk9caHO3pW0",
       "book_url": "https://www.webtickets.co.za/galileo-lineup",
       "location_label": "Playing at Kirstenbosch Garden"
     }
