@@ -2,6 +2,14 @@
   "source": "https://api.rawg.io/api/games",
   "new_releases": [
     {
+      "title": "Sanitarium Enhanced",
+      "url": "https://rawg.io/games/sanitarium-enhanced",
+      "image": "https://media.rawg.io/media/screenshots/c1d/c1d14ef245bd9a4a83a96ff90e1986e7.jpg",
+      "release_date": "2026-12-14",
+      "rating": "0.0",
+      "platforms": "PC"
+    },
+    {
       "title": "Path of Exile 2",
       "url": "https://rawg.io/games/path-of-exile-2",
       "image": "https://media.rawg.io/media/games/401/4010e56adceb7db58ba42d1189796d5e.jpg",
@@ -370,6 +378,14 @@
       "platforms": "PC"
     },
     {
+      "title": "Am I Nima",
+      "url": "https://rawg.io/games/am-i-nima",
+      "image": "https://media.rawg.io/media/screenshots/fe1/fe1449a730aece82b46ac9d7d479c2d4.jpg",
+      "release_date": "2026-11-27",
+      "rating": "0.0",
+      "platforms": "PC, macOS"
+    },
+    {
       "title": "Pocket Milf",
       "url": "https://rawg.io/games/pocket-milf",
       "image": "https://media.rawg.io/media/screenshots/0c7/0c75010da877f34d72ee21131829a4bf.jpg",
@@ -384,33 +400,9 @@
       "release_date": "2026-11-27",
       "rating": "0.0",
       "platforms": "PC"
-    },
-    {
-      "title": "Seek Futa!",
-      "url": "https://rawg.io/games/seek-futa",
-      "image": "https://media.rawg.io/media/screenshots/5a5/5a53ff12736a87c56523a2a0f3e8962e.jpg",
-      "release_date": "2026-11-27",
-      "rating": "0.0",
-      "platforms": "PC"
-    },
-    {
-      "title": "Menio",
-      "url": "https://rawg.io/games/menio",
-      "image": "https://media.rawg.io/media/screenshots/441/441a9e6423ed0499f00546b84baf5c3d.jpg",
-      "release_date": "2026-11-27",
-      "rating": "0.0",
-      "platforms": "PC, macOS, Linux"
     }
   ],
   "coming_soon": [
-    {
-      "title": "Sanitarium Enhanced",
-      "url": "https://rawg.io/games/sanitarium-enhanced",
-      "image": "https://media.rawg.io/media/screenshots/c1d/c1d14ef245bd9a4a83a96ff90e1986e7.jpg",
-      "release_date": "2026-12-14",
-      "rating": "0.0",
-      "platforms": "PC"
-    },
     {
       "title": "They Come in Fives",
       "url": "https://rawg.io/games/they-come-in-fives",

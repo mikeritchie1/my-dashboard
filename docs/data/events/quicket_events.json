@@ -1,36 +1,20 @@
 [
   {
-    "title": "Intaka Island School Holiday Programme: Adventure Time",
-    "start": "2026-12-14T09:00:00+02:00",
-    "end": "2026-12-15T12:00:00+02:00",
-    "venue": "Intaka Island",
+    "title": "The Destiny Summer Experience",
+    "start": "2026-12-15T15:00:00+02:00",
+    "end": "2026-12-15T23:00:00+02:00",
+    "venue": "Rooftop on Bree",
     "locality": "Cape Town",
     "region": "Western Cape",
-    "address": "2 Park Lane, Grand Central, Century City, 7441, Cape Town, Western Cape, South Africa",
+    "address": "170 Bree Street, , Cape Town City Centre, 8000, Cape Town, Western Cape, South Africa",
     "price": 0.0,
     "currency": "",
-    "image": "https://images.quicket.co.za/1017197_247_247.jpeg",
-    "url": "https://www.quicket.co.za/events/400406-intaka-island-school-holiday-programme-adventure-time/",
-    "categories": [],
-    "location_key": "Intaka Island",
-    "missing_location": false,
-    "place_key": "",
-    "missing_place": true
-  },
-  {
-    "title": "FAG/STAG",
-    "start": "2026-12-14T19:30:00+02:00",
-    "end": "2026-12-15T20:30:00+02:00",
-    "venue": "Kaapstad Toneelhuis",
-    "locality": "Cape Town",
-    "region": "Western Cape",
-    "address": "61 Loop Street, Cape Town City Centre, 8001, Cape Town, Western Cape, South Africa",
-    "price": 0.0,
-    "currency": "",
-    "image": "https://images.quicket.co.za/1030825_247_247.jpeg",
-    "url": "https://www.quicket.co.za/events/410768-fagstag/",
-    "categories": [],
-    "location_key": "61 Loop Street, Cape Town City Centre, 8001, Cape Town, Western Cape, South Africa",
+    "image": "https://images.quicket.co.za/1023575_247_247.jpeg",
+    "url": "https://www.quicket.co.za/events/408813-the-destiny-summer-experience/",
+    "categories": [
+      "date-night"
+    ],
+    "location_key": "170 Bree Street, , Cape Town City Centre, 8000, Cape Town, Western Cape, South Africa",
     "missing_location": false,
     "place_key": "",
     "missing_place": true
@@ -116,24 +100,6 @@
     "missing_place": true
   },
   {
-    "title": "Drag me to the 80's",
-    "start": "2026-12-15T18:00:00+02:00",
-    "end": "2026-12-15T23:00:00+02:00",
-    "venue": "Duchess Lounge",
-    "locality": "Cape Town",
-    "region": "Western Cape",
-    "address": "123 Lower Main Road, , Observatory, 7560, Cape Town, Western Cape, South Africa",
-    "price": 0.0,
-    "currency": "",
-    "image": "https://images.quicket.co.za/1031523_247_247.jpeg",
-    "url": "https://www.quicket.co.za/events/411144-drag-me-to-the-80s/",
-    "categories": [],
-    "location_key": "123 Lower Main Road, , Observatory, 7560, Cape Town, Western Cape, South Africa",
-    "missing_location": false,
-    "place_key": "",
-    "missing_place": true
-  },
-  {
     "title": "THE LINK UP TUESDAY - BREAKING UP EDITION",
     "start": "2026-12-15T18:00:00+02:00",
     "end": "2026-12-16T03:00:00+02:00",
@@ -152,6 +118,24 @@
     "missing_place": true
   },
   {
+    "title": "Drag me to the 80's",
+    "start": "2026-12-15T18:00:00+02:00",
+    "end": "2026-12-15T23:00:00+02:00",
+    "venue": "Duchess Lounge",
+    "locality": "Cape Town",
+    "region": "Western Cape",
+    "address": "123 Lower Main Road, , Observatory, 7560, Cape Town, Western Cape, South Africa",
+    "price": 0.0,
+    "currency": "",
+    "image": "https://images.quicket.co.za/1031523_247_247.jpeg",
+    "url": "https://www.quicket.co.za/events/411144-drag-me-to-the-80s/",
+    "categories": [],
+    "location_key": "123 Lower Main Road, , Observatory, 7560, Cape Town, Western Cape, South Africa",
+    "missing_location": false,
+    "place_key": "",
+    "missing_place": true
+  },
+  {
     "title": "Kujenga & Friends",
     "start": "2026-12-15T18:30:00+02:00",
     "end": "2026-12-16T00:00:00+02:00",
@@ -164,7 +148,7 @@
     "image": "https://images.quicket.co.za/1021903_247_247.jpeg",
     "url": "https://www.quicket.co.za/events/387023-kujenga-friends/",
     "categories": [],
-    "location_key": "The Outlore Base",
+    "location_key": "80 Hout Street, , Cape Town City Centre, 8000, Cape Town, Western Cape, South Africa",
     "missing_location": false,
     "place_key": "",
     "missing_place": true
@@ -598,24 +582,6 @@
     "missing_place": true
   },
   {
-    "title": "Special Day Tour - Dino Doom with Puppet Planet",
-    "start": "2026-12-17T11:00:00+02:00",
-    "end": "2026-12-17T14:00:00+02:00",
-    "venue": "SAAO Cape Town",
-    "locality": "Cape Town",
-    "region": "Western Cape",
-    "address": "Observatory Road 1, Observatory, 7925, Cape Town, Western Cape, South Africa",
-    "price": 0.0,
-    "currency": "",
-    "image": "https://images.quicket.co.za/Q1_247_247.jpg",
-    "url": "https://www.quicket.co.za/events/411848-special-day-tour-dino-doom-with-puppet-planet/",
-    "categories": [],
-    "location_key": "Observatory Road 1, Observatory, 7925, Cape Town, Western Cape, South Africa",
-    "missing_location": false,
-    "place_key": "",
-    "missing_place": true
-  },
-  {
     "title": "Roan Ash - A Summer Outdoor Concert",
     "start": "2026-12-17T16:30:00+02:00",
     "end": "2026-12-17T20:00:00+02:00",
@@ -655,24 +621,6 @@
     "missing_place": true
   },
   {
-    "title": "Poetry Film Screening",
-    "start": "2026-12-17T18:00:00+02:00",
-    "end": "2026-12-17T22:00:00+02:00",
-    "venue": "Gorgeous George Hotel",
-    "locality": "Cape Town",
-    "region": "Western Cape",
-    "address": "The Pink Room, 118 Saint Georges Mall, Cape Town City Centre, 8000, Cape Town, Western Cape, South Africa",
-    "price": 0.0,
-    "currency": "",
-    "image": "https://images.quicket.co.za/1035024_247_247.png",
-    "url": "https://www.quicket.co.za/events/412049-poetry-film-screening/",
-    "categories": [],
-    "location_key": "Gorgeous George Hotel",
-    "missing_location": true,
-    "place_key": "",
-    "missing_place": true
-  },
-  {
     "title": "World Of Beauty masterclass Woolworths Tygervalley",
     "start": "2026-12-17T18:00:00+02:00",
     "end": "2026-12-17T20:00:00+02:00",
@@ -687,6 +635,24 @@
     "categories": [],
     "location_key": "Woolworths Tyger Valley",
     "missing_location": false,
+    "place_key": "",
+    "missing_place": true
+  },
+  {
+    "title": "Poetry Film Screening",
+    "start": "2026-12-17T18:00:00+02:00",
+    "end": "2026-12-17T22:00:00+02:00",
+    "venue": "Gorgeous George Hotel",
+    "locality": "Cape Town",
+    "region": "Western Cape",
+    "address": "The Pink Room, 118 Saint Georges Mall, Cape Town City Centre, 8000, Cape Town, Western Cape, South Africa",
+    "price": 0.0,
+    "currency": "",
+    "image": "https://images.quicket.co.za/1035024_247_247.png",
+    "url": "https://www.quicket.co.za/events/412049-poetry-film-screening/",
+    "categories": [],
+    "location_key": "Gorgeous George Hotel",
+    "missing_location": true,
     "place_key": "",
     "missing_place": true
   },
@@ -999,6 +965,27 @@
     "missing_place": true
   },
   {
+    "title": "Fantasia - 3 Dance Floors -  Love+Light Warm Up Party - Biblio - 18 December - Book Now",
+    "start": "2026-12-18T20:00:00+02:00",
+    "end": "2026-12-19T04:00:00+02:00",
+    "venue": "Biblio",
+    "locality": "Cape Town",
+    "region": "Western Cape",
+    "address": "50 Hout Street, , Cape Town City Centre, 8000, Cape Town, Western Cape, South Africa",
+    "price": 0.0,
+    "currency": "",
+    "image": "https://images.quicket.co.za/Q8_247_247.jpg",
+    "url": "https://www.quicket.co.za/events/412570-fantasia-3-dance-floors-lovelight-warm-up-party-biblio-18-december-book-now/",
+    "categories": [
+      "club",
+      "art"
+    ],
+    "location_key": "50 Hout Street, , Cape Town City Centre, 8000, Cape Town, Western Cape, South Africa",
+    "missing_location": false,
+    "place_key": "",
+    "missing_place": true
+  },
+  {
     "title": "Love Bombing by The Outlore",
     "start": "2026-12-18T20:00:00+02:00",
     "end": "2026-12-19T21:30:00+02:00",
@@ -1031,27 +1018,6 @@
     "categories": [],
     "location_key": "61 Loop Street, Cape Town City Centre, 8001, Cape Town, Western Cape, South Africa",
     "missing_location": false,
-    "place_key": "",
-    "missing_place": true
-  },
-  {
-    "title": "Santa Visits the Studio",
-    "start": "2026-12-19T09:30:00+02:00",
-    "end": "2026-12-19T11:30:00+02:00",
-    "venue": "Giggles and Grow Play Studio Table Bay Mall",
-    "locality": "Cape Town",
-    "region": "Western Cape",
-    "address": "Corner or Berkshire Boulevard and R27 Sunningdale, Cape Farms, Cape Town, 7441, South Africa, , Cape Farms, 7441, Cape Town, Western Cape, South Africa",
-    "price": 0.0,
-    "currency": "",
-    "image": "https://images.quicket.co.za/1025136_247_247.png",
-    "url": "https://www.quicket.co.za/events/409354-santa-visits-the-studio/",
-    "categories": [
-      "music",
-      "theatre"
-    ],
-    "location_key": "Giggles and Grow Play Studio Table Bay Mall",
-    "missing_location": true,
     "place_key": "",
     "missing_place": true
   },
@@ -1097,6 +1063,24 @@
     "missing_place": true
   },
   {
+    "title": "CAKE AND CRAFT - By BBCAKES and TassyB Craft Circle",
+    "start": "2026-12-19T10:00:00+02:00",
+    "end": "2026-12-19T13:00:00+02:00",
+    "venue": "156 Kloof St",
+    "locality": "Cape Town",
+    "region": "Western Cape",
+    "address": "156 Kloof Street, , Gardens, 8001, Cape Town, Western Cape, South Africa",
+    "price": 0.0,
+    "currency": "",
+    "image": "https://images.quicket.co.za/1030152_247_247.jpeg",
+    "url": "https://www.quicket.co.za/events/317004-cake-and-craft-by-bbcakes-and-tassyb-craft-circle/",
+    "categories": [],
+    "location_key": "156 Kloof St",
+    "missing_location": false,
+    "place_key": "",
+    "missing_place": true
+  },
+  {
     "title": "Cooler Box Music Fest Summer 26",
     "start": "2026-12-19T11:00:00+02:00",
     "end": "2026-12-19T20:00:00+02:00",
@@ -1113,6 +1097,24 @@
       "festival"
     ],
     "location_key": "Alexandra Road , Pinelands, 7405, Cape Town, Western Cape, South Africa",
+    "missing_location": false,
+    "place_key": "",
+    "missing_place": true
+  },
+  {
+    "title": "World Of Beauty Masterclass Woolworths Cavendish",
+    "start": "2026-12-19T11:00:00+02:00",
+    "end": "2026-12-19T16:00:00+02:00",
+    "venue": "Woolworths Cavendish",
+    "locality": "Cape Town",
+    "region": "Western Cape",
+    "address": "3 Dreyer Street, , Claremont, 7708, Cape Town, Western Cape, South Africa",
+    "price": 0.0,
+    "currency": "",
+    "image": "https://images.quicket.co.za/1032661_247_247.png",
+    "url": "https://www.quicket.co.za/events/411612-world-of-beauty-masterclass-woolworths-cavendish/",
+    "categories": [],
+    "location_key": "Woolworths Cavendish",
     "missing_location": false,
     "place_key": "",
     "missing_place": true
@@ -1237,19 +1239,19 @@
     "missing_place": true
   },
   {
-    "title": "The Rosin Roadshow",
+    "title": "Christian Karaoke: Coffee, Songs & Fellowship",
     "start": "2026-12-19T15:00:00+02:00",
-    "end": "2026-12-19T19:30:00+02:00",
-    "venue": "Seknd Nature Somerset West",
+    "end": "2026-12-19T19:00:00+02:00",
+    "venue": "Between Brews",
     "locality": "Cape Town",
     "region": "Western Cape",
-    "address": "12A De Beers Avenue, , Paardevlei, 7130, Cape Town, Western Cape, South Africa",
+    "address": "5 Edison Way, Century City, 7441, Cape Town, Western Cape, South Africa",
     "price": 0.0,
     "currency": "",
-    "image": "https://images.quicket.co.za/1032521_247_247.png",
-    "url": "https://www.quicket.co.za/events/411258-the-rosin-roadshow/",
+    "image": "https://images.quicket.co.za/1037693_247_247.png",
+    "url": "https://www.quicket.co.za/events/364784-christian-karaoke-coffee-songs-fellowship/",
     "categories": [],
-    "location_key": "Seknd Nature Somerset West",
+    "location_key": "Between Brews",
     "missing_location": false,
     "place_key": "",
     "missing_place": true
@@ -1284,7 +1286,7 @@
     "address": "409 Imam Haron Road, , Lansdowne, 7780, Cape Town, Western Cape, South Africa",
     "price": 0.0,
     "currency": "",
-    "image": "https://images.quicket.co.za/Q1_247_247.jpg",
+    "image": "https://images.quicket.co.za/Q12_247_247.jpg",
     "url": "https://www.quicket.co.za/events/395443-the-plain-truth-lets-run-it-back/",
     "categories": [
       "theatre",
@@ -1385,6 +1387,28 @@
     "url": "https://www.quicket.co.za/events/400401-wesley-paulse-a-live-story-telling-experience/",
     "categories": [],
     "location_key": "38 Long St",
+    "missing_location": false,
+    "place_key": "",
+    "missing_place": true
+  },
+  {
+    "title": "The After Party in Cape Town with DJ Jazzy D",
+    "start": "2026-12-19T20:00:00+02:00",
+    "end": "2026-12-20T01:00:00+02:00",
+    "venue": "Majestic at GrandWest Casino and Entertainment World",
+    "locality": "Cape Town",
+    "region": "Western Cape",
+    "address": "1 Jakes Gerwel Drive, , Ruyterwacht, 7460, Cape Town, Western Cape, South Africa",
+    "price": 0.0,
+    "currency": "",
+    "image": "https://images.quicket.co.za/1037773_247_247.jpeg",
+    "url": "https://www.quicket.co.za/events/402683-the-after-party-in-cape-town-with-dj-jazzy-d/",
+    "categories": [
+      "dj",
+      "club",
+      "art"
+    ],
+    "location_key": "1 Jakes Gerwel Drive, , Ruyterwacht, 7460, Cape Town, Western Cape, South Africa",
     "missing_location": false,
     "place_key": "",
     "missing_place": true
@@ -1589,8 +1613,8 @@
   },
   {
     "title": "Slow Life presents Christopher Culpo at The Brass Room",
-    "start": "2026-12-20T19:00:00+02:00",
-    "end": "2026-12-20T20:15:00+02:00",
+    "start": "2026-12-20T19:30:00+02:00",
+    "end": "2026-12-20T20:30:00+02:00",
     "venue": "Brass Bell Kalk Bay",
     "locality": "Cape Town",
     "region": "Western Cape",
@@ -1626,24 +1650,6 @@
     "missing_place": true
   },
   {
-    "title": "Monday Murder Meet-Ups - A Victorian Mystery",
-    "start": "2026-12-21T18:30:00+02:00",
-    "end": "2026-12-21T21:30:00+02:00",
-    "venue": "Bouchon Bistro",
-    "locality": "Cape Town",
-    "region": "Western Cape",
-    "address": "95 Hout Street, , Cape Town City Centre, 8001, Cape Town, Western Cape, South Africa",
-    "price": 0.0,
-    "currency": "",
-    "image": "https://images.quicket.co.za/1022283_247_247.jpeg",
-    "url": "https://www.quicket.co.za/events/408366-monday-murder-meet-ups-a-victorian-mystery/",
-    "categories": [],
-    "location_key": "Bouchon Bistro",
-    "missing_location": false,
-    "place_key": "",
-    "missing_place": true
-  },
-  {
     "title": "Camps Bay | Solstice | Secret Sunset x Retreat Yourself",
     "start": "2026-12-21T18:30:00+02:00",
     "end": "2026-12-21T19:30:00+02:00",
@@ -1660,6 +1666,24 @@
       "date-night"
     ],
     "location_key": "Glen Beach",
+    "missing_location": false,
+    "place_key": "",
+    "missing_place": true
+  },
+  {
+    "title": "Monday Murder Meet-Ups - A Victorian Mystery",
+    "start": "2026-12-21T18:30:00+02:00",
+    "end": "2026-12-21T21:30:00+02:00",
+    "venue": "Bouchon Bistro",
+    "locality": "Cape Town",
+    "region": "Western Cape",
+    "address": "95 Hout Street, , Cape Town City Centre, 8001, Cape Town, Western Cape, South Africa",
+    "price": 0.0,
+    "currency": "",
+    "image": "https://images.quicket.co.za/1022283_247_247.jpeg",
+    "url": "https://www.quicket.co.za/events/408366-monday-murder-meet-ups-a-victorian-mystery/",
+    "categories": [],
+    "location_key": "Bouchon Bistro",
     "missing_location": false,
     "place_key": "",
     "missing_place": true
@@ -1738,7 +1762,7 @@
       "art",
       "theatre"
     ],
-    "location_key": "Theatre Arts",
+    "location_key": "Wesley Street, Observatory, 7925, Cape Town, Western Cape, South Africa",
     "missing_location": false,
     "place_key": "",
     "missing_place": true
@@ -1846,6 +1870,27 @@
     "missing_place": true
   },
   {
+    "title": "\"It's a Wonderful Life\" Christmas Day Screening, Quiz and Nostalgia Experience",
+    "start": "2026-12-25T19:30:00+02:00",
+    "end": "2026-12-25T22:30:00+02:00",
+    "venue": "Theatre Arts",
+    "locality": "Cape Town",
+    "region": "Western Cape",
+    "address": "Wesley Street, Observatory, 7925, Cape Town, Western Cape, South Africa",
+    "price": 0.0,
+    "currency": "",
+    "image": "https://images.quicket.co.za/1026849_247_247.jpeg",
+    "url": "https://www.quicket.co.za/events/409984-its-a-wonderful-life-christmas-day-screening-quiz-and-nostalgia-experience/",
+    "categories": [
+      "art",
+      "theatre"
+    ],
+    "location_key": "Wesley Street, Observatory, 7925, Cape Town, Western Cape, South Africa",
+    "missing_location": false,
+    "place_key": "",
+    "missing_place": true
+  },
+  {
     "title": "Oh So 2000's Street Fest - Boxing Day Outdoor",
     "start": "2026-12-26T16:00:00+02:00",
     "end": "2026-12-27T03:00:00+02:00",
@@ -1862,7 +1907,7 @@
       "club",
       "outdoors"
     ],
-    "location_key": "Constitution Street, Harringtons Lounge, District Nightclub",
+    "location_key": "61 Harrington Street, District Six, 7925, Cape Town, Western Cape, South Africa",
     "missing_location": false,
     "place_key": "",
     "missing_place": true
@@ -1925,6 +1970,24 @@
     "missing_place": true
   },
   {
+    "title": "The Final Dance | St James | Secret Sunrise Cape Town",
+    "start": "2026-12-27T07:00:00+02:00",
+    "end": "2026-12-27T08:00:00+02:00",
+    "venue": "St James Grassy Patch",
+    "locality": "Cape Town",
+    "region": "",
+    "address": "Main Road , Cape Town, South Africa",
+    "price": 0.0,
+    "currency": "",
+    "image": "https://images.quicket.co.za/1024518_247_247.jpeg",
+    "url": "https://www.quicket.co.za/events/409118-the-final-dance-st-james-secret-sunrise-cape-town/",
+    "categories": [],
+    "location_key": "Main Road , Cape Town, South Africa",
+    "missing_location": false,
+    "place_key": "",
+    "missing_place": true
+  },
+  {
     "title": "ComUnity Fest",
     "start": "2026-12-27T11:00:00+02:00",
     "end": "2026-12-28T00:00:00+02:00",
@@ -1978,6 +2041,24 @@
       "outdoors"
     ],
     "location_key": "2 Fir St, Observatory, Cape Town, 7925, Cape Town, Western Cape, South Africa",
+    "missing_location": false,
+    "place_key": "",
+    "missing_place": true
+  },
+  {
+    "title": "SO RNB - The Last Rodeo",
+    "start": "2026-12-27T14:00:00+02:00",
+    "end": "2026-12-27T22:00:00+02:00",
+    "venue": "Tiger's Milk Kloof Street",
+    "locality": "Cape Town",
+    "region": "Western Cape",
+    "address": "55 Kloof Street, , Gardens, 8001, Cape Town, Western Cape, South Africa",
+    "price": 0.0,
+    "currency": "",
+    "image": "https://images.quicket.co.za/1037733_247_247.jpeg",
+    "url": "https://www.quicket.co.za/events/412617-so-rnb-the-last-rodeo/",
+    "categories": [],
+    "location_key": "Tiger's Milk Kloof Street",
     "missing_location": false,
     "place_key": "",
     "missing_place": true
@@ -2086,6 +2167,24 @@
     "missing_place": true
   },
   {
+    "title": "Jesse Clegg LIVE at Brass Bell",
+    "start": "2026-12-29T16:00:00+02:00",
+    "end": "2026-12-29T19:00:00+02:00",
+    "venue": "Brass Bell",
+    "locality": "Cape Town",
+    "region": "Western Cape",
+    "address": "Main Road , 7990, Cape Town, Western Cape, South Africa",
+    "price": 0.0,
+    "currency": "",
+    "image": "https://images.quicket.co.za/1006621_247_247.jpeg",
+    "url": "https://www.quicket.co.za/events/403457-jesse-clegg-live-at-brass-bell/",
+    "categories": [],
+    "location_key": "Main Road , 7990, Cape Town, Western Cape, South Africa",
+    "missing_location": false,
+    "place_key": "",
+    "missing_place": true
+  },
+  {
     "title": "Radio Echo presents a Springsteen Tribute Show",
     "start": "2026-12-29T18:00:00+02:00",
     "end": "2026-12-29T21:30:00+02:00",
@@ -2117,24 +2216,6 @@
     "url": "https://www.quicket.co.za/events/404934-ross-learmonth-live-at-triggerfish-brewing-this-december-2026/",
     "categories": [],
     "location_key": "Triggerfish Brewing",
-    "missing_location": false,
-    "place_key": "",
-    "missing_place": true
-  },
-  {
-    "title": "LGBT NYE Social Mixer & Visitors Welcome - Wednesday 30 Dec @ Tiger's Milk Green Point",
-    "start": "2026-12-30T17:30:00+02:00",
-    "end": "2026-12-30T21:00:00+02:00",
-    "venue": "Tiger's Milk Green Point",
-    "locality": "Cape Town",
-    "region": "Western Cape",
-    "address": "47 Main Road, , Green Point, 8005, Cape Town, Western Cape, South Africa",
-    "price": 0.0,
-    "currency": "",
-    "image": "https://images.quicket.co.za/1031121_247_247.jpeg",
-    "url": "https://www.quicket.co.za/events/410984-lgbt-nye-social-mixer-visitors-welcome-wednesday-30-dec-tigers-milk-green-point/",
-    "categories": [],
-    "location_key": "Tiger's Milk Green Point",
     "missing_location": false,
     "place_key": "",
     "missing_place": true
@@ -2298,6 +2379,28 @@
     "missing_location": false,
     "place_key": "",
     "missing_place": true
+  },
+  {
+    "title": "New Year's Eve: Champagne Supernova @ Culture Wine Bar",
+    "start": "2026-12-31T20:00:00+02:00",
+    "end": "2027-01-01T02:00:00+02:00",
+    "venue": "Culture Wine Bar",
+    "locality": "Cape Town",
+    "region": "Western Cape",
+    "address": "103 Bree Street, Cape Town City Centre, 8001, Cape Town, Western Cape, South Africa",
+    "price": 0.0,
+    "currency": "",
+    "image": "https://images.quicket.co.za/1016786_247_247.png",
+    "url": "https://www.quicket.co.za/events/406504-new-years-eve-champagne-supernova-culture-wine-bar/",
+    "categories": [
+      "bar",
+      "premium"
+    ],
+    "location_key": "Culture Wine Bar",
+    "missing_location": false,
+    "place_key": "Culture Wine Bar",
+    "missing_place": false,
+    "place": "Culture Wine Bar"
   },
   {
     "title": "Silent Disco New Year’s Eve",
@@ -2536,7 +2639,7 @@
     "missing_place": true
   },
   {
-    "title": "A Tribute to Elton John by Rocket Max (UK) - A Golden Circle Concert",
+    "title": "A Tribute to Elton John by Rocket Guy (UK) - A Golden Circle Concert",
     "start": "2027-01-05T16:30:00+02:00",
     "end": "2027-01-05T20:00:00+02:00",
     "venue": "Cafe Roux",
@@ -2545,8 +2648,8 @@
     "address": "Chapmans Peak Dr , Noordhoek, 7979, Cape Town, Western Cape, South Africa",
     "price": 0.0,
     "currency": "",
-    "image": "https://images.quicket.co.za/0990769_247_247.png",
-    "url": "https://www.quicket.co.za/events/398497-a-tribute-to-elton-john-by-rocket-max-uk-a-golden-circle-concert/",
+    "image": "https://images.quicket.co.za/1037850_247_247.png",
+    "url": "https://www.quicket.co.za/events/398497-a-tribute-to-elton-john-by-rocket-guy-uk-a-golden-circle-concert/",
     "categories": [
       "music"
     ],
@@ -2574,27 +2677,6 @@
     "missing_place": true
   },
   {
-    "title": "Cape Town Club Wine Society | 7 Jan",
-    "start": "2027-01-07T18:30:00+02:00",
-    "end": "2027-01-07T23:00:00+02:00",
-    "venue": "Cape Town Club",
-    "locality": "Cape Town",
-    "region": "Western Cape",
-    "address": "18 Queen Victoria St, Gardens, Cape Town, 8001, 8000, Cape Town, Western Cape, South Africa",
-    "price": 0.0,
-    "currency": "",
-    "image": "https://images.quicket.co.za/1025852_247_247.png",
-    "url": "https://www.quicket.co.za/events/405973-cape-town-club-wine-society-7-jan/",
-    "categories": [
-      "club",
-      "bar"
-    ],
-    "location_key": "Cape Town Club",
-    "missing_location": false,
-    "place_key": "",
-    "missing_place": true
-  },
-  {
     "title": "Neon Dreams - A Golden Circle Concert",
     "start": "2027-01-08T16:30:00+02:00",
     "end": "2027-01-08T20:00:00+02:00",
@@ -2611,44 +2693,6 @@
     ],
     "location_key": "Cafe Roux",
     "missing_location": false,
-    "place_key": "",
-    "missing_place": true
-  },
-  {
-    "title": "Coastal Forage Experience with Veld & Sea - 9 January",
-    "start": "2027-01-09T09:45:00+02:00",
-    "end": "2027-01-09T14:45:00+02:00",
-    "venue": "Scarborough Beach + Veld and Sea HQ, Cape Point",
-    "locality": "Cape Town",
-    "region": "Western Cape",
-    "address": "Plateau Road 7976, Cape Peninsula, 7976, Cape Town, Western Cape, South Africa",
-    "price": 0.0,
-    "currency": "",
-    "image": "https://images.quicket.co.za/0985328_247_247.jpeg",
-    "url": "https://www.quicket.co.za/events/396691-coastal-forage-experience-with-veld-sea-9-january/",
-    "categories": [
-      "outdoors"
-    ],
-    "location_key": "Scarborough Beach + Veld and Sea HQ, Cape Point",
-    "missing_location": true,
-    "place_key": "",
-    "missing_place": true
-  },
-  {
-    "title": "Autistic Adults Social Coffee Meetup - Helderberg",
-    "start": "2027-01-09T10:00:00+02:00",
-    "end": "2027-01-09T12:00:00+02:00",
-    "venue": "On the Go Coffee Shop Gordons Bay",
-    "locality": "Cape Town",
-    "region": "Western Cape",
-    "address": "39 Beach Road, , Gordons Bay Central, 7151, Cape Town, Western Cape, South Africa",
-    "price": 0.0,
-    "currency": "",
-    "image": "https://images.quicket.co.za/1030671_247_247.png",
-    "url": "https://www.quicket.co.za/events/399082-autistic-adults-social-coffee-meetup-helderberg/",
-    "categories": [],
-    "location_key": "On the Go Coffee Shop Gordons Bay",
-    "missing_location": true,
     "place_key": "",
     "missing_place": true
   },
@@ -2791,6 +2835,27 @@
     "missing_place": true
   },
   {
+    "title": "Jack Johnson Tribute - In between Dreams - An Outdoor Golden Circle Concert",
+    "start": "2027-01-17T16:30:00+02:00",
+    "end": "2027-01-17T20:00:00+02:00",
+    "venue": "Cafe Roux",
+    "locality": "Cape Town",
+    "region": "Western Cape",
+    "address": "Chapmans Peak Dr , Noordhoek, 7979, Cape Town, Western Cape, South Africa",
+    "price": 0.0,
+    "currency": "",
+    "image": "https://images.quicket.co.za/1033882_247_247.png",
+    "url": "https://www.quicket.co.za/events/411689-jack-johnson-tribute-in-between-dreams-an-outdoor-golden-circle-concert/",
+    "categories": [
+      "music",
+      "outdoors"
+    ],
+    "location_key": "Cafe Roux",
+    "missing_location": false,
+    "place_key": "",
+    "missing_place": true
+  },
+  {
     "title": "Maynardville 2027: Jazz in the Park",
     "start": "2027-01-19T19:30:00+02:00",
     "end": "2027-01-19T20:30:00+02:00",
@@ -2827,6 +2892,24 @@
       "theatre"
     ],
     "location_key": "Maynardville Open-Air Theatre",
+    "missing_location": false,
+    "place_key": "",
+    "missing_place": true
+  },
+  {
+    "title": "Undisclosed LIVE! @ café Roux",
+    "start": "2027-01-21T18:00:00+02:00",
+    "end": "2027-01-21T21:30:00+02:00",
+    "venue": "Cafe Roux",
+    "locality": "Cape Town",
+    "region": "Western Cape",
+    "address": "Chapmans Peak Dr , Noordhoek, 7979, Cape Town, Western Cape, South Africa",
+    "price": 0.0,
+    "currency": "",
+    "image": "https://images.quicket.co.za/1013554_247_247.jpeg",
+    "url": "https://www.quicket.co.za/events/406101-undisclosed-live-caf-roux/",
+    "categories": [],
+    "location_key": "Cafe Roux",
     "missing_location": false,
     "place_key": "",
     "missing_place": true
@@ -2950,44 +3033,6 @@
     "missing_place": true
   },
   {
-    "title": "movida: Esa (live) Lakuti & Tama Sumo",
-    "start": "2027-01-29T21:00:00+02:00",
-    "end": "2027-01-30T04:00:00+02:00",
-    "venue": "54 Queen Victoria St",
-    "locality": "Cape Town",
-    "region": "Western Cape",
-    "address": "54 Queen Victoria Street, , Gardens, 8001, Cape Town, Western Cape, South Africa",
-    "price": 0.0,
-    "currency": "",
-    "image": "https://images.quicket.co.za/1034316_247_247.png",
-    "url": "https://www.quicket.co.za/events/380556-movida-esa-live-lakuti-tama-sumo/",
-    "categories": [],
-    "location_key": "54 Queen Victoria St",
-    "missing_location": true,
-    "place_key": "",
-    "missing_place": true
-  },
-  {
-    "title": "Behind Her: IN GOOD COMPANY",
-    "start": "2027-01-31T10:00:00+02:00",
-    "end": "2027-01-31T14:00:00+02:00",
-    "venue": "Norval Foundation Art Museum",
-    "locality": "Cape Town",
-    "region": "Western Cape",
-    "address": "4 Steenberg Road, , Tokai, 7945, Cape Town, Western Cape, South Africa",
-    "price": 0.0,
-    "currency": "",
-    "image": "https://images.quicket.co.za/1028872_247_247.jpeg",
-    "url": "https://www.quicket.co.za/events/410073-behind-her-in-good-company/",
-    "categories": [
-      "art"
-    ],
-    "location_key": "Norval Foundation Art Museum",
-    "missing_location": false,
-    "place_key": "",
-    "missing_place": true
-  },
-  {
     "title": "Business Networking Coffee Meetup - CBD",
     "start": "2027-02-02T08:30:00+02:00",
     "end": "2027-02-02T10:00:00+02:00",
@@ -3005,27 +3050,6 @@
     "place_key": "Truth Coffee Roasting",
     "missing_place": false,
     "place": "Truth Coffee Roasting"
-  },
-  {
-    "title": "An evening for Hangberg",
-    "start": "2027-02-03T17:30:00+02:00",
-    "end": "2027-02-03T21:00:00+02:00",
-    "venue": "Beach Bar",
-    "locality": "Cape Town",
-    "region": "Western Cape",
-    "address": "Scott Estate, Cape Town, 7806, South Africa, , Scott Estate, 7806, Cape Town, Western Cape, South Africa",
-    "price": 0.0,
-    "currency": "",
-    "image": "https://images.quicket.co.za/1023744_247_247.jpeg",
-    "url": "https://www.quicket.co.za/events/408199-an-evening-for-hangberg/",
-    "categories": [
-      "bar",
-      "outdoors"
-    ],
-    "location_key": "Beach Bar",
-    "missing_location": true,
-    "place_key": "",
-    "missing_place": true
   },
   {
     "title": "Play.co.za Cape Town 10s",
@@ -3084,26 +3108,6 @@
       "art"
     ],
     "location_key": "Main Road 338, Retreat, 7945, Cape Town, Western Cape, South Africa",
-    "missing_location": false,
-    "place_key": "",
-    "missing_place": true
-  },
-  {
-    "title": "Congo Cowboys - A Golden Circle Concert",
-    "start": "2027-02-07T16:30:00+02:00",
-    "end": "2027-02-07T20:00:00+02:00",
-    "venue": "Cafe Roux",
-    "locality": "Cape Town",
-    "region": "Western Cape",
-    "address": "Chapmans Peak Dr , Noordhoek, 7979, Cape Town, Western Cape, South Africa",
-    "price": 0.0,
-    "currency": "",
-    "image": "https://images.quicket.co.za/1024430_247_247.png",
-    "url": "https://www.quicket.co.za/events/409083-congo-cowboys-a-golden-circle-concert/",
-    "categories": [
-      "music"
-    ],
-    "location_key": "Cafe Roux",
     "missing_location": false,
     "place_key": "",
     "missing_place": true
@@ -3171,24 +3175,6 @@
     "missing_place": true
   },
   {
-    "title": "Andrew Young LIVE! @ café Roux",
-    "start": "2027-02-26T18:00:00+02:00",
-    "end": "2027-02-26T21:30:00+02:00",
-    "venue": "Cafe Roux",
-    "locality": "Cape Town",
-    "region": "Western Cape",
-    "address": "Chapmans Peak Dr , Noordhoek, 7979, Cape Town, Western Cape, South Africa",
-    "price": 0.0,
-    "currency": "",
-    "image": "https://images.quicket.co.za/0998073_247_247.png",
-    "url": "https://www.quicket.co.za/events/400016-andrew-young-live-caf-roux/",
-    "categories": [],
-    "location_key": "Cafe Roux",
-    "missing_location": false,
-    "place_key": "",
-    "missing_place": true
-  },
-  {
     "title": "Maynardville 2027: Nataniël in Concert",
     "start": "2027-02-28T19:00:00+02:00",
     "end": "2027-02-28T20:30:00+02:00",
@@ -3241,24 +3227,6 @@
     "url": "https://www.quicket.co.za/events/407495-be-prosperous-property-investment-seminar-cape-town-full-day-6-march-2027/",
     "categories": [],
     "location_key": "Cape Town Marriott Hotel Crystal Towers",
-    "missing_location": false,
-    "place_key": "",
-    "missing_place": true
-  },
-  {
-    "title": "Sips, Savour & Slice",
-    "start": "2027-03-06T18:00:00+02:00",
-    "end": "2027-03-06T21:00:00+02:00",
-    "venue": "Lord Charles Hotel, Somerset West, a Tribute Portfolio Hotel",
-    "locality": "Cape Town",
-    "region": "Western Cape",
-    "address": "Main Road, , Heldervue, 7130, Cape Town, Western Cape, South Africa",
-    "price": 0.0,
-    "currency": "",
-    "image": "https://images.quicket.co.za/1023099_247_247.jpeg",
-    "url": "https://www.quicket.co.za/events/395341-sips-savour-slice/",
-    "categories": [],
-    "location_key": "Main Road, , Heldervue, 7130, Cape Town, Western Cape, South Africa",
     "missing_location": false,
     "place_key": "",
     "missing_place": true
