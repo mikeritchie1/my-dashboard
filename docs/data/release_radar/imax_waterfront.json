@@ -3,43 +3,42 @@
   "theatre": "Ster-Kinekor V&A Waterfront IMAX",
   "items": [
     {
-      "tmdb_id": 1368337,
-      "tmdb_url": "https://www.themoviedb.org/movie/1368337",
-      "tmdb_rating": "8.047",
-      "tmdb_votes": "6061",
-      "release_date": "2026-07-15",
-      "overview": "Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to confront the whims of gods, mythological monsters, and trials that stretch both his cunning and his humanity to the breaking point.",
-      "runtime_minutes": "173",
+      "tmdb_id": 1170608,
+      "tmdb_url": "https://www.themoviedb.org/movie/1170608",
+      "tmdb_rating": "6.763",
+      "tmdb_votes": "99",
+      "release_date": "2026-12-15",
+      "overview": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most.",
+      "runtime_minutes": "151",
       "genres": [
-        "Adventure",
-        "Action",
-        "Fantasy"
+        "Science Fiction",
+        "Adventure"
       ],
       "directors": [
-        "Christopher Nolan"
+        "Denis Villeneuve"
       ],
       "actors": [
-        "Matt Damon",
-        "Tom Holland",
-        "Anne Hathaway",
+        "Timothée Chalamet",
+        "Zendaya",
+        "Jason Momoa",
+        "Florence Pugh",
+        "Rebecca Ferguson",
+        "Isaach de Bankolé",
+        "Charlotte Rampling",
+        "Anya Taylor-Joy",
         "Robert Pattinson",
-        "Himesh Patel",
-        "Charlize Theron",
-        "John Leguizamo",
-        "Travis Scott",
-        "Corey Hawkins",
-        "Jarreth J. Merz"
+        "Javier Bardem"
       ],
-      "trailer_url": "https://www.youtube.com/watch?v=AyIZ9tiiN8I",
-      "poster_url": "https://image.tmdb.org/t/p/w342/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
-      "title": "The Odyssey",
-      "url": "https://mydorpie.com/m/?page=m_waterimax_theodyssey20262d",
+      "trailer_url": "https://www.youtube.com/watch?v=uJqaGLmZpGo",
+      "poster_url": "https://image.tmdb.org/t/p/w342/glt0v4I89rMWstDNCaFXc5SNyO1.jpg",
+      "title": "Dune: Part Three",
+      "url": "https://mydorpie.com/m/?page=m_waterimax_dunepartthree2d",
       "source": "IMAX Waterfront",
       "status": "now_playing",
       "status_label": "Now playing",
       "showtimes": [],
       "format": "IMAX 2D",
-      "image": "https://image.tmdb.org/t/p/w342/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg"
+      "image": "https://image.tmdb.org/t/p/w342/glt0v4I89rMWstDNCaFXc5SNyO1.jpg"
     },
     {
       "title": "Dune: Part Two (Throwback Cinema)",

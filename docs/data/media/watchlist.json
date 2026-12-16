@@ -3,15 +3,27 @@
   "currently_watching": {
     "movies": [
       {
+        "title": "Victorian Psycho",
+        "opinion": ""
+      },
+      {
+        "title": "The Only Pickpocket In The World",
+        "opinion": ""
+      },
+      {
+        "title": "Paper Tiger",
+        "opinion": ""
+      },
+      {
+        "title": "I Play Rocky",
+        "opinion": ""
+      },
+      {
         "title": "Clayface",
         "opinion": ""
       },
       {
         "title": "Resident Evil",
-        "opinion": ""
-      },
-      {
-        "title": "Wildwood",
         "opinion": ""
       },
       {
@@ -1432,6 +1444,11 @@
           "type": "movie",
           "title": "Nimrods",
           "opinion": ""
+        },
+        {
+          "type": "movie",
+          "title": "Wildwood",
+          "opinion": "Loved"
         },
         {
           "type": "series",

@@ -2,6 +2,14 @@
   "source": "https://api.rawg.io/api/games",
   "new_releases": [
     {
+      "title": "They Come in Fives",
+      "url": "https://rawg.io/games/they-come-in-fives",
+      "image": "https://media.rawg.io/media/games/69f/69f16f2f13fdb39e5efba2fc5528d026.jpg",
+      "release_date": "2026-12-16",
+      "rating": "0.0",
+      "platforms": "PC"
+    },
+    {
       "title": "Sanitarium Enhanced",
       "url": "https://rawg.io/games/sanitarium-enhanced",
       "image": "https://media.rawg.io/media/screenshots/c1d/c1d14ef245bd9a4a83a96ff90e1986e7.jpg",
@@ -29,6 +37,22 @@
       "title": "Embrasure",
       "url": "https://rawg.io/games/embrasure",
       "image": "https://media.rawg.io/media/screenshots/f59/f5915335ba83ad1a32b1cc183b82090d.jpg",
+      "release_date": "2026-12-10",
+      "rating": "0.0",
+      "platforms": "PC"
+    },
+    {
+      "title": "Sink My Heart",
+      "url": "https://rawg.io/games/sink-my-heart",
+      "image": "https://media.rawg.io/media/screenshots/da4/da4022a8d35c0daff9058f55e06aa15b.jpg",
+      "release_date": "2026-12-10",
+      "rating": "0.0",
+      "platforms": "PC, Linux"
+    },
+    {
+      "title": "Alphadia F",
+      "url": "https://rawg.io/games/alphadia-f",
+      "image": "https://media.rawg.io/media/screenshots/425/4257aa9ce21d3c4762ee5b631e44ee24.jpg",
       "release_date": "2026-12-10",
       "rating": "0.0",
       "platforms": "PC"
@@ -226,6 +250,14 @@
       "platforms": "PC"
     },
     {
+      "title": "Warhammer 40000: Dawn of War IV",
+      "url": "https://rawg.io/games/warhammer-40000-dawn-of-war-iv-2",
+      "image": "https://media.rawg.io/media/screenshots/cd7/cd795daa073e9b40cb6db6e53e0474ff.jpg",
+      "release_date": "2026-12-03",
+      "rating": "0.0",
+      "platforms": ""
+    },
+    {
       "title": "Cronos: Lazarus",
       "url": "https://rawg.io/games/cronos-lazarus",
       "image": "https://media.rawg.io/media/screenshots/931/9310c67fb825c90ff9f992c7795c119c.jpg",
@@ -274,17 +306,17 @@
       "platforms": "PC"
     },
     {
-      "title": "SOMBRAS: negative frames",
-      "url": "https://rawg.io/games/sombras-negative-frames",
-      "image": "https://media.rawg.io/media/screenshots/c27/c27aaf1ec5a4156cf93b906f29bb34a3.jpg",
+      "title": "Thief: The Dark Project Remastered",
+      "url": "https://rawg.io/games/thief-the-dark-project-remastered",
+      "image": "https://media.rawg.io/media/screenshots/4c9/4c97ab19daed5334875e4af1b10d5732.jpg",
       "release_date": "2026-12-02",
       "rating": "0.0",
       "platforms": "PC"
     },
     {
-      "title": "Thief: The Dark Project Remastered",
-      "url": "https://rawg.io/games/thief-the-dark-project-remastered",
-      "image": "https://media.rawg.io/media/screenshots/4c9/4c97ab19daed5334875e4af1b10d5732.jpg",
+      "title": "SOMBRAS: negative frames",
+      "url": "https://rawg.io/games/sombras-negative-frames",
+      "image": "https://media.rawg.io/media/screenshots/c27/c27aaf1ec5a4156cf93b906f29bb34a3.jpg",
       "release_date": "2026-12-02",
       "rating": "0.0",
       "platforms": "PC"
@@ -362,55 +394,15 @@
       "platforms": "PC"
     },
     {
-      "title": "Flying Island Miner",
-      "url": "https://rawg.io/games/flying-island-miner",
-      "image": "https://media.rawg.io/media/screenshots/b66/b66256f14968a2d22073c582d02bc590.jpg",
-      "release_date": "2026-11-28",
-      "rating": "0.0",
-      "platforms": "PC, Linux"
-    },
-    {
-      "title": "CLT Supermarket",
-      "url": "https://rawg.io/games/clt-supermarket",
-      "image": "https://media.rawg.io/media/screenshots/b28/b28150f268fde40a3602a2d5f623ad8a.jpg",
-      "release_date": "2026-11-28",
-      "rating": "0.0",
-      "platforms": "PC"
-    },
-    {
-      "title": "Am I Nima",
-      "url": "https://rawg.io/games/am-i-nima",
-      "image": "https://media.rawg.io/media/screenshots/fe1/fe1449a730aece82b46ac9d7d479c2d4.jpg",
-      "release_date": "2026-11-27",
-      "rating": "0.0",
-      "platforms": "PC, macOS"
-    },
-    {
-      "title": "Pocket Milf",
-      "url": "https://rawg.io/games/pocket-milf",
-      "image": "https://media.rawg.io/media/screenshots/0c7/0c75010da877f34d72ee21131829a4bf.jpg",
-      "release_date": "2026-11-27",
-      "rating": "0.0",
-      "platforms": "PC"
-    },
-    {
-      "title": "HOT HALLOWEEN",
-      "url": "https://rawg.io/games/hot-halloween",
-      "image": "https://media.rawg.io/media/screenshots/447/447536f494e832d529f9c3a530c4027a.jpg",
-      "release_date": "2026-11-27",
+      "title": "Fullower",
+      "url": "https://rawg.io/games/fullower",
+      "image": "https://media.rawg.io/media/screenshots/95b/95b6e6bbde6a161e416bc0cc59983005.jpg",
+      "release_date": "2026-11-30",
       "rating": "0.0",
       "platforms": "PC"
     }
   ],
   "coming_soon": [
-    {
-      "title": "They Come in Fives",
-      "url": "https://rawg.io/games/they-come-in-fives",
-      "image": "https://media.rawg.io/media/games/69f/69f16f2f13fdb39e5efba2fc5528d026.jpg",
-      "release_date": "2026-12-16",
-      "rating": "0.0",
-      "platforms": "PC"
-    },
     {
       "title": "Prince of Persia: The Sands of Time Remake",
       "url": "https://rawg.io/games/prince-of-persia-the-sands-of-time-remake",
@@ -532,20 +524,20 @@
       "platforms": "PC"
     },
     {
-      "title": "Until Dawn 2",
-      "url": "https://rawg.io/games/until-dawn-2-2",
-      "image": "https://media.rawg.io/media/games/145/145c294309a243d11c95f176e29e62e0.jpg",
-      "release_date": "2027-01-28",
-      "rating": "0.0",
-      "platforms": "PlayStation 5"
-    },
-    {
       "title": "Fate/Extra Record",
       "url": "https://rawg.io/games/fateextra-record",
       "image": "https://media.rawg.io/media/screenshots/47f/47f31d81b54f801f61c350c82aea5bd4.jpg",
       "release_date": "2027-01-28",
       "rating": "0.0",
       "platforms": "PC, PlayStation 5, PlayStation 4, Nintendo Switch"
+    },
+    {
+      "title": "Until Dawn 2",
+      "url": "https://rawg.io/games/until-dawn-2-2",
+      "image": "https://media.rawg.io/media/games/145/145c294309a243d11c95f176e29e62e0.jpg",
+      "release_date": "2027-01-28",
+      "rating": "0.0",
+      "platforms": "PlayStation 5"
     },
     {
       "title": "Metro 2039",
