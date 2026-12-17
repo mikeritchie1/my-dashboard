@@ -12,12 +12,7 @@
           "opinion": ""
         }
       ],
-      "indie": [
-        {
-          "title": "Peppered",
-          "opinion": ""
-        }
-      ],
+      "indie": [],
       "coop": [
         {
           "title": "Path of Exile 2",
@@ -153,6 +148,18 @@
   "backlog": {
     "game_aaa": [
       {
+        "title": "Donkey Kong: Bananza",
+        "opinion": ""
+      },
+      {
+        "title": "Mario Kart World",
+        "opinion": ""
+      },
+      {
+        "title": "Phantom Blade Zero",
+        "opinion": ""
+      },
+      {
         "title": "Death Stranding 2: On The Beach",
         "opinion": ""
       },
@@ -161,19 +168,11 @@
         "opinion": ""
       },
       {
-        "title": "Borderlands 4",
-        "opinion": ""
-      },
-      {
         "title": "Baldur’s Gate 3",
         "opinion": ""
       },
       {
         "title": "Black Myth: Wukong",
-        "opinion": ""
-      },
-      {
-        "title": "Donkey Kong: Bananza",
         "opinion": ""
       }
     ],
@@ -316,6 +315,11 @@
         {
           "type": "game_indie",
           "title": "Mouse P.I.",
+          "opinion": ""
+        },
+        {
+          "type": "game_indie",
+          "title": "Peppered",
           "opinion": ""
         },
         {
