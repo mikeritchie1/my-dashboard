@@ -2090,32 +2090,6 @@
     "metacritic": 84,
     "playtime_hours": 11
   },
-  "game_aaa:death stranding 2 on the beach": {
-    "title": "Death Stranding 2: On The Beach",
-    "media_type": "game_aaa",
-    "release_date": "2025-06-26",
-    "rating": 4.3,
-    "publishers": [
-      "Sony Interactive Entertainment"
-    ],
-    "poster_url": "https://media.rawg.io/media/games/b85/b85bc300d42588af66fb516b7563f74f.jpg",
-    "platforms": [
-      "PC",
-      "PlayStation 5"
-    ],
-    "playtime_hours": 0,
-    "developers": [
-      "Kojima Productions"
-    ],
-    "website_url": "",
-    "genres": [
-      "Action",
-      "Adventure"
-    ],
-    "rawg_url": "https://rawg.io/games/death-stranding-2",
-    "metacritic": null,
-    "description": "Embark on an inspiring mission of human connection beyond the UCA. Sam—with companions by his side—sets out on a new journey to save humanity from extinction. Join them as they traverse a world beset by otherworldly enemies, obstacles and a haunting question: should we have connected? Step by step, legendary game creator Hideo Kojima changes the world once again."
-  },
   "game_aaa:demon souls": {
     "title": "Demon Souls",
     "media_type": "game_aaa",
@@ -5450,6 +5424,33 @@
       "Striking Distance Studios"
     ],
     "playtime_hours": 7
+  },
+  "game_aaa:the legend of zelda the ocarina of time": {
+    "title": "The Legend Of Zelda: The Ocarina of Time",
+    "media_type": "game_aaa",
+    "website_url": "https://www.nintendo.com/games/detail/the-legend-of-zelda-breath-of-the-wild-switch",
+    "rating": 4.5,
+    "metacritic": 97,
+    "playtime_hours": 121,
+    "developers": [
+      "Nintendo"
+    ],
+    "description": "The Legend of Zelda: Breath of the Wild is an adventure game developed by Nintendo. It is the nineteenth installment in the series. After awakening from a hundred year sleep, memoryless Link hears a mysterious female voice that guides him to a destroyed kingdom of Hyrule. He finds a Wiseman who says that a ruthless creature, Calamity Ganon, was imprisoned for 100 years. Even though the creature is trapped, it is still gaining power. Link sets out to kill Ganon before he frees himself and destroys the world. In contrast to the previous titles in the series, Breath of the Wild the player to explore a vast open world. At the beginning of the game, a small tutorial is given to the players and they are free to travel the world at the pace they see fit. Link can climb almost every surface in the world, cook food to restore health. Fast travel to certain places in the world is also available for the players. The world is highly interactive thanks to the chemistry engine.",
+    "poster_url": "https://media.rawg.io/media/games/cc1/cc196a5ad763955d6532cdba236f730c.jpg",
+    "platforms": [
+      "Nintendo Switch",
+      "Wii U"
+    ],
+    "genres": [
+      "Action",
+      "Adventure",
+      "RPG"
+    ],
+    "release_date": "2017-03-03",
+    "rawg_url": "https://rawg.io/games/the-legend-of-zelda-breath-of-the-wild",
+    "publishers": [
+      "Nintendo"
+    ]
   },
   "game_aaa:the quarry": {
     "title": "The Quarry",
