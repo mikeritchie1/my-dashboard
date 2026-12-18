@@ -4,7 +4,7 @@
   "sources": {
     "one-piece/bigbang": {
       "label": "Big Bang",
-      "runs": 3,
+      "runs": 4,
       "item_count": 131,
       "added": {},
       "removed": {},
@@ -19,12 +19,20 @@
         "docs/data/one_piece/missing_cards.json|https://bigbangshop.co.za/collections/one-piece-single-cards/products/krieg-op15-008-alternate-art-op15-008-adventure-on-kamis-island-foil": "Krieg (OP15-008) (Alternate Art) (OP15-008) - Adventure on Kami's Island Foil",
         "docs/data/one_piece/missing_cards.json|https://bigbangshop.co.za/collections/one-piece-single-cards/products/loki-alternate-art-op17-119-the-dominance-of-god-foil": "Loki (Alternate Art) (OP17-119) - The Dominance of God Foil",
         "docs/data/one_piece/missing_cards.json|https://bigbangshop.co.za/collections/one-piece-single-cards/products/law-bepo-sp-st24-004-the-dominance-of-god-foil": "Law & Bepo (SP) (ST24-004) - The Dominance of God Foil",
-        "docs/data/one_piece/missing_cards.json|https://bigbangshop.co.za/collections/one-piece-single-cards/products/krieg-op15-008-op15-008-adventure-on-kamis-island-foil": "Krieg (OP15-008) (OP15-008) - Adventure on Kami's Island Foil"
+        "docs/data/one_piece/missing_cards.json|https://bigbangshop.co.za/collections/one-piece-single-cards/products/krieg-op15-008-op15-008-adventure-on-kamis-island-foil": "Krieg (OP15-008) (OP15-008) - Adventure on Kami's Island Foil",
+        "docs/data/one_piece/missing_cards.json|https://bigbangshop.co.za/collections/one-piece-single-cards/products/monkey-d-luffy-118-op18-118-the-dominance-of-god-foil": "Monkey.D.Luffy (118) (OP18-118) - The Dominance of God Foil",
+        "docs/data/one_piece/missing_cards.json|https://bigbangshop.co.za/collections/one-piece-single-cards/products/enel-extra-booster-memorial-collection": "Enel [Extra Booster: Anime 25th Collection]",
+        "docs/data/one_piece/missing_cards.json|https://bigbangshop.co.za/collections/one-piece-single-cards/products/mr-2-bon-kureibentham-alternate-art-extra-booster-memorial-collection": "Mr.2.Bon.Kurei(Bentham) (Alternate Art) [Extra Booster: Memorial Collection]",
+        "docs/data/one_piece/missing_cards.json|https://bigbangshop.co.za/collections/one-piece-single-cards/products/edward-newgate-040-tr-op17-040-the-worlds-strongest-warriors-foil": "Edward.Newgate (040) (TR) (OP17-040) - The World's Strongest Warriors Foil",
+        "docs/data/one_piece/missing_cards.json|https://bigbangshop.co.za/collections/one-piece-single-cards/products/nefeltari-vivi-alternate-art-op18-011-the-dominance-of-god-foil": "Nefeltari Vivi (Alternate Art) (OP18-011) - The Dominance of God Foil",
+        "docs/data/one_piece/missing_cards.json|https://bigbangshop.co.za/collections/one-piece-single-cards/products/tony-tony-chopper-029-alternate-art-op18-029-the-dominance-of-god-foil": "Tony Tony.Chopper (029) (Alternate Art) (OP18-029) - The Dominance of God Foil",
+        "docs/data/one_piece/missing_cards.json|https://bigbangshop.co.za/collections/one-piece-single-cards/products/don-card-foxy-gold-premium-booster-the-best-vol-2": "DON!! Card (Foxy) (Gold) [Premium Booster -The Best- Vol. 2]",
+        "docs/data/one_piece/missing_cards.json|https://bigbangshop.co.za/collections/one-piece-single-cards/products/franky-alternate-art-op18-021-the-dominance-of-god-foil": "Franky (Alternate Art) (OP18-021) - The Dominance of God Foil"
       }
     },
     "one-piece/collectiverse": {
       "label": "Collectiverse",
-      "runs": 3,
+      "runs": 4,
       "item_count": 1,
       "added": {
         "docs/data/one_piece/missing_cards.json|https://www.bobshop.co.za/one-piece-trading-card-game-carrot-op08-023-sr-japanese-foil-nm/p/707816028": "One Piece Trading Card Game - Carrot OP08-023 SR - Japanese Foil - NM"
@@ -36,7 +44,7 @@
     },
     "one-piece/geekhaven": {
       "label": "Geek Haven",
-      "runs": 3,
+      "runs": 4,
       "item_count": 0,
       "added": {},
       "removed": {},
@@ -44,20 +52,25 @@
     },
     "one-piece/knightly": {
       "label": "Knightly Gaming",
-      "runs": 3,
-      "item_count": 28,
-      "added": {},
+      "runs": 4,
+      "item_count": 31,
+      "added": {
+        "docs/data/one_piece/missing_cards.json|https://www.knightlygaming.co.za/collections/one-piece-singles/products/charlotte-pudding-the-worlds-strongest-warriors": "Charlotte Pudding [The World's Strongest Warriors]",
+        "docs/data/one_piece/missing_cards.json|https://www.knightlygaming.co.za/collections/one-piece-singles/products/sweet-3-generals-the-worlds-strongest-warriors": "Sweet 3 Generals [The World's Strongest Warriors]",
+        "docs/data/one_piece/missing_cards.json|https://www.knightlygaming.co.za/collections/one-piece-singles/products/charlotte-linlin-the-worlds-strongest-warriors-1": "Charlotte Linlin [The World's Strongest Warriors]"
+      },
       "removed": {},
       "updated": {
         "docs/data/one_piece/missing_cards.json|https://www.knightlygaming.co.za/collections/one-piece-singles/products/sanji-pudding-extra-booster-memorial-collection": "Sanji & Pudding [Extra Booster: Anime 25th Collection]",
         "docs/data/one_piece/missing_cards.json|https://www.knightlygaming.co.za/collections/one-piece-singles/products/thousand-sunny-starter-deck-red-monkey-d-luffy": "Thousand Sunny [Starter Deck: RED Monkey.D.Luffy]",
         "docs/data/one_piece/missing_cards.json|https://www.knightlygaming.co.za/collections/one-piece-singles/products/trafalgar-law-alternate-art-extra-booster-one-piece-heroines-edition": "Trafalgar Law (Alternate Art) [Extra Booster: One Piece Heroines Edition]",
-        "docs/data/one_piece/missing_cards.json|https://www.knightlygaming.co.za/collections/one-piece-singles/products/donquixote-doflamingo-parallel-royal-blood": "Donquixote Doflamingo (Parallel) [Royal Blood]"
+        "docs/data/one_piece/missing_cards.json|https://www.knightlygaming.co.za/collections/one-piece-singles/products/donquixote-doflamingo-parallel-royal-blood": "Donquixote Doflamingo (Parallel) [Royal Blood]",
+        "docs/data/one_piece/missing_cards.json|https://www.knightlygaming.co.za/collections/one-piece-singles/products/gecko-moria-op14-104-alternate-art-the-azure-seas-seven": "Gecko Moria (OP14-104) (Alternate Art) [The Azure Sea's Seven]"
       }
     },
     "one-piece/tanuki": {
       "label": "Tanuki Games",
-      "runs": 3,
+      "runs": 4,
       "item_count": 1,
       "added": {},
       "removed": {},
@@ -65,7 +78,7 @@
     },
     "one-piece/products": {
       "label": "Official products",
-      "runs": 3,
+      "runs": 4,
       "item_count": 194,
       "added": {},
       "removed": {},
