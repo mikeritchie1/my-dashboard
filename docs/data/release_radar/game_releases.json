@@ -2,6 +2,22 @@
   "source": "https://api.rawg.io/api/games",
   "new_releases": [
     {
+      "title": "Sort the Beavers",
+      "url": "https://rawg.io/games/sort-the-beavers",
+      "image": "https://media.rawg.io/media/screenshots/72d/72d4d813a41649bbce3229b62064b427.jpg",
+      "release_date": "2026-12-17",
+      "rating": "0.0",
+      "platforms": "PC"
+    },
+    {
+      "title": "Mystic Land: The Search for Maphaldo Demo",
+      "url": "https://rawg.io/games/mystic-land-the-search-for-maphaldo-demo",
+      "image": "https://media.rawg.io/media/screenshots/2e1/2e183161e0ee16551d6c4ea54859bd1c.jpg",
+      "release_date": "2026-12-17",
+      "rating": "0.0",
+      "platforms": "PC, macOS"
+    },
+    {
       "title": "They Come in Fives",
       "url": "https://rawg.io/games/they-come-in-fives",
       "image": "https://media.rawg.io/media/games/69f/69f16f2f13fdb39e5efba2fc5528d026.jpg",
@@ -10,10 +26,34 @@
       "platforms": "PC"
     },
     {
+      "title": "Sakura no Uta -To Dance Over the Cherry Blossoms",
+      "url": "https://rawg.io/games/sakura-no-uta-to-dance-over-the-cherry-blossoms",
+      "image": "https://media.rawg.io/media/screenshots/725/72546af8f14c4332138598e8362e1784.jpg",
+      "release_date": "2026-12-16",
+      "rating": "0.0",
+      "platforms": "PC"
+    },
+    {
+      "title": "Silver Palace",
+      "url": "https://rawg.io/games/silver-palace",
+      "image": "https://media.rawg.io/media/screenshots/cb9/cb938fc54e33906440099eb8183a68e7.jpg",
+      "release_date": "2026-12-14",
+      "rating": "0.0",
+      "platforms": "PC, PlayStation 5, iOS, Android"
+    },
+    {
       "title": "Sanitarium Enhanced",
       "url": "https://rawg.io/games/sanitarium-enhanced",
       "image": "https://media.rawg.io/media/screenshots/c1d/c1d14ef245bd9a4a83a96ff90e1986e7.jpg",
       "release_date": "2026-12-14",
+      "rating": "0.0",
+      "platforms": "PC"
+    },
+    {
+      "title": "MERVARYN 2900",
+      "url": "https://rawg.io/games/mervaryn-2900",
+      "image": "https://media.rawg.io/media/screenshots/1dc/1dce90aa65dd20d35a46bf266b60d85d.jpg",
+      "release_date": "2026-12-12",
       "rating": "0.0",
       "platforms": "PC"
     },
@@ -266,6 +306,14 @@
       "platforms": "PC, PlayStation 5, Xbox Series S/X"
     },
     {
+      "title": "First Touch",
+      "url": "https://rawg.io/games/first-touch",
+      "image": "https://media.rawg.io/media/screenshots/f32/f320cdfa1573620ade7855992f4534de.jpg",
+      "release_date": "2026-12-03",
+      "rating": "0.0",
+      "platforms": "PC"
+    },
+    {
       "title": "Rayman Legends Retold",
       "url": "https://rawg.io/games/rayman-legends-retold",
       "image": "https://media.rawg.io/media/games/ed9/ed92bdc98d563301e94ae3e9663e8107.jpg",
@@ -352,54 +400,6 @@
       "release_date": "2026-12-01",
       "rating": "0.0",
       "platforms": "PC"
-    },
-    {
-      "title": "Glyphwild",
-      "url": "https://rawg.io/games/glyphwild",
-      "image": "https://media.rawg.io/media/screenshots/401/401f1af448c2ec125a9be7379208ef74.jpg",
-      "release_date": "2026-11-30",
-      "rating": "0.0",
-      "platforms": "PC"
-    },
-    {
-      "title": "Mile High Club",
-      "url": "https://rawg.io/games/mile-high-club",
-      "image": "https://media.rawg.io/media/screenshots/643/64377e249ead0cbe29ebe549ae6105d1.jpg",
-      "release_date": "2026-11-30",
-      "rating": "0.0",
-      "platforms": "PC, macOS, Linux"
-    },
-    {
-      "title": "Emery Hearts",
-      "url": "https://rawg.io/games/emery-hearts",
-      "image": "https://media.rawg.io/media/screenshots/902/902a1f1e63f12c35ab911e88161c858c.jpg",
-      "release_date": "2026-11-30",
-      "rating": "0.0",
-      "platforms": "PC, Linux"
-    },
-    {
-      "title": "NERIS ZERO",
-      "url": "https://rawg.io/games/neris-zero",
-      "image": "https://media.rawg.io/media/screenshots/304/304107a7f23a89a04c2c91b211940598.jpg",
-      "release_date": "2026-11-30",
-      "rating": "0.0",
-      "platforms": "PC"
-    },
-    {
-      "title": "Nothing's Missing",
-      "url": "https://rawg.io/games/nothings-missing",
-      "image": "https://media.rawg.io/media/screenshots/7ed/7ed2cb7ac5d5e860b4351b22958090f5.jpg",
-      "release_date": "2026-11-30",
-      "rating": "0.0",
-      "platforms": "PC"
-    },
-    {
-      "title": "Fullower",
-      "url": "https://rawg.io/games/fullower",
-      "image": "https://media.rawg.io/media/screenshots/95b/95b6e6bbde6a161e416bc0cc59983005.jpg",
-      "release_date": "2026-11-30",
-      "rating": "0.0",
-      "platforms": "PC"
     }
   ],
   "coming_soon": [
@@ -474,6 +474,14 @@
       "release_date": "2027-01-20",
       "rating": "0.0",
       "platforms": "PC"
+    },
+    {
+      "title": "Broken Sword - The Smoking Mirror: Reforged",
+      "url": "https://rawg.io/games/broken-sword-the-smoking-mirror-reforged",
+      "image": "https://media.rawg.io/media/screenshots/69c/69cea4faefdae5c438881fd6077b5b23.jpg",
+      "release_date": "2027-01-20",
+      "rating": "0.0",
+      "platforms": "PC, macOS, Linux"
     },
     {
       "title": "Crystals Of Irm",
@@ -610,6 +618,14 @@
       "release_date": "2027-03-09",
       "rating": "0.0",
       "platforms": "PC"
+    },
+    {
+      "title": "Resident Evil Requiem: Echoes of Spencer",
+      "url": "https://rawg.io/games/resident-evil-requiem-echoes-of-spencer",
+      "image": "https://media.rawg.io/media/screenshots/728/728fef0e568fca184a90d0a0215eb109.jpeg",
+      "release_date": "2027-03-19",
+      "rating": "0.0",
+      "platforms": "PC, PlayStation 5, Xbox Series S/X"
     }
   ]
 }

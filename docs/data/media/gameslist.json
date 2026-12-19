@@ -4,23 +4,7 @@
     "games": {
       "aaa": [
         {
-          "title": "Control: Resonant",
-          "opinion": ""
-        },
-        {
           "title": "Directive 8020",
-          "opinion": ""
-        },
-        {
-          "title": "Donkey Kong: Bananza",
-          "opinion": ""
-        },
-        {
-          "title": "Mario Kart World",
-          "opinion": ""
-        },
-        {
-          "title": "The Legend Of Zelda: The Ocarina of Time",
           "opinion": ""
         }
       ],
@@ -174,6 +158,10 @@
       {
         "title": "Black Myth: Wukong",
         "opinion": ""
+      },
+      {
+        "title": "Control: Resonant",
+        "opinion": ""
       }
     ],
     "game_indie": [
@@ -295,6 +283,16 @@
         {
           "type": "game_aaa",
           "title": "Borderlands 4",
+          "opinion": ""
+        },
+        {
+          "type": "game_aaa",
+          "title": "Mario Kart World",
+          "opinion": ""
+        },
+        {
+          "type": "game_aaa",
+          "title": "Donkey Kong: Bananza",
           "opinion": ""
         },
         {
