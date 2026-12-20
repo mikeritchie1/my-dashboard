@@ -4,7 +4,7 @@
   "sources": {
     "one-piece/bigbang": {
       "label": "Big Bang",
-      "runs": 3,
+      "runs": 4,
       "item_count": 126,
       "added": {},
       "removed": {
@@ -29,7 +29,7 @@
     },
     "one-piece/collectiverse": {
       "label": "Collectiverse",
-      "runs": 3,
+      "runs": 4,
       "item_count": 1,
       "added": {},
       "removed": {},
@@ -37,7 +37,7 @@
     },
     "one-piece/geekhaven": {
       "label": "Geek Haven",
-      "runs": 3,
+      "runs": 4,
       "item_count": 0,
       "added": {},
       "removed": {},
@@ -45,10 +45,12 @@
     },
     "one-piece/knightly": {
       "label": "Knightly Gaming",
-      "runs": 3,
-      "item_count": 31,
+      "runs": 4,
+      "item_count": 30,
       "added": {},
-      "removed": {},
+      "removed": {
+        "docs/data/one_piece/missing_cards.json|https://www.knightlygaming.co.za/collections/one-piece-singles/products/charlotte-linlin-the-worlds-strongest-warriors-1": "Charlotte Linlin [The World's Strongest Warriors]"
+      },
       "updated": {
         "docs/data/one_piece/missing_cards.json|https://www.knightlygaming.co.za/collections/one-piece-singles/products/charlotte-pudding-the-worlds-strongest-warriors": "Charlotte Pudding [The World's Strongest Warriors]",
         "docs/data/one_piece/missing_cards.json|https://www.knightlygaming.co.za/collections/one-piece-singles/products/thousand-sunny-starter-deck-red-monkey-d-luffy": "Thousand Sunny [Starter Deck: RED Monkey.D.Luffy]",
@@ -61,7 +63,7 @@
     },
     "one-piece/tanuki": {
       "label": "Tanuki Games",
-      "runs": 3,
+      "runs": 4,
       "item_count": 1,
       "added": {
         "docs/data/one_piece/missing_cards.json|https://tanukitrader.co.za/product/itomimizu/": "Itomimizu"
@@ -73,7 +75,7 @@
     },
     "one-piece/products": {
       "label": "Official products",
-      "runs": 3,
+      "runs": 4,
       "item_count": 194,
       "added": {},
       "removed": {},
