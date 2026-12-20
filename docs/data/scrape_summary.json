@@ -4,11 +4,12 @@
   "sources": {
     "one-piece/bigbang": {
       "label": "Big Bang",
-      "runs": 2,
-      "item_count": 125,
+      "runs": 3,
+      "item_count": 124,
       "added": {},
       "removed": {
-        "docs/data/one_piece/missing_cards.json|https://bigbangshop.co.za/collections/one-piece-single-cards/products/saint-gunko-op18-060-the-dominance-of-god": "Saint Gunko (OP18-060) - The Dominance of God"
+        "docs/data/one_piece/missing_cards.json|https://bigbangshop.co.za/collections/one-piece-single-cards/products/saint-gunko-op18-060-the-dominance-of-god": "Saint Gunko (OP18-060) - The Dominance of God",
+        "docs/data/one_piece/missing_cards.json|https://bigbangshop.co.za/collections/one-piece-single-cards/products/uta-st05-004-premium-card-collection-uta-one-piece-promotion-cards": "Uta (ST05-004) (Premium Card Collection -Uta-) [One Piece Promotion Cards]"
       },
       "updated": {
         "docs/data/one_piece/missing_cards.json|https://bigbangshop.co.za/collections/one-piece-single-cards/products/uta-st05-004-premium-card-collection-uta-one-piece-promotion-cards": "Uta (ST05-004) (Premium Card Collection -Uta-) [One Piece Promotion Cards]",
@@ -17,12 +18,16 @@
         "docs/data/one_piece/missing_cards.json|https://bigbangshop.co.za/collections/one-piece-single-cards/products/merry-go-one-piece-promotion-cards": "Merry Go [One Piece Promotion Cards]",
         "docs/data/one_piece/missing_cards.json|https://bigbangshop.co.za/collections/one-piece-single-cards/products/krieg-op15-008-op15-008-adventure-on-kamis-island-foil": "Krieg (OP15-008) (OP15-008) - Adventure on Kami's Island Foil",
         "docs/data/one_piece/missing_cards.json|https://bigbangshop.co.za/collections/one-piece-single-cards/products/yamato-op17-074-the-worlds-strongest-warriors-foil": "Yamato (OP17-074) - The World's Strongest Warriors Foil",
-        "docs/data/one_piece/missing_cards.json|https://bigbangshop.co.za/collections/one-piece-single-cards/products/rob-lucci-alternate-art-eb04-048-adventure-on-kamis-island-foil": "Rob Lucci (Alternate Art) (EB04-048) - Adventure on Kami's Island Foil"
+        "docs/data/one_piece/missing_cards.json|https://bigbangshop.co.za/collections/one-piece-single-cards/products/rob-lucci-alternate-art-eb04-048-adventure-on-kamis-island-foil": "Rob Lucci (Alternate Art) (EB04-048) - Adventure on Kami's Island Foil",
+        "docs/data/one_piece/missing_cards.json|https://bigbangshop.co.za/collections/one-piece-single-cards/products/law-bepo-sp-st24-004-the-dominance-of-god-foil": "Law & Bepo (SP) (ST24-004) - The Dominance of God Foil",
+        "docs/data/one_piece/missing_cards.json|https://bigbangshop.co.za/collections/one-piece-single-cards/products/karoo-004-alternate-art-op18-004-the-dominance-of-god-foil": "Karoo (004) (Alternate Art) (OP18-004) - The Dominance of God Foil",
+        "docs/data/one_piece/missing_cards.json|https://bigbangshop.co.za/collections/one-piece-single-cards/products/franky-034-alternate-art-op18-034-the-dominance-of-god-foil": "Franky (034) (Alternate Art) (OP18-034) - The Dominance of God Foil",
+        "docs/data/one_piece/missing_cards.json|https://bigbangshop.co.za/collections/one-piece-single-cards/products/monkey-d-luffy-op15-092-alternate-art-op15-092-adventure-on-kamis-island-foil": "Monkey.D.Luffy (OP15-092) (Alternate Art) (OP15-092) - Adventure on Kami's Island Foil"
       }
     },
     "one-piece/collectiverse": {
       "label": "Collectiverse",
-      "runs": 2,
+      "runs": 3,
       "item_count": 1,
       "added": {},
       "removed": {},
@@ -30,7 +35,7 @@
     },
     "one-piece/geekhaven": {
       "label": "Geek Haven",
-      "runs": 2,
+      "runs": 3,
       "item_count": 0,
       "added": {},
       "removed": {},
@@ -38,7 +43,7 @@
     },
     "one-piece/knightly": {
       "label": "Knightly Gaming",
-      "runs": 2,
+      "runs": 3,
       "item_count": 30,
       "added": {},
       "removed": {},
@@ -55,7 +60,7 @@
     },
     "one-piece/tanuki": {
       "label": "Tanuki Games",
-      "runs": 2,
+      "runs": 3,
       "item_count": 1,
       "added": {},
       "removed": {},
@@ -63,7 +68,7 @@
     },
     "one-piece/products": {
       "label": "Official products",
-      "runs": 2,
+      "runs": 3,
       "item_count": 194,
       "added": {},
       "removed": {},
