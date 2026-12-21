@@ -6367,34 +6367,6 @@
     ],
     "playtime_hours": 11
   },
-  "game_coop:borderlands 4": {
-    "title": "Borderlands 4",
-    "media_type": "game_coop",
-    "release_date": "2025-09-12",
-    "rating": 3.6,
-    "publishers": [
-      "2K Games"
-    ],
-    "poster_url": "https://media.rawg.io/media/games/9cc/9ccb59a7c634091bc8a9b7978d4dc322.jpg",
-    "platforms": [
-      "PC",
-      "PlayStation 5",
-      "Xbox One"
-    ],
-    "playtime_hours": 101,
-    "developers": [
-      "Gearbox Software"
-    ],
-    "website_url": "https://borderlands.2k.com/",
-    "genres": [
-      "Action",
-      "Adventure",
-      "RPG"
-    ],
-    "rawg_url": "https://rawg.io/games/borderlands-4",
-    "metacritic": null,
-    "description": "See if you have what it takes to go down in history as a legendary Vault Hunter as you search for secret alien treasure, blasting everything in sight."
-  },
   "game_coop:borderlands presequel": {
     "title": "Borderlands Presequel",
     "media_type": "game_coop",
@@ -6423,37 +6395,6 @@
       "Gearbox Software"
     ],
     "playtime_hours": 10
-  },
-  "game_coop:content warning": {
-    "title": "Content Warning",
-    "media_type": "game_coop",
-    "release_date": "2024-04-01",
-    "rating": 3.5,
-    "publishers": [
-      "Landfall",
-      "Landfall Publishing"
-    ],
-    "poster_url": "https://media.rawg.io/media/games/4b7/4b7716ece99ad9d65747f580c0399237.jpg",
-    "platforms": [
-      "PC"
-    ],
-    "playtime_hours": 3,
-    "developers": [
-      "Philip",
-      "wilnyl",
-      "Skog",
-      "Zorro",
-      "thePetHen"
-    ],
-    "website_url": "http://landfall.se",
-    "genres": [
-      "Action",
-      "Adventure",
-      "Indie"
-    ],
-    "rawg_url": "https://rawg.io/games/content-warning",
-    "metacritic": null,
-    "description": "Film your friends doing scary things to become SpöökTube famous! (strongly advised to not go alone)."
   },
   "game_coop:cracked": {
     "title": "Cracked",
@@ -6908,35 +6849,6 @@
     ],
     "playtime_hours": 13
   },
-  "game_coop:payday 2": {
-    "title": "Payday 2",
-    "media_type": "game_coop",
-    "release_date": "2013-08-13",
-    "rating": 3.5,
-    "publishers": [
-      "505 Games",
-      "Starbreeze"
-    ],
-    "poster_url": "https://media.rawg.io/media/games/73e/73eecb8909e0c39fb246f457b5d6cbbe.jpg",
-    "platforms": [
-      "Linux",
-      "PC",
-      "Xbox One"
-    ],
-    "playtime_hours": 9,
-    "developers": [
-      "505 Games",
-      "OVERKILL Software"
-    ],
-    "website_url": "http://www.crimenet.info",
-    "genres": [
-      "Action",
-      "Shooter"
-    ],
-    "rawg_url": "https://rawg.io/games/payday-2",
-    "metacritic": 79,
-    "description": "The gang is back, and they have bigger and better plans. Objective based cooperative FPS became more complicated. The classic group of Hoxton, Dallas, Chains and Wolf got reinforcement, and now Payday Gang consists of 21 heisters, some of which are based on movie characters or even Youtubers. Players will be able to customize their own private arsenal, their masks, and skills, to complete the missions in their own way, be it stealthy sneak-in or full frontal assault. After completing missions, players will receive EXP points, money and a chance to get a special item that can be a gun modification, mask or a safe containing weapon skins. Payday 2 is a multiplayer game, meaning, that even during offline missions players will be followed by AI characters, whose loadouts, masks and perks can be customized as well. This game has been supported by the developers for many years, and amount of DLC speaks plenty of their dedication to the player base."
-  },
   "game_coop:peak": {
     "title": "Peak",
     "media_type": "game_coop",
@@ -7119,6 +7031,41 @@
       "Endnight Games"
     ],
     "playtime_hours": 11
+  },
+  "game_coop:the big walk": {
+    "title": "The Big Walk",
+    "media_type": "game_coop",
+    "platforms": [
+      "Xbox 360",
+      "PlayStation 2",
+      "Wii",
+      "PC",
+      "Nintendo DS",
+      "PlayStation 3",
+      "PSP"
+    ],
+    "metacritic": null,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Racing",
+      "Arcade"
+    ],
+    "rawg_url": "https://rawg.io/games/wall-e",
+    "developers": [
+      "Sony Interactive Entertainment",
+      "Asobo Studio"
+    ],
+    "poster_url": "https://media.rawg.io/media/games/b5e/b5ecea2ee6e2314bc511e603d7fdc33f.jpg",
+    "website_url": "http://wall-e.playthq.com",
+    "release_date": "2008-06-24",
+    "playtime_hours": 7,
+    "description": "After 700 years alone on Earth, WALL-E has found a friend in EVE. Adventures are afoot as they board the spaceship Axiom and try to save humanity. This item is being licensed or sublicensed to you by Sony Computer Entertainment America and is subject to the Network Terms of Service and User Agreement, this item’s use restrictions and other applicable terms located at www.us.playstation.com/support/useragreements. If you do not wish to accept all these terms, do not download this item. This item may be used with up to 2 activated PlayStation®3 systems associated with this Sony Entertainment Network account. ©Disney/Pixar. This title has been converted from the original PlayStation®2 version to the PS3™ system. Consequently, there may be times where the title plays differently from the PlayStation®2 version, or where some features may not function properly. This version does not support PlayStation®2 peripherals, therefore some functionalities may not be available.",
+    "rating": 3.7,
+    "publishers": [
+      "THQ",
+      "Disney Interactive"
+    ]
   },
   "game_coop:the forest": {
     "title": "The Forest",
@@ -8009,35 +7956,6 @@
     ],
     "playtime_hours": 8
   },
-  "game_indie:blue prince": {
-    "title": "Blue Prince",
-    "media_type": "game_indie",
-    "release_date": "2025-04-10",
-    "rating": 4.1,
-    "publishers": [
-      "Raw Fury"
-    ],
-    "poster_url": "https://media.rawg.io/media/games/258/258f88a911a4233d4f21c2f91dceb892.jpg",
-    "platforms": [
-      "PC",
-      "PlayStation 5",
-      "Xbox Series S/X"
-    ],
-    "playtime_hours": 5,
-    "developers": [
-      "Dogubomb"
-    ],
-    "website_url": "https://www.blueprincegame.com/",
-    "genres": [
-      "Adventure",
-      "Strategy",
-      "Indie",
-      "Puzzle"
-    ],
-    "rawg_url": "https://rawg.io/games/blue-prince",
-    "metacritic": null,
-    "description": "Welcome to Mt. Holly, the mysterious manor with shifting rooms. In Blue Prince, you embark on a genre-defying experience, filled with a unique mix of mystery, strategy, and puzzles that weave together to create an unpredictable journey. Will your explorative steps lead you to the rumored Room 46? DRAFTING YOUR JOURNEY Upon reaching a closed door in Mt. Holly, you decide what room appears behind it and each decision shapes your path as you navigate through the manor. Every door can reveal new and exciting chambers that contain their own unique challenges and secrets. But be careful how you draft, for each day the manor’s floor plan resets and the rooms you saw today may not be the same rooms you see tomorrow. EVERY STEP COUNTS Your progress each day is shaped by the rooms you select to draft and the tools you find within them. Items in the game can be used in a number of creative ways to fuel your exploration deeper into the house, allowing you to adopt unique strategies to combat the challenges that each day brings. Yet, tread wisely – the house resets each dawn, erasing all but the permanent upgrades to your estate blueprint. That is, if you were clever enough to find one! A HISTORY IN THE MAKING As the heir of Mt. Holly, you have been tasked to explore its shifting halls in search of Room 46. Yet as your journey takes you further into the mansion’s depths, you start to discover that there is more lurking under the surface than a missing room. Investigate a past woven with the threads of blackmail, political intrigue, and the mysterious disappearance of a local children’s book author. The deeper you venture, the more you realize that the past is closer than it appears."
-  },
   "game_indie:braid": {
     "title": "Braid",
     "media_type": "game_indie",
@@ -8286,43 +8204,6 @@
     ],
     "playtime_hours": 6
   },
-  "game_indie:dead as disco": {
-    "title": "Dead As Disco",
-    "media_type": "game_indie",
-    "release_date": "2018-08-07",
-    "rating": 4.2,
-    "publishers": [
-      "Plug In Digital",
-      "Playdigious",
-      "Motion Twin"
-    ],
-    "poster_url": "https://media.rawg.io/media/games/f90/f90ee1a4239247a822771c40488e68c5.jpg",
-    "platforms": [
-      "Xbox One",
-      "Nintendo Switch",
-      "PlayStation 4",
-      "macOS",
-      "Linux",
-      "iOS",
-      "PC"
-    ],
-    "playtime_hours": 10,
-    "developers": [
-      "Plug In Digital",
-      "Playdigious",
-      "Motion Twin"
-    ],
-    "website_url": "https://dead-cells.com/",
-    "genres": [
-      "Action",
-      "RPG",
-      "Indie",
-      "Platformer"
-    ],
-    "rawg_url": "https://rawg.io/games/dead-cells",
-    "metacritic": 88,
-    "description": "Dead Cells is a roguelike adventure title developed by Motion Twin. ###Story Not much story is present in the game, as only bits of any information are given out to the players. The game takes place at a remote island, where the players take place of the Prisoner. The Prisoner does not speak, yet he can express confusion and frustration using his body language. The Prisoner is basically immortal, as, in case of death, his head disconnects itself from the Prisoner's body, and gets back to the game's starting area. ###Gameplay The game's heavily inspired by The Binding of Isaac, as stated by the developers. Dead Cells features the procedurally generated environments that are typical for roguelike games, yet it puts a strong emphasis on exploration that is typically found in metroidvanias. The players set out to explore the island where a prison was built. As the players come down into the dungeons of the island, they find various loot, fight dangerous creatures, collect armor, abilities, and power-ups. Upon death, the players lose all the loot they had on them. It is possible to find a shopkeep somewhere in the dungeons to purchase new equipment or have some rest. The game uses death as a learning experience, as it randomizes the placement of enemies, so the players can't take multiple attempts to complete a level. The developers want the player to examine the enemy behavior and learn how to combat the enemies themselves."
-  },
   "game_indie:dead cells": {
     "title": "Dead Cells",
     "media_type": "game_indie",
@@ -8445,36 +8326,6 @@
       "Ghost Ship Games"
     ],
     "playtime_hours": 7
-  },
-  "game_indie:disco elysium": {
-    "title": "Disco Elysium",
-    "media_type": "game_indie",
-    "release_date": "2019-10-14",
-    "rating": 4.4,
-    "publishers": [],
-    "poster_url": "https://media.rawg.io/media/games/840/8408ad3811289a6a5830cae60fb0b62a.jpg",
-    "platforms": [
-      "PC",
-      "macOS",
-      "Xbox One",
-      "Nintendo Switch",
-      "PlayStation 4",
-      "Xbox Series S/X",
-      "PlayStation 5"
-    ],
-    "playtime_hours": 6,
-    "developers": [
-      "ZA/UM"
-    ],
-    "website_url": "http://zaumstudio.com/",
-    "genres": [
-      "Adventure",
-      "RPG",
-      "Indie"
-    ],
-    "rawg_url": "https://rawg.io/games/disco-elysium",
-    "metacritic": 91,
-    "description": "Disco Elysium is a groundbreaking blend of hardboiled cop show and isometric RPG. Solve a massive, open ended case in a unique urban fantasy setting. Kick in doors, interrogate suspects, or just get lost exploring the gorgeously rendered city of Revachol and unraveling its mysteries. Tough choices need to be made. What kind of cop you are — is up to you. You play a disgraced lieutenant detective in Revachol West, a shore town where corruption’s out of control, murders go unsolved, and the kids just wanna dance. Kick in doors, interrogate suspects, or get lost exploring a gorgeously rendered city and unraveling its mysteries. All the while, tensions rise around you as Revachol threatens to explode. Disco Elysium’s completely original skill system makes your innermost feelings, doubts, and memories an integral part of every conversation. Level up your rational faculties, sharpen your wits, or give in to your basest instincts. What kind of cop you are is up to you."
   },
   "game_indie:dispatch": {
     "title": "Dispatch",
@@ -9448,35 +9299,6 @@
     ],
     "playtime_hours": 5
   },
-  "game_indie:mio memories in orbit": {
-    "title": "Mio: Memories in Orbit",
-    "media_type": "game_indie",
-    "release_date": "2026-01-20",
-    "rating": 3.5,
-    "publishers": [
-      "Focus Entertainment"
-    ],
-    "poster_url": "https://media.rawg.io/media/games/599/599396b361afbee649f03f4e32594ae0.jpg",
-    "platforms": [
-      "PlayStation 5",
-      "Xbox Series S/X",
-      "PlayStation 4",
-      "PC",
-      "Nintendo Switch",
-      "Xbox One"
-    ],
-    "playtime_hours": 0,
-    "developers": [
-      "Douze Dixièmes"
-    ],
-    "website_url": "https://www.focus-entmt.com/en/games/mio-memories-in-orbit",
-    "genres": [
-      "Platformer"
-    ],
-    "rawg_url": "https://rawg.io/games/mio-memories-in-orbit",
-    "metacritic": null,
-    "description": "A mesmerizing, intertwined, decaying world awaits. Play MIO, a nimble robot with extraordinary abilities, and unravel the mysteries of the Vessel, an enormous technological ark overgrown with lush vegetation and machines gone rogue. Nobody knows why the Pearls, The Vessel's AI caretakers, have ceased functioning. Forgotten by all, the Vessel faces imminent shutdown. Dive into its depths to revive its lost memories, as you unravel your true past and destiny. Will you rise to the challenge and save the Vessel from destruction? Will you dare to seek and wake its memories? Explore a captivating universe, full of wonder and artistic curiosities. Interact with the Vessel’s environments to learn more about its past and memories. Earn game-changer abilities to help MIO progress through this twisted and interconnected space. Climb walls like a spider or float through the air with your Glide power. Master precision, rhythm, and timing to find the perfect flow! Face off a diverse array of over 30 enemy units and 15 formidable guardian bosses. Use your arsenal of powers to adapt to every encounter. Evade foes using your Hook, unleash orbs as powerful projectiles, and even create decoy clones to strike from unexpected angles. It’s always your choice! Enhance and customize MIO abilities by scavenging components. Spice up your fighting skills with many Modifiers and transform MIO into a formidable force tailored to your playstyle."
-  },
   "game_indie:mixtape": {
     "title": "Mixtape",
     "media_type": "game_indie",
@@ -9790,30 +9612,6 @@
     ],
     "playtime_hours": 4
   },
-  "game_indie:planet of lana 2": {
-    "title": "Planet of Lana 2",
-    "media_type": "game_indie",
-    "release_date": "",
-    "rating": 0.0,
-    "publishers": [
-      "Xbox Game Studios"
-    ],
-    "poster_url": "",
-    "platforms": [
-      "PlayStation 5",
-      "Xbox Series S/X",
-      "PC"
-    ],
-    "playtime_hours": 0,
-    "developers": [],
-    "website_url": "",
-    "genres": [
-      "Adventure"
-    ],
-    "rawg_url": "https://rawg.io/games/planet-of-lana-2",
-    "metacritic": null,
-    "description": "Planet of Lana 2 is an adventure game. You can play Planet of Lana 2 on PlayStation 5, Xbox Series S/X and PC."
-  },
   "game_indie:plants vs zombies fusion": {
     "title": "Plants vs Zombies: Fusion",
     "media_type": "game_indie",
@@ -9994,32 +9792,6 @@
       "Yacht Club Games"
     ],
     "playtime_hours": 5
-  },
-  "game_indie:skate story": {
-    "title": "Skate Story",
-    "media_type": "game_indie",
-    "release_date": "2025-12-08",
-    "rating": 3.9,
-    "publishers": [
-      "Devolver Digital"
-    ],
-    "poster_url": "https://media.rawg.io/media/games/53e/53e81bf358eceeae921de5bf2bc667c0.jpg",
-    "platforms": [
-      "macOS",
-      "PC"
-    ],
-    "playtime_hours": 0,
-    "developers": [
-      "Sam Eng",
-      "by Sam Eng"
-    ],
-    "website_url": "http://www.skatestorygame.com/",
-    "genres": [
-      "Action"
-    ],
-    "rawg_url": "https://rawg.io/games/skate-story",
-    "metacritic": null,
-    "description": "This psychedelic skateboarding experience comes with an aesthetic like Superhot and controls like Skate."
   },
   "game_indie:soulstone survivor": {
     "title": "Soulstone Survivor",
@@ -10239,32 +10011,6 @@
     ],
     "playtime_hours": 4
   },
-  "game_indie:sword of the sea": {
-    "title": "Sword of the Sea",
-    "media_type": "game_indie",
-    "release_date": "2025-08-19",
-    "rating": 4.2,
-    "publishers": [
-      "Giant Squid"
-    ],
-    "poster_url": "https://media.rawg.io/media/games/96b/96bb45a0f2d767dc62f44ae77f5a2387.jpg",
-    "platforms": [
-      "PC",
-      "PlayStation 5"
-    ],
-    "playtime_hours": 0,
-    "developers": [
-      "Giant Squid"
-    ],
-    "website_url": "https://swordoftheseagame.com/",
-    "genres": [
-      "Adventure",
-      "Indie"
-    ],
-    "rawg_url": "https://rawg.io/games/sword-of-the-sea",
-    "metacritic": null,
-    "description": "An atmospheric adventure with highspeed movement inspired by skateboarding games. Surf over a surreal landscape of waves on your Hoversword and unveil a lost ocean teeming with life. From the visionary artist behind ABZÛ, The Pathless, and Journey, and featuring a beautiful score by Austin Wintory."
-  },
   "game_indie:terraria": {
     "title": "Terraria",
     "media_type": "game_indie",
@@ -10357,32 +10103,6 @@
       "Indie"
     ]
   },
-  "game_indie:the midnight walk": {
-    "title": "The Midnight Walk",
-    "media_type": "game_indie",
-    "release_date": "2025-05-07",
-    "rating": 4.2,
-    "publishers": [
-      "Fast Travel Games"
-    ],
-    "poster_url": "https://media.rawg.io/media/games/9fe/9fe45a0666b9a866c43a3ad670da9d45.jpg",
-    "platforms": [
-      "PlayStation 5",
-      "PC"
-    ],
-    "playtime_hours": 12,
-    "developers": [
-      "MoonHood"
-    ],
-    "website_url": "https://www.moonhood.se/",
-    "genres": [
-      "Adventure",
-      "Indie"
-    ],
-    "rawg_url": "https://rawg.io/games/the-midnight-walk",
-    "metacritic": null,
-    "description": "Embark upon The Midnight Walk in this reverent dark fantasy adventure built in clay, from the minds behind Lost in Random and Fe. Become The Burnt One, befriend a lost lantern creature named Potboy, and use his flame to light your way through a conflicting world of wonder and suspense. Survive and outsmart the many monsters eager to devour your little friend’s flame as you experience five tales of fire and darkness, featuring an incredible cast of odd characters. Marvel at every disturbing detail in a landscape painstakingly handcrafted with real life clay and animated in a stop motion style. Fully playable in both flatscreen and with a VR headset.AN UNFORGETTABLE JOURNEY OF LIGHT AND DARKJourney with Potboy along the twisted trail of The Midnight Walk. Work with your companion to outsmart monsters, using his flame to distract while you hide from and evade the many threats of The Dark Itself. Encounter new friends and experience awe-inspiring sights as you navigate a path fraught with both peril and affirmation.A GRIM AND BEAUTIFUL HANDCRAFTED WORLDEverything you see in The Midnight Walk, from the drooling snarl of monsters to the bristling tree tops that line the journey was first sculpted in clay and then 3D scanned to a meticulous level of detail. The result is a uniquely layered fantasy world with an artistic imprint, all realized in breathtaking stop motion. Grab a gamepad and jump into the unknown, or step into the endless night in VR."
-  },
   "game_indie:the outer wilds": {
     "title": "The Outer Wilds",
     "media_type": "game_indie",
@@ -10412,36 +10132,6 @@
     "rawg_url": "https://rawg.io/games/the-outer-worlds",
     "metacritic": 80,
     "description": "The Outer Worlds is a new single-player first-person sci-fi RPG from Obsidian Entertainment and Private Division. In The Outer Worlds, you awake from hibernation on a colonist ship that was lost in transit to Halcyon, the furthest colony from Earth located at the edge of the galaxy, only to find yourself in the midst of a deep conspiracy threatening to destroy it. As you explore the furthest reaches of space and encounter various factions, all vying for power, the character you decide to become will determine how this player-driven story unfolds. In the corporate equation for the colony, you are the unplanned variable. Key Features The player-driven story RPG: In keeping with the Obsidian tradition, how you approach The Outer Worlds is up to you. Your choices affect not only the way the story develops; but your character build, companion stories, and end game scenarios. You can be flawed, in a good way: New to The Outer Worlds is the idea of flaws. A compelling hero is made by the flaws they carry with them. While playing The Outer Worlds, the game tracks your experience to find what you aren't particularly good at. Keep getting attacked by Raptidons? Taking the Raptiphobia flaw gives you a debuff when confronting the vicious creatures, but rewards you with an additional character perk immediately. This optional approach to the game helps you build the character you want while exploring Halcyon. Lead your companions: During your journey through the furthest colony, you will meet a host of characters who will want to join your crew. Armed with unique abilities, these companions all have their own missions, motivations, and ideals. It's up to you to help them achieve their goals, or turn them to your own ends. Explore the corporate colony: Halcyon is a colony at the edge of the galaxy owned and operated by a corporate board. They control everything... except for the alien monsters left behind when the terraforming of the colony’s two planets didn’t exactly go according to plan. Find your ship, build your crew, and explore the settlements, space stations, and other intriguing locations throughout Halcyon."
-  },
-  "game_indie:the pathless": {
-    "title": "The Pathless",
-    "media_type": "game_indie",
-    "release_date": "2020-11-12",
-    "rating": 3.8,
-    "publishers": [
-      "Annapurna Interactive"
-    ],
-    "poster_url": "https://media.rawg.io/media/games/1f2/1f283264816de6f464d7de144530e9b8.jpg",
-    "platforms": [
-      "macOS",
-      "PlayStation 4",
-      "PlayStation 5",
-      "PC"
-    ],
-    "playtime_hours": 2,
-    "developers": [
-      "Annapurna Interactive",
-      "Giant Squid"
-    ],
-    "website_url": "http://thepathless.com/",
-    "genres": [
-      "Action",
-      "Adventure",
-      "Indie"
-    ],
-    "rawg_url": "https://rawg.io/games/the-pathless",
-    "metacritic": 78,
-    "description": "From the creators of ABZÛ, The Pathless is the mythic adventure of an archer and an eagle in a vast forest. Become the Hunter, a master of archery who travels to a mystical island to dispel a curse of darkness that grips the world. Forge a connection with your eagle companion as you hunt corrupted spirits, but be careful to not become the hunted yourself. Explore misty forests full of secrets, solve puzzles in ancient ruins, and test your skill in epic battles. The bond with your eagle and the fate of the world hang in the balance."
   },
   "game_indie:the plucky squire": {
     "title": "The Plucky Squire",

@@ -2,12 +2,7 @@
   "source": "https://www.notion.so/My-Games-3c29c9884aae41859c33bdafcc1de628",
   "currently_watching": {
     "games": {
-      "aaa": [
-        {
-          "title": "Directive 8020",
-          "opinion": ""
-        }
-      ],
+      "aaa": [],
       "indie": [],
       "coop": [
         {
@@ -19,11 +14,7 @@
           "opinion": ""
         },
         {
-          "title": "The Outlast Trials",
-          "opinion": ""
-        },
-        {
-          "title": "Gunfire Reborn",
+          "title": "The Big Walk",
           "opinion": ""
         }
       ],
@@ -162,43 +153,7 @@
     ],
     "game_indie": [
       {
-        "title": "Dead As Disco",
-        "opinion": ""
-      },
-      {
-        "title": "Planet of Lana 2",
-        "opinion": ""
-      },
-      {
-        "title": "Blue Prince",
-        "opinion": ""
-      },
-      {
-        "title": "The Midnight Walk",
-        "opinion": ""
-      },
-      {
         "title": "The Outer Wilds",
-        "opinion": ""
-      },
-      {
-        "title": "Disco Elysium",
-        "opinion": ""
-      },
-      {
-        "title": "The Pathless",
-        "opinion": ""
-      },
-      {
-        "title": "Skate Story",
-        "opinion": ""
-      },
-      {
-        "title": "Sword of the Sea",
-        "opinion": ""
-      },
-      {
-        "title": "Mio: Memories in Orbit",
         "opinion": ""
       },
       {
@@ -206,20 +161,7 @@
         "opinion": ""
       }
     ],
-    "game_coop": [
-      {
-        "title": "Borderlands 4",
-        "opinion": ""
-      },
-      {
-        "title": "Content Warning",
-        "opinion": ""
-      },
-      {
-        "title": "Payday 2",
-        "opinion": ""
-      }
-    ],
+    "game_coop": [],
     "game_couch_coop": []
   },
   "history_by_year": [
@@ -273,6 +215,11 @@
         },
         {
           "type": "game_aaa",
+          "title": "Directive 8020",
+          "opinion": ""
+        },
+        {
+          "type": "game_aaa",
           "title": "Star Wars: Galactic Racer",
           "opinion": ""
         },
@@ -294,6 +241,11 @@
         {
           "type": "game_aaa",
           "title": "Control: Resonant",
+          "opinion": ""
+        },
+        {
+          "type": "game_aaa",
+          "title": "Super Mario Bros: Wonder",
           "opinion": ""
         },
         {
@@ -339,6 +291,11 @@
         {
           "type": "game_coop",
           "title": "Far Far West",
+          "opinion": ""
+        },
+        {
+          "type": "game_coop",
+          "title": "Gunfire Reborn",
           "opinion": ""
         },
         {
@@ -524,6 +481,11 @@
         {
           "type": "game_coop",
           "title": "RV There Yet?",
+          "opinion": ""
+        },
+        {
+          "type": "game_coop",
+          "title": "The Outlast Trials",
           "opinion": ""
         },
         {

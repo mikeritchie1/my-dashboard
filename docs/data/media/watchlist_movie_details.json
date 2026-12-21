@@ -14381,6 +14381,23 @@
     "media_type": "movie",
     "number_of_seasons": null
   },
+  "movie:predestination": {
+    "title": "Predestination",
+    "media_type": "movie",
+    "overview": null,
+    "description": null,
+    "rating": null,
+    "trailer_url": null,
+    "tmdb_url": null,
+    "actors": null,
+    "runtime_minutes": null,
+    "number_of_seasons": null,
+    "poster_url": null,
+    "genres": null,
+    "release_date": null,
+    "directors": null,
+    "tmdb_id": null
+  },
   "movie:presence": {
     "title": "Presence",
     "media_type": "movie",
@@ -20055,6 +20072,23 @@
     "media_type": "movie",
     "number_of_seasons": null
   },
+  "movie:triangle": {
+    "title": "Triangle",
+    "media_type": "movie",
+    "overview": null,
+    "description": null,
+    "rating": null,
+    "trailer_url": null,
+    "tmdb_url": null,
+    "actors": null,
+    "runtime_minutes": null,
+    "number_of_seasons": null,
+    "poster_url": null,
+    "genres": null,
+    "release_date": null,
+    "directors": null,
+    "tmdb_id": null
+  },
   "movie:triangle of sadness": {
     "title": "Triangle of Sadness",
     "rating": 7.0,
@@ -23811,6 +23845,23 @@
     ],
     "overview": "The Mr. Men Show was an animated television series based on the original Mr. Men and Little Miss books created in the 1970s, 80s and 90s by British author Roger Hargreaves and his son Adam Hargreaves. Adapted from the published source material into a television variety program, The Mr. Men Show features comedy sketches, pantomimes, dance numbers and music videos. The TV series is directed by Mark Risley and executive produced by Eryk Casemiro & Kate Boutilier. Original score and songs are composed by Jared Faber. Season 1 first aired on February 4, 2008 and Season 2 aired on September 8, 2009.",
     "rating": 5.5
+  },
+  "series:nathan for you 020304": {
+    "title": "Nathan For You ,02,03,04",
+    "media_type": "series",
+    "overview": null,
+    "description": null,
+    "rating": null,
+    "trailer_url": null,
+    "tmdb_url": null,
+    "actors": null,
+    "runtime_minutes": null,
+    "number_of_seasons": null,
+    "poster_url": null,
+    "genres": null,
+    "release_date": null,
+    "directors": null,
+    "tmdb_id": null
   },
   "series:oktoberfest beer and blood": {
     "title": "Oktoberfest: Beer and Blood",
