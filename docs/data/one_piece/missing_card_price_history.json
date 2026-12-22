@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T13:01:00Z",
+  "updated_at": "2026-12-22T20:04:15Z",
   "observations": [
     {
       "card_number": "OP02-120",
@@ -368004,6 +368004,54 @@
       "stock": "In stock",
       "observed_on": "2026-12-22",
       "captured_at": "2026-12-22T13:00:45Z"
+    },
+    {
+      "card_number": "ST31-005",
+      "art_variant": "original",
+      "price": 139.0,
+      "store": "Knightly Gaming",
+      "url": "https://www.knightlygaming.co.za/collections/one-piece-singles/products/thousand-sunny-starter-deck-red-monkey-d-luffy",
+      "title": "Thousand Sunny [Starter Deck: RED Monkey.D.Luffy]",
+      "condition": "Near Mint",
+      "stock": "In stock",
+      "observed_on": "2026-12-22",
+      "captured_at": "2026-12-22T20:03:53Z"
+    },
+    {
+      "card_number": "EB03-062",
+      "art_variant": "alternate",
+      "price": 221.0,
+      "store": "Knightly Gaming",
+      "url": "https://www.knightlygaming.co.za/collections/one-piece-singles/products/trafalgar-law-alternate-art-extra-booster-one-piece-heroines-edition",
+      "title": "Trafalgar Law (Alternate Art) [Extra Booster: One Piece Heroines Edition]",
+      "condition": "Near Mint Foil",
+      "stock": "In stock",
+      "observed_on": "2026-12-22",
+      "captured_at": "2026-12-22T20:03:53Z"
+    },
+    {
+      "card_number": "OP16-056",
+      "art_variant": "original",
+      "price": 232.0,
+      "store": "Knightly Gaming",
+      "url": "https://www.knightlygaming.co.za/collections/one-piece-singles/products/mr-3galdino-the-time-of-battle-1",
+      "title": "Mr.3(Galdino) [The Time of Battle]",
+      "condition": "Near Mint Foil",
+      "stock": "In stock",
+      "observed_on": "2026-12-22",
+      "captured_at": "2026-12-22T20:03:53Z"
+    },
+    {
+      "card_number": "EB02-035",
+      "art_variant": "original",
+      "price": 570.0,
+      "store": "Knightly Gaming",
+      "url": "https://www.knightlygaming.co.za/collections/one-piece-singles/products/sanji-pudding-extra-booster-memorial-collection",
+      "title": "Sanji & Pudding [Extra Booster: Anime 25th Collection]",
+      "condition": "Near Mint Foil",
+      "stock": "In stock",
+      "observed_on": "2026-12-22",
+      "captured_at": "2026-12-22T20:03:53Z"
     }
   ]
 }
