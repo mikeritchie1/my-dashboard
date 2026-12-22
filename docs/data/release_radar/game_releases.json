@@ -2,6 +2,14 @@
   "source": "https://api.rawg.io/api/games",
   "new_releases": [
     {
+      "title": "Webcam Studio",
+      "url": "https://rawg.io/games/webcam-studio",
+      "image": "https://media.rawg.io/media/screenshots/219/219bad1c2a72254cf6b3ea5ebe3a665c.jpg",
+      "release_date": "2026-12-18",
+      "rating": "0.0",
+      "platforms": "PC"
+    },
+    {
       "title": "Sort the Beavers",
       "url": "https://rawg.io/games/sort-the-beavers",
       "image": "https://media.rawg.io/media/screenshots/72d/72d4d813a41649bbce3229b62064b427.jpg",
@@ -306,6 +314,14 @@
       "platforms": "PC, PlayStation 5, Xbox Series S/X"
     },
     {
+      "title": "Aeterna Lucis",
+      "url": "https://rawg.io/games/aeterna-lucis",
+      "image": "https://media.rawg.io/media/screenshots/f2f/f2f60b0e3287632c1c135d03df028db4.jpg",
+      "release_date": "2026-12-03",
+      "rating": "0.0",
+      "platforms": "PC, PlayStation 5, Xbox Series S/X, Nintendo Switch"
+    },
+    {
       "title": "First Touch",
       "url": "https://rawg.io/games/first-touch",
       "image": "https://media.rawg.io/media/screenshots/f32/f320cdfa1573620ade7855992f4534de.jpg",
@@ -338,17 +354,17 @@
       "platforms": "PC"
     },
     {
-      "title": "CitaDrill",
-      "url": "https://rawg.io/games/citadrill",
-      "image": "https://media.rawg.io/media/screenshots/b4d/b4d4592307d3adf6654a99ae8191e29d.jpg",
+      "title": "Void Skirmisher",
+      "url": "https://rawg.io/games/void-skirmisher",
+      "image": "https://media.rawg.io/media/screenshots/c71/c71097575ecae816f58d45a91e77d698.jpg",
       "release_date": "2026-12-02",
       "rating": "0.0",
       "platforms": "PC"
     },
     {
-      "title": "Void Skirmisher",
-      "url": "https://rawg.io/games/void-skirmisher",
-      "image": "https://media.rawg.io/media/screenshots/c71/c71097575ecae816f58d45a91e77d698.jpg",
+      "title": "CitaDrill",
+      "url": "https://rawg.io/games/citadrill",
+      "image": "https://media.rawg.io/media/screenshots/b4d/b4d4592307d3adf6654a99ae8191e29d.jpg",
       "release_date": "2026-12-02",
       "rating": "0.0",
       "platforms": "PC"
@@ -384,22 +400,6 @@
       "release_date": "2026-12-01",
       "rating": "0.0",
       "platforms": "PC, Linux"
-    },
-    {
-      "title": "Kaperfahrt",
-      "url": "https://rawg.io/games/kaperfahrt",
-      "image": "https://media.rawg.io/media/screenshots/f75/f75730017b7d5acdc290f42fa6d43063.jpg",
-      "release_date": "2026-12-01",
-      "rating": "0.0",
-      "platforms": "PC"
-    },
-    {
-      "title": "Beautiful Light",
-      "url": "https://rawg.io/games/beautiful-light",
-      "image": "https://media.rawg.io/media/screenshots/3c5/3c511506ba31902bbdcbf963219ef77c.jpg",
-      "release_date": "2026-12-01",
-      "rating": "0.0",
-      "platforms": "PC"
     }
   ],
   "coming_soon": [

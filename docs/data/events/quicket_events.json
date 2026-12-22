@@ -1,122 +1,5 @@
 [
   {
-    "title": "PJ Powers presents Behind the Voice - A Golden Circle Concert",
-    "start": "2026-12-21T16:30:00+02:00",
-    "end": "2026-12-21T20:00:00+02:00",
-    "venue": "Cafe Roux",
-    "locality": "Cape Town",
-    "region": "Western Cape",
-    "address": "Chapmans Peak Dr , Noordhoek, 7979, Cape Town, Western Cape, South Africa",
-    "price": 0.0,
-    "currency": "",
-    "image": "https://images.quicket.co.za/0988159_247_247.png",
-    "url": "https://www.quicket.co.za/events/397831-pj-powers-presents-behind-the-voice-a-golden-circle-concert/",
-    "categories": [
-      "music"
-    ],
-    "location_key": "Cafe Roux",
-    "missing_location": false,
-    "place_key": "",
-    "missing_place": true
-  },
-  {
-    "title": "\"The Enchanted Labyrinth\" Festive Immersive Experience",
-    "start": "2026-12-21T16:30:00+02:00",
-    "end": "2027-01-03T18:00:00+02:00",
-    "venue": "Theatre Arts",
-    "locality": "Cape Town",
-    "region": "Western Cape",
-    "address": "Wesley Street, Observatory, 7925, Cape Town, Western Cape, South Africa",
-    "price": 0.0,
-    "currency": "",
-    "image": "https://images.quicket.co.za/1030725_247_247.png",
-    "url": "https://www.quicket.co.za/events/410793-the-enchanted-labyrinth-festive-immersive-experience/",
-    "categories": [
-      "festival",
-      "art",
-      "theatre"
-    ],
-    "location_key": "Wesley Street, Observatory, 7925, Cape Town, Western Cape, South Africa",
-    "missing_location": false,
-    "place_key": "",
-    "missing_place": true
-  },
-  {
-    "title": "Camps Bay | Solstice | Secret Sunset x Retreat Yourself",
-    "start": "2026-12-21T18:30:00+02:00",
-    "end": "2026-12-21T19:30:00+02:00",
-    "venue": "Glen Beach",
-    "locality": "Cape Town",
-    "region": "Western Cape",
-    "address": "Glen Beach, Cape Town, 8005, South Africa, 8005, Cape Town, Western Cape, South Africa",
-    "price": 0.0,
-    "currency": "",
-    "image": "https://images.quicket.co.za/1030181_247_247.jpeg",
-    "url": "https://www.quicket.co.za/events/410596-camps-bay-solstice-secret-sunset-x-retreat-yourself/",
-    "categories": [
-      "outdoors",
-      "date-night"
-    ],
-    "location_key": "Glen Beach",
-    "missing_location": false,
-    "place_key": "",
-    "missing_place": true
-  },
-  {
-    "title": "Monday Murder Meet-Ups - A Victorian Mystery",
-    "start": "2026-12-21T18:30:00+02:00",
-    "end": "2026-12-21T21:30:00+02:00",
-    "venue": "Bouchon Bistro",
-    "locality": "Cape Town",
-    "region": "Western Cape",
-    "address": "95 Hout Street, , Cape Town City Centre, 8001, Cape Town, Western Cape, South Africa",
-    "price": 0.0,
-    "currency": "",
-    "image": "https://images.quicket.co.za/1022283_247_247.jpeg",
-    "url": "https://www.quicket.co.za/events/408366-monday-murder-meet-ups-a-victorian-mystery/",
-    "categories": [],
-    "location_key": "Bouchon Bistro",
-    "missing_location": false,
-    "place_key": "",
-    "missing_place": true
-  },
-  {
-    "title": "Masood Boomgaard LIVE in Cape Town at The Protea Hotel Fire & Ice! 21 - 27 December 2026",
-    "start": "2026-12-21T20:00:00+02:00",
-    "end": "2026-12-27T21:00:00+02:00",
-    "venue": "Protea Hotel Fire & Ice! Cape Town",
-    "locality": "Cape Town",
-    "region": "Western Cape",
-    "address": "New Church Street, Tamboerskloof, 8001, Cape Town, Western Cape, South Africa",
-    "price": 0.0,
-    "currency": "",
-    "image": "https://images.quicket.co.za/1006103_247_247.jpeg",
-    "url": "https://www.quicket.co.za/events/401634-masood-boomgaard-live-in-cape-town-at-the-protea-hotel-fire-ice-21-27-december/",
-    "categories": [],
-    "location_key": "Protea Hotel Fire & Ice! Cape Town",
-    "missing_location": false,
-    "place_key": "",
-    "missing_place": true
-  },
-  {
-    "title": "Special Night Tour with Puppet Planet",
-    "start": "2026-12-21T20:00:00+02:00",
-    "end": "2026-12-21T22:00:00+02:00",
-    "venue": "SAAO Cape Town",
-    "locality": "Cape Town",
-    "region": "Western Cape",
-    "address": "Observatory Road 1, Observatory, 7925, Cape Town, Western Cape, South Africa",
-    "price": 0.0,
-    "currency": "",
-    "image": "https://images.quicket.co.za/Q5_247_247.jpg",
-    "url": "https://www.quicket.co.za/events/411749-special-night-tour-with-puppet-planet/",
-    "categories": [],
-    "location_key": "Observatory Road 1, Observatory, 7925, Cape Town, Western Cape, South Africa",
-    "missing_location": false,
-    "place_key": "",
-    "missing_place": true
-  },
-  {
     "title": "Big Christmas Africa – A Summer Outdoor Family Christmas Concert",
     "start": "2026-12-22T16:30:00+02:00",
     "end": "2026-12-22T20:00:00+02:00",
@@ -217,6 +100,24 @@
     "missing_place": true
   },
   {
+    "title": "Midweek Melodies with Lana Crowster (Christmas Edition)",
+    "start": "2026-12-23T19:30:00+02:00",
+    "end": "2026-12-23T21:30:00+02:00",
+    "venue": "Duchess Lounge",
+    "locality": "Cape Town",
+    "region": "Western Cape",
+    "address": "123 Lower Main Road, , Observatory, 7560, Cape Town, Western Cape, South Africa",
+    "price": 0.0,
+    "currency": "",
+    "image": "https://images.quicket.co.za/1017038_247_247.jpeg",
+    "url": "https://www.quicket.co.za/events/406663-midweek-melodies-with-lana-crowster-christmas-edition/",
+    "categories": [],
+    "location_key": "123 Lower Main Road, , Observatory, 7560, Cape Town, Western Cape, South Africa",
+    "missing_location": false,
+    "place_key": "",
+    "missing_place": true
+  },
+  {
     "title": "Boschendal Christmas Lunch",
     "start": "2026-12-24T12:00:00+02:00",
     "end": "2026-12-25T17:00:00+02:00",
@@ -238,8 +139,8 @@
   },
   {
     "title": "CHASING SUNSETS",
-    "start": "2026-12-24T15:00:00+02:00",
-    "end": "2026-12-24T22:00:00+02:00",
+    "start": "2026-12-24T16:00:00+02:00",
+    "end": "2026-12-24T22:30:00+02:00",
     "venue": "Paradise Rooftop",
     "locality": "Cape Town",
     "region": "Western Cape",
@@ -395,6 +296,27 @@
     "url": "https://www.quicket.co.za/events/412068-sip-paint/",
     "categories": [],
     "location_key": "R44, Stellenbosch, 7599, Cape Town, Western Cape, South Africa",
+    "missing_location": false,
+    "place_key": "",
+    "missing_place": true
+  },
+  {
+    "title": "The 30 UP Party - Summer Experience",
+    "start": "2026-12-26T14:00:00+02:00",
+    "end": "2026-12-26T21:00:00+02:00",
+    "venue": "Radisson RED Cape Town V&A Waterfront",
+    "locality": "Cape Town",
+    "region": "Western Cape",
+    "address": "6 Silo Square, , Victoria & Alfred Waterfront, 8001, Cape Town, Western Cape, South Africa",
+    "price": 0.0,
+    "currency": "",
+    "image": "https://images.quicket.co.za/1039342_247_247.jpeg",
+    "url": "https://www.quicket.co.za/events/413175-the-30-up-party-summer-experience/",
+    "categories": [
+      "club",
+      "art"
+    ],
+    "location_key": "Radisson RED Cape Town V&A Waterfront",
     "missing_location": false,
     "place_key": "",
     "missing_place": true
@@ -725,6 +647,26 @@
       "music"
     ],
     "location_key": "Cafe Roux",
+    "missing_location": false,
+    "place_key": "",
+    "missing_place": true
+  },
+  {
+    "title": "Azio Clutch live a Chilli Bar",
+    "start": "2026-12-27T19:00:00+02:00",
+    "end": "2026-12-28T02:00:00+02:00",
+    "venue": "The Chilli Bar",
+    "locality": "Cape Town",
+    "region": "Western Cape",
+    "address": "5 Victoria Road, , Plumstead, 7800, Cape Town, Western Cape, South Africa",
+    "price": 0.0,
+    "currency": "",
+    "image": "https://images.quicket.co.za/1035258_247_247.jpeg",
+    "url": "https://www.quicket.co.za/events/412132-azio-clutch-live-a-chilli-bar/",
+    "categories": [
+      "bar"
+    ],
+    "location_key": "The Chilli Bar",
     "missing_location": false,
     "place_key": "",
     "missing_place": true
@@ -1101,6 +1043,46 @@
     "missing_place": true
   },
   {
+    "title": "The Sessions Summer Slam: NYE Penthouse Party",
+    "start": "2026-12-31T19:00:00+02:00",
+    "end": "2027-01-01T02:00:00+02:00",
+    "venue": "Sessions Cape Town",
+    "locality": "Cape Town",
+    "region": "Western Cape",
+    "address": "15 Lower Long Street, 11th Floor, The Exchange Building, Cape Town City Centre, 8000, Cape Town, Western Cape, South Africa",
+    "price": 0.0,
+    "currency": "",
+    "image": "https://images.quicket.co.za/1032753_247_247.png",
+    "url": "https://www.quicket.co.za/events/411511-the-sessions-summer-slam-nye-penthouse-party/",
+    "categories": [
+      "dj",
+      "club",
+      "art"
+    ],
+    "location_key": "Sessions Cape Town",
+    "missing_location": true,
+    "place_key": "",
+    "missing_place": true
+  },
+  {
+    "title": "The Midnight Shakedown - NYE 2026",
+    "start": "2026-12-31T19:00:00+02:00",
+    "end": "2027-01-01T02:00:00+02:00",
+    "venue": "The Hickory Shack",
+    "locality": "Cape Town",
+    "region": "Western Cape",
+    "address": "98 Saint George's Street, Simon's Town, 7975, Cape Town, Western Cape, South Africa",
+    "price": 0.0,
+    "currency": "",
+    "image": "https://images.quicket.co.za/1017541_247_247.png",
+    "url": "https://www.quicket.co.za/events/389984-the-midnight-shakedown-nye-2026/",
+    "categories": [],
+    "location_key": "98 Saint George's Street, Simon's Town, 7975, Cape Town, Western Cape, South Africa",
+    "missing_location": false,
+    "place_key": "",
+    "missing_place": true
+  },
+  {
     "title": "ROCKSTEADY - HAPPY 2027 NYE PARTY!",
     "start": "2026-12-31T19:00:00+02:00",
     "end": "2027-01-01T00:00:00+02:00",
@@ -1144,24 +1126,6 @@
     "missing_place": true
   },
   {
-    "title": "The Midnight Shakedown - NYE 2026",
-    "start": "2026-12-31T19:00:00+02:00",
-    "end": "2027-01-01T02:00:00+02:00",
-    "venue": "The Hickory Shack",
-    "locality": "Cape Town",
-    "region": "Western Cape",
-    "address": "98 Saint George's Street, Simon's Town, 7975, Cape Town, Western Cape, South Africa",
-    "price": 0.0,
-    "currency": "",
-    "image": "https://images.quicket.co.za/1017541_247_247.png",
-    "url": "https://www.quicket.co.za/events/389984-the-midnight-shakedown-nye-2026/",
-    "categories": [],
-    "location_key": "98 Saint George's Street, Simon's Town, 7975, Cape Town, Western Cape, South Africa",
-    "missing_location": false,
-    "place_key": "",
-    "missing_place": true
-  },
-  {
     "title": "The Striped Horse Presents: New Year's Eve 2026 – The Hawaiian Party",
     "start": "2026-12-31T20:00:00+02:00",
     "end": "2027-01-01T02:00:00+02:00",
@@ -1179,7 +1143,7 @@
       "bar",
       "art"
     ],
-    "location_key": "The Striped Horse - Bar, Grill & Music",
+    "location_key": "12 York Road, Muizenberg, 7950, Cape Town, Western Cape, South Africa",
     "missing_location": false,
     "place_key": "",
     "missing_place": true
@@ -1351,6 +1315,24 @@
     "missing_place": true
   },
   {
+    "title": "DISTRICT SIX MUSEUM: JANUARY 2027 ADMISSION TICKETS",
+    "start": "2027-01-02T09:00:00+02:00",
+    "end": "2027-01-30T15:00:00+02:00",
+    "venue": "25A Buitenkant St",
+    "locality": "Cape Town",
+    "region": "Western Cape",
+    "address": "25A Buitenkant Street, , District Six, 8000, Cape Town, Western Cape, South Africa",
+    "price": 0.0,
+    "currency": "",
+    "image": "https://images.quicket.co.za/0893392_247_247.jpeg",
+    "url": "https://www.quicket.co.za/events/365067-district-six-museum-january-2027-admission-tickets/",
+    "categories": [],
+    "location_key": "25A Buitenkant St",
+    "missing_location": false,
+    "place_key": "",
+    "missing_place": true
+  },
+  {
     "title": "Arno Carstens LIVE at The Loft",
     "start": "2027-01-02T18:00:00+02:00",
     "end": "2027-01-02T22:00:00+02:00",
@@ -1480,6 +1462,27 @@
       "outdoors"
     ],
     "location_key": "Cafe Roux",
+    "missing_location": false,
+    "place_key": "",
+    "missing_place": true
+  },
+  {
+    "title": "\"The Neverending Story\" Movie Screening, Quiz and Nostalgic Experience",
+    "start": "2027-01-03T19:30:00+02:00",
+    "end": "2027-01-03T22:00:00+02:00",
+    "venue": "Theatre Arts",
+    "locality": "Cape Town",
+    "region": "Western Cape",
+    "address": "Wesley Street, Observatory, 7925, Cape Town, Western Cape, South Africa",
+    "price": 0.0,
+    "currency": "",
+    "image": "https://images.quicket.co.za/1026900_247_247.jpeg",
+    "url": "https://www.quicket.co.za/events/410010-the-neverending-story-movie-screening-quiz-and-nostalgic-experience/",
+    "categories": [
+      "art",
+      "theatre"
+    ],
+    "location_key": "Wesley Street, Observatory, 7925, Cape Town, Western Cape, South Africa",
     "missing_location": false,
     "place_key": "",
     "missing_place": true
@@ -2190,6 +2193,25 @@
     "missing_place": true
   },
   {
+    "title": "Petrol Station Pies / Nani?! / The Unknown / Droniac",
+    "start": "2027-01-23T20:00:00+02:00",
+    "end": "2027-01-23T23:00:00+02:00",
+    "venue": "Trenchtown",
+    "locality": "Cape Town",
+    "region": "Western Cape",
+    "address": "143 Lower Main Road, , Observatory, 7925 , Cape Town, Western Cape, South Africa",
+    "price": 0.0,
+    "currency": "",
+    "image": "https://images.quicket.co.za/1038689_247_247.png",
+    "url": "https://www.quicket.co.za/events/412979-petrol-station-pies-nani-the-unknown-droniac/",
+    "categories": [],
+    "location_key": "Trenchtown",
+    "missing_location": false,
+    "place_key": "Trenchtown",
+    "missing_place": false,
+    "place": "Trenchtown"
+  },
+  {
     "title": "Majik Forest Bloom & Move Run/Walk",
     "start": "2027-01-24T06:00:00+02:00",
     "end": "2027-01-24T11:00:00+02:00",
@@ -2537,6 +2559,24 @@
     "missing_place": true
   },
   {
+    "title": "Jessica von Bredow Werndl Masterclass",
+    "start": "2027-02-06T08:00:00+02:00",
+    "end": "2027-02-06T15:00:00+02:00",
+    "venue": "Epona Equestrian Centre",
+    "locality": "Cape Town",
+    "region": "Western Cape",
+    "address": "Morning Star, , Cape Farms, 7441, Cape Town, Western Cape, South Africa",
+    "price": 0.0,
+    "currency": "",
+    "image": "https://images.quicket.co.za/1039479_247_247.jpeg",
+    "url": "https://www.quicket.co.za/events/400217-jessica-von-bredow-werndl-masterclass/",
+    "categories": [],
+    "location_key": "Epona Equestrian Centre",
+    "missing_location": true,
+    "place_key": "",
+    "missing_place": true
+  },
+  {
     "title": "Paper Lamp Workshop",
     "start": "2027-02-06T11:30:00+02:00",
     "end": "2027-02-06T14:30:00+02:00",
@@ -2553,6 +2593,26 @@
     ],
     "location_key": "4th floor, Thibault House, 2 St George's Mall, Cape Town City Centre, Cape Town, 8000",
     "missing_location": true,
+    "place_key": "",
+    "missing_place": true
+  },
+  {
+    "title": "Inaugural Moosa Foundation Memorial Lecture",
+    "start": "2027-02-06T13:30:00+02:00",
+    "end": "2027-02-06T15:00:00+02:00",
+    "venue": "Bertha House",
+    "locality": "Cape Town",
+    "region": "Western Cape",
+    "address": "69 Main Road, Mowbray, 7700, Cape Town, Western Cape, South Africa",
+    "price": 0.0,
+    "currency": "",
+    "image": "https://images.quicket.co.za/1039433_247_247.png",
+    "url": "https://www.quicket.co.za/events/413082-inaugural-moosa-foundation-memorial-lecture/",
+    "categories": [
+      "dj"
+    ],
+    "location_key": "Bertha House",
+    "missing_location": false,
     "place_key": "",
     "missing_place": true
   },
@@ -2843,26 +2903,6 @@
     "missing_place": true
   },
   {
-    "title": "Come To Your Senses (The Experience)",
-    "start": "2027-02-20T18:45:00+02:00",
-    "end": "2027-02-20T21:00:00+02:00",
-    "venue": "Rainbow House",
-    "locality": "Cape Town",
-    "region": "Western Cape",
-    "address": "93 Station Road, Observatory, 7925, Cape Town, Western Cape, South Africa",
-    "price": 0.0,
-    "currency": "",
-    "image": "https://images.quicket.co.za/1013261_247_247.png",
-    "url": "https://www.quicket.co.za/events/404399-come-to-your-senses-the-experience/",
-    "categories": [
-      "dj"
-    ],
-    "location_key": "93 Station Road, Observatory, 7925, Cape Town, Western Cape, South Africa",
-    "missing_location": false,
-    "place_key": "",
-    "missing_place": true
-  },
-  {
     "title": "After The Bell - A Golden Circle Concert",
     "start": "2027-02-21T16:30:00+02:00",
     "end": "2027-02-21T20:00:00+02:00",
@@ -3129,6 +3169,24 @@
     "missing_place": true
   },
   {
+    "title": "Bach's 'St Matthew Passion' - CAPE TOWN",
+    "start": "2027-03-13T16:00:00+02:00",
+    "end": "2027-03-13T19:00:00+02:00",
+    "venue": "St George's Cathedral",
+    "locality": "Cape Town",
+    "region": "Western Cape",
+    "address": "5 Wale Street, , Cape Town City Centre, 8001, Cape Town, Western Cape, South Africa",
+    "price": 0.0,
+    "currency": "",
+    "image": "https://images.quicket.co.za/1025792_247_247.jpeg",
+    "url": "https://www.quicket.co.za/events/409572-bachs-st-matthew-passion-cape-town/",
+    "categories": [],
+    "location_key": "5 Wale Street, , Cape Town City Centre, 8001, Cape Town, Western Cape, South Africa",
+    "missing_location": false,
+    "place_key": "",
+    "missing_place": true
+  },
+  {
     "title": "Cape Town International Jazz Festival 2027",
     "start": "2027-03-19T17:00:00+02:00",
     "end": "2027-03-21T20:00:00+02:00",
@@ -3163,24 +3221,6 @@
     "categories": [],
     "location_key": "Pride Fighting Academy",
     "missing_location": true,
-    "place_key": "",
-    "missing_place": true
-  },
-  {
-    "title": "Mark Haze presents A Tribute to Bon Jovi",
-    "start": "2027-03-27T18:00:00+02:00",
-    "end": "2027-03-27T21:30:00+02:00",
-    "venue": "Cafe Roux",
-    "locality": "Cape Town",
-    "region": "Western Cape",
-    "address": "Chapmans Peak Dr , Noordhoek, 7979, Cape Town, Western Cape, South Africa",
-    "price": 0.0,
-    "currency": "",
-    "image": "https://images.quicket.co.za/1001576_247_247.png",
-    "url": "https://www.quicket.co.za/events/401772-mark-haze-presents-a-tribute-to-bon-jovi/",
-    "categories": [],
-    "location_key": "Cafe Roux",
-    "missing_location": false,
     "place_key": "",
     "missing_place": true
   },
