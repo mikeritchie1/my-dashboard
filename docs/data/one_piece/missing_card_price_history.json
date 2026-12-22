@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T04:27:54Z",
+  "updated_at": "2026-12-22T13:01:00Z",
   "observations": [
     {
       "card_number": "OP02-120",
@@ -367968,6 +367968,42 @@
       "stock": "In stock",
       "observed_on": "2026-12-22",
       "captured_at": "2026-12-22T04:27:38Z"
+    },
+    {
+      "card_number": "DON!!",
+      "art_variant": "alternate",
+      "price": 5.0,
+      "store": "Knightly Gaming",
+      "url": "https://www.knightlygaming.co.za/collections/one-piece-singles/products/don-card-alternate-art-the-time-of-battle",
+      "title": "DON!! Card (Alternate Art) [The Time of Battle]",
+      "condition": "Near Mint Foil",
+      "stock": "In stock",
+      "observed_on": "2026-12-22",
+      "captured_at": "2026-12-22T13:00:45Z"
+    },
+    {
+      "card_number": "ST31-005",
+      "art_variant": "original",
+      "price": 143.0,
+      "store": "Knightly Gaming",
+      "url": "https://www.knightlygaming.co.za/collections/one-piece-singles/products/thousand-sunny-starter-deck-red-monkey-d-luffy",
+      "title": "Thousand Sunny [Starter Deck: RED Monkey.D.Luffy]",
+      "condition": "Near Mint",
+      "stock": "In stock",
+      "observed_on": "2026-12-22",
+      "captured_at": "2026-12-22T13:00:45Z"
+    },
+    {
+      "card_number": "OP16-056",
+      "art_variant": "original",
+      "price": 223.0,
+      "store": "Knightly Gaming",
+      "url": "https://www.knightlygaming.co.za/collections/one-piece-singles/products/mr-3galdino-the-time-of-battle-1",
+      "title": "Mr.3(Galdino) [The Time of Battle]",
+      "condition": "Near Mint Foil",
+      "stock": "In stock",
+      "observed_on": "2026-12-22",
+      "captured_at": "2026-12-22T13:00:45Z"
     }
   ]
 }
