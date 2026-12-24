@@ -425,7 +425,7 @@
       "image": "https://media.rawg.io/media/games/d81/d813ab759628d14efa6754e7664ca317.jpg",
       "release_date": "2027-01-15",
       "rating": "0.0",
-      "platforms": ""
+      "platforms": "PC, PlayStation 5, Xbox Series S/X"
     },
     {
       "title": "Shutter Story",
@@ -532,20 +532,20 @@
       "platforms": "PC"
     },
     {
-      "title": "Until Dawn 2",
-      "url": "https://rawg.io/games/until-dawn-2-2",
-      "image": "https://media.rawg.io/media/games/145/145c294309a243d11c95f176e29e62e0.jpg",
-      "release_date": "2027-01-28",
-      "rating": "0.0",
-      "platforms": "PlayStation 5"
-    },
-    {
       "title": "Fate/Extra Record",
       "url": "https://rawg.io/games/fateextra-record",
       "image": "https://media.rawg.io/media/screenshots/47f/47f31d81b54f801f61c350c82aea5bd4.jpg",
       "release_date": "2027-01-28",
       "rating": "0.0",
       "platforms": "PC, PlayStation 5, PlayStation 4, Nintendo Switch"
+    },
+    {
+      "title": "Until Dawn 2",
+      "url": "https://rawg.io/games/until-dawn-2-2",
+      "image": "https://media.rawg.io/media/games/145/145c294309a243d11c95f176e29e62e0.jpg",
+      "release_date": "2027-01-28",
+      "rating": "0.0",
+      "platforms": "PlayStation 5"
     },
     {
       "title": "Metro 2039",
@@ -626,6 +626,14 @@
       "release_date": "2027-03-19",
       "rating": "0.0",
       "platforms": "PC, PlayStation 5, Xbox Series S/X"
+    },
+    {
+      "title": "MR. RECORDS",
+      "url": "https://rawg.io/games/mr-records",
+      "image": "https://media.rawg.io/media/screenshots/15a/15ab5f2136b8faa2ce29bafe3d2014b5.jpg",
+      "release_date": "2027-03-24",
+      "rating": "0.0",
+      "platforms": "PC"
     }
   ]
 }
