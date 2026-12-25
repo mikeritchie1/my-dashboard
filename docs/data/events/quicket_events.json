@@ -1,87 +1,5 @@
 [
   {
-    "title": "CHASING SUNSETS",
-    "start": "2026-12-24T16:00:00+02:00",
-    "end": "2026-12-24T22:30:00+02:00",
-    "venue": "Paradise Rooftop",
-    "locality": "Cape Town",
-    "region": "Western Cape",
-    "address": "9 Albertus Street, , District Six, 7925, Cape Town, Western Cape, South Africa",
-    "price": 0.0,
-    "currency": "",
-    "image": "https://images.quicket.co.za/1024842_247_247.jpeg",
-    "url": "https://www.quicket.co.za/events/409078-chasing-sunsets/",
-    "categories": [
-      "outdoors",
-      "date-night"
-    ],
-    "location_key": "9 Albertus Street, , District Six, 7925, Cape Town, Western Cape, South Africa",
-    "missing_location": false,
-    "place_key": "",
-    "missing_place": true
-  },
-  {
-    "title": "Big Christmas Africa – A Summer Outdoor Family Christmas Concert",
-    "start": "2026-12-24T16:30:00+02:00",
-    "end": "2026-12-24T20:00:00+02:00",
-    "venue": "Cafe Roux",
-    "locality": "Cape Town",
-    "region": "Western Cape",
-    "address": "Chapmans Peak Dr , Noordhoek, 7979, Cape Town, Western Cape, South Africa",
-    "price": 0.0,
-    "currency": "",
-    "image": "https://images.quicket.co.za/0988840_247_247.jpeg",
-    "url": "https://www.quicket.co.za/events/398055-big-christmas-africa-a-summer-outdoor-family-christmas-concert/",
-    "categories": [
-      "music",
-      "outdoors",
-      "family"
-    ],
-    "location_key": "Cafe Roux",
-    "missing_location": false,
-    "place_key": "",
-    "missing_place": true
-  },
-  {
-    "title": "\"Home Alone\" Christmas Eve Screening with Quiz, Nostalgia Experience and Special Xmas Treat",
-    "start": "2026-12-24T16:30:00+02:00",
-    "end": "2026-12-24T19:00:00+02:00",
-    "venue": "Theatre Arts",
-    "locality": "Cape Town",
-    "region": "Western Cape",
-    "address": "Wesley Street, Observatory, 7925, Cape Town, Western Cape, South Africa",
-    "price": 0.0,
-    "currency": "",
-    "image": "https://images.quicket.co.za/1031160_247_247.jpeg",
-    "url": "https://www.quicket.co.za/events/411007-home-alone-christmas-eve-screening-with-quiz-nostalgia-experience-and-special-x/",
-    "categories": [
-      "art",
-      "theatre"
-    ],
-    "location_key": "Wesley Street, Observatory, 7925, Cape Town, Western Cape, South Africa",
-    "missing_location": false,
-    "place_key": "",
-    "missing_place": true
-  },
-  {
-    "title": "ON AIR: FINDING JOY",
-    "start": "2026-12-24T22:00:00+02:00",
-    "end": "2026-12-24T23:59:00+02:00",
-    "venue": "Friend of God Church Goodwood | Conference & Events Centre",
-    "locality": "Cape Town",
-    "region": "Western Cape",
-    "address": "Vasco Boulevard, Tygerdal, 7460, Cape Town, Western Cape, South Africa",
-    "price": 0.0,
-    "currency": "",
-    "image": "https://images.quicket.co.za/1026535_247_247.jpeg",
-    "url": "https://www.quicket.co.za/events/409890-on-air-finding-joy/",
-    "categories": [],
-    "location_key": "Vasco Boulevard, Tygerdal, 7460, Cape Town, Western Cape, South Africa",
-    "missing_location": false,
-    "place_key": "",
-    "missing_place": true
-  },
-  {
     "title": "HO! HO! HO! CHRISTMAS PARTY",
     "start": "2026-12-25T19:00:00+02:00",
     "end": "2026-12-26T02:00:00+02:00",
@@ -269,24 +187,6 @@
     "missing_place": true
   },
   {
-    "title": "SaturSlay with Maxine Wild",
-    "start": "2026-12-26T20:00:00+02:00",
-    "end": "2026-12-26T23:00:00+02:00",
-    "venue": "Duchess Lounge",
-    "locality": "Cape Town",
-    "region": "Western Cape",
-    "address": "123 Lower Main Road, , Observatory, 7560, Cape Town, Western Cape, South Africa",
-    "price": 0.0,
-    "currency": "",
-    "image": "https://images.quicket.co.za/1031821_247_247.jpeg",
-    "url": "https://www.quicket.co.za/events/411245-saturslay-with-maxine-wild/",
-    "categories": [],
-    "location_key": "123 Lower Main Road, , Observatory, 7560, Cape Town, Western Cape, South Africa",
-    "missing_location": false,
-    "place_key": "",
-    "missing_place": true
-  },
-  {
     "title": "The Saints - Techno Rebels - Biblio - 26 December - 3 Dance Floors - Black Dress Code - Book Now",
     "start": "2026-12-26T20:00:00+02:00",
     "end": "2026-12-27T04:00:00+02:00",
@@ -302,6 +202,24 @@
       "dj"
     ],
     "location_key": "50 Hout Street, , Cape Town City Centre, 8000, Cape Town, Western Cape, South Africa",
+    "missing_location": false,
+    "place_key": "",
+    "missing_place": true
+  },
+  {
+    "title": "SaturSlay with Maxine Wild",
+    "start": "2026-12-26T20:00:00+02:00",
+    "end": "2026-12-26T23:00:00+02:00",
+    "venue": "Duchess Lounge",
+    "locality": "Cape Town",
+    "region": "Western Cape",
+    "address": "123 Lower Main Road, , Observatory, 7560, Cape Town, Western Cape, South Africa",
+    "price": 0.0,
+    "currency": "",
+    "image": "https://images.quicket.co.za/1031821_247_247.jpeg",
+    "url": "https://www.quicket.co.za/events/411245-saturslay-with-maxine-wild/",
+    "categories": [],
+    "location_key": "123 Lower Main Road, , Observatory, 7560, Cape Town, Western Cape, South Africa",
     "missing_location": false,
     "place_key": "",
     "missing_place": true
@@ -592,6 +510,24 @@
       "outdoors"
     ],
     "location_key": "Cafe Roux",
+    "missing_location": false,
+    "place_key": "",
+    "missing_place": true
+  },
+  {
+    "title": "The Night Show",
+    "start": "2026-12-28T21:00:00+02:00",
+    "end": "2026-12-29T04:00:00+02:00",
+    "venue": "Destiny",
+    "locality": "Cape Town",
+    "region": "Western Cape",
+    "address": "88 Shortmarket Street, Cape Town City Centre, 8000, Cape Town, Western Cape, South Africa",
+    "price": 0.0,
+    "currency": "",
+    "image": "https://images.quicket.co.za/1039559_247_247.jpeg",
+    "url": "https://www.quicket.co.za/events/412819-the-night-show/",
+    "categories": [],
+    "location_key": "Destiny",
     "missing_location": false,
     "place_key": "",
     "missing_place": true
@@ -1574,7 +1510,7 @@
     "address": "50 Hout Street, , Cape Town City Centre, 8000, Cape Town, Western Cape, South Africa",
     "price": 0.0,
     "currency": "",
-    "image": "https://images.quicket.co.za/Q14_247_247.jpg",
+    "image": "https://images.quicket.co.za/Q12_247_247.jpg",
     "url": "https://www.quicket.co.za/events/411621-the-saints-techno-rebels-biblio-8-january-3-dance-floors-black-dress-code-book/",
     "categories": [
       "dj"
@@ -1623,21 +1559,22 @@
     "missing_place": true
   },
   {
-    "title": "Sips & Giggles",
+    "title": "Sips & Giggles Woodstock Brewery",
     "start": "2027-01-09T11:00:00+02:00",
     "end": "2027-01-09T15:00:00+02:00",
-    "venue": "Cape Town",
+    "venue": "Woodstock Brewery",
     "locality": "Cape Town",
     "region": "Western Cape",
-    "address": "Cape Town, Cape Town City Centre, 8000, Cape Town, Western Cape, South Africa",
+    "address": "252 Albert Road, Woodstock, 7925, Cape Town, Western Cape, South Africa",
     "price": 0.0,
     "currency": "",
-    "image": "https://images.quicket.co.za/1038764_247_247.jpeg",
-    "url": "https://www.quicket.co.za/events/411854-sips-giggles/",
+    "image": "https://images.quicket.co.za/1040038_247_247.jpeg",
+    "url": "https://www.quicket.co.za/events/411854-sips-giggles-woodstock-brewery/",
     "categories": [
-      "music"
+      "music",
+      "bar"
     ],
-    "location_key": "Cape Town",
+    "location_key": "Woodstock Brewery",
     "missing_location": false,
     "place_key": "",
     "missing_place": true
@@ -2596,10 +2533,10 @@
     "title": "Paper Lamp Workshop",
     "start": "2027-02-06T11:30:00+02:00",
     "end": "2027-02-06T14:30:00+02:00",
-    "venue": "4th floor, Thibault House, 2 St George's Mall, Cape Town City Centre, Cape Town, 8000",
+    "venue": "Tsukuru House",
     "locality": "Cape Town",
     "region": "Western Cape",
-    "address": "4th floor, Thibault House, 2 St George's Mall, Cape Town City Centre, Cape Town, 8000, 8000, Cape Town, Western Cape, South Africa",
+    "address": "Tsukuru House, St George's Mall, 4th floor, Thibault House, 2, Cape Town City Centre, Cape Town, 8000, Cape Town, Western Cape, South Africa",
     "price": 0.0,
     "currency": "",
     "image": "https://images.quicket.co.za/1032417_247_247.png",
@@ -2607,7 +2544,7 @@
     "categories": [
       "dj"
     ],
-    "location_key": "4th floor, Thibault House, 2 St George's Mall, Cape Town City Centre, Cape Town, 8000",
+    "location_key": "Tsukuru House",
     "missing_location": true,
     "place_key": "",
     "missing_place": true
@@ -2939,6 +2876,26 @@
     "missing_place": true
   },
   {
+    "title": "Come To Your Senses (The Experience)",
+    "start": "2027-02-20T18:45:00+02:00",
+    "end": "2027-02-20T21:00:00+02:00",
+    "venue": "Rainbow House",
+    "locality": "Cape Town",
+    "region": "Western Cape",
+    "address": "93 Station Road, Observatory, 7925, Cape Town, Western Cape, South Africa",
+    "price": 0.0,
+    "currency": "",
+    "image": "https://images.quicket.co.za/1013261_247_247.png",
+    "url": "https://www.quicket.co.za/events/404399-come-to-your-senses-the-experience/",
+    "categories": [
+      "dj"
+    ],
+    "location_key": "93 Station Road, Observatory, 7925, Cape Town, Western Cape, South Africa",
+    "missing_location": false,
+    "place_key": "",
+    "missing_place": true
+  },
+  {
     "title": "After The Bell - A Golden Circle Concert",
     "start": "2027-02-21T16:30:00+02:00",
     "end": "2027-02-21T20:00:00+02:00",
@@ -3256,6 +3213,24 @@
       "festival"
     ],
     "location_key": "The Company’s Garden",
+    "missing_location": false,
+    "place_key": "",
+    "missing_place": true
+  },
+  {
+    "title": "Mark Haze presents A Tribute to Bon Jovi",
+    "start": "2027-03-27T18:00:00+02:00",
+    "end": "2027-03-27T21:30:00+02:00",
+    "venue": "Cafe Roux",
+    "locality": "Cape Town",
+    "region": "Western Cape",
+    "address": "Chapmans Peak Dr , Noordhoek, 7979, Cape Town, Western Cape, South Africa",
+    "price": 0.0,
+    "currency": "",
+    "image": "https://images.quicket.co.za/1001576_247_247.png",
+    "url": "https://www.quicket.co.za/events/401772-mark-haze-presents-a-tribute-to-bon-jovi/",
+    "categories": [],
+    "location_key": "Cafe Roux",
     "missing_location": false,
     "place_key": "",
     "missing_place": true
