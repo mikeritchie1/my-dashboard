@@ -2,6 +2,22 @@
   "source": "https://api.rawg.io/api/games",
   "new_releases": [
     {
+      "title": "Backrooms: Beyond the Walls",
+      "url": "https://rawg.io/games/backrooms-beyond-the-walls",
+      "image": "https://media.rawg.io/media/screenshots/e93/e935d54b17c37a18f6588365a12b6138.jpg",
+      "release_date": "2026-12-24",
+      "rating": "0.0",
+      "platforms": "PC"
+    },
+    {
+      "title": "Sort the Raccoons",
+      "url": "https://rawg.io/games/sort-the-raccoons",
+      "image": "https://media.rawg.io/media/screenshots/278/278b7e2a3d692abf5832f5b64e3a8a10.jpg",
+      "release_date": "2026-12-24",
+      "rating": "0.0",
+      "platforms": "PC"
+    },
+    {
       "title": "Webcam Studio",
       "url": "https://rawg.io/games/webcam-studio",
       "image": "https://media.rawg.io/media/screenshots/219/219bad1c2a72254cf6b3ea5ebe3a665c.jpg",
@@ -384,22 +400,6 @@
       "release_date": "2026-12-02",
       "rating": "0.0",
       "platforms": "PC"
-    },
-    {
-      "title": "Dead Exodus",
-      "url": "https://rawg.io/games/dead-exodus",
-      "image": "https://media.rawg.io/media/screenshots/df4/df44eeb050aef58d75b3c571c3b97eb2.jpg",
-      "release_date": "2026-12-01",
-      "rating": "0.0",
-      "platforms": "PC"
-    },
-    {
-      "title": "ICE TO MEET YOU",
-      "url": "https://rawg.io/games/ice-to-meet-you-2",
-      "image": "https://media.rawg.io/media/screenshots/ce2/ce246f8b1c8d945a551340c6965a8d73.jpg",
-      "release_date": "2026-12-01",
-      "rating": "0.0",
-      "platforms": "PC, Linux"
     }
   ],
   "coming_soon": [
@@ -426,6 +426,14 @@
       "release_date": "2027-01-15",
       "rating": "0.0",
       "platforms": "PC, PlayStation 5, Xbox Series S/X"
+    },
+    {
+      "title": "POLYARIS",
+      "url": "https://rawg.io/games/polyaris",
+      "image": "https://media.rawg.io/media/screenshots/0f2/0f2a47d0445fef1b82a6b0e42e602d66.jpg",
+      "release_date": "2027-01-18",
+      "rating": "0.0",
+      "platforms": "PC"
     },
     {
       "title": "Shutter Story",
