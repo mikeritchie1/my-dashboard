@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T17:00:28Z",
+  "updated_at": "2026-12-26T21:08:06Z",
   "observations": [
     {
       "card_number": "OP02-120",
@@ -375180,6 +375180,30 @@
       "stock": "In stock",
       "observed_on": "2026-12-26",
       "captured_at": "2026-12-26T17:00:09Z"
+    },
+    {
+      "card_number": "P-024",
+      "art_variant": "original",
+      "price": 86.0,
+      "store": "Knightly Gaming",
+      "url": "https://www.knightlygaming.co.za/collections/one-piece-singles/products/im-gonna-be-king-of-the-pirates-one-piece-promotion-cards",
+      "title": "I'm Gonna Be King of the Pirates!! [One Piece Promotion Cards]",
+      "condition": "Near Mint",
+      "stock": "In stock",
+      "observed_on": "2026-12-26",
+      "captured_at": "2026-12-26T21:07:49Z"
+    },
+    {
+      "card_number": "OP16-056",
+      "art_variant": "original",
+      "price": 245.0,
+      "store": "Knightly Gaming",
+      "url": "https://www.knightlygaming.co.za/collections/one-piece-singles/products/mr-3galdino-the-time-of-battle-1",
+      "title": "Mr.3(Galdino) [The Time of Battle]",
+      "condition": "Near Mint Foil",
+      "stock": "In stock",
+      "observed_on": "2026-12-26",
+      "captured_at": "2026-12-26T21:07:49Z"
     }
   ]
 }
