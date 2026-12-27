@@ -4,25 +4,50 @@
   "sources": {
     "one-piece/bigbang": {
       "label": "Big Bang",
-      "runs": 1,
-      "item_count": 121,
+      "runs": 2,
+      "item_count": 138,
       "added": {
         "docs/data/one_piece/missing_cards.json|https://bigbangshop.co.za/collections/one-piece-single-cards/products/ace-newgate-parallel-starter-deck-ace-newgate": "Ace & Newgate (Parallel) [Starter Deck: Ace & Newgate]",
         "docs/data/one_piece/missing_cards.json|https://bigbangshop.co.za/collections/one-piece-single-cards/products/roronoa-zoro-op15-113-op15-113-adventure-on-kamis-island-foil": "Roronoa Zoro (OP15-113) (OP15-113) - Adventure on Kami's Island Foil",
         "docs/data/one_piece/missing_cards.json|https://bigbangshop.co.za/collections/one-piece-single-cards/products/buggy-promo-reprint-starter-deck-blue-buggy": "Buggy (Promo Reprint) [Starter Deck: Blue Buggy]",
         "docs/data/one_piece/missing_cards.json|https://bigbangshop.co.za/collections/one-piece-single-cards/products/kuzan-op02-121-reprint-premium-booster-the-best": "Kuzan (OP02-121) (Reprint) [Premium Booster -The Best-]",
         "docs/data/one_piece/missing_cards.json|https://bigbangshop.co.za/collections/one-piece-single-cards/products/kuzan-paramount-war-1": "Kuzan [Paramount War]",
-        "docs/data/one_piece/missing_cards.json|https://bigbangshop.co.za/collections/one-piece-single-cards/products/monkey-d-luffy-ultra-deck-the-three-captains-1": "Monkey.D.Luffy [Ultra Deck - The Three Captains]"
+        "docs/data/one_piece/missing_cards.json|https://bigbangshop.co.za/collections/one-piece-single-cards/products/monkey-d-luffy-ultra-deck-the-three-captains-1": "Monkey.D.Luffy [Ultra Deck - The Three Captains]",
+        "docs/data/one_piece/missing_cards.json|https://bigbangshop.co.za/collections/one-piece-single-cards/products/don-card-extra-booster-one-piece-heroines-edition-vol-2-foil": "DON!! Card - Extra Booster: One Piece Heroines Edition Vol. 2 Foil",
+        "docs/data/one_piece/missing_cards.json|https://bigbangshop.co.za/collections/one-piece-single-cards/products/gloriosa-op17-046-the-worlds-strongest-warriors-foil": "Gloriosa (OP17-046) - The World's Strongest Warriors Foil",
+        "docs/data/one_piece/missing_cards.json|https://bigbangshop.co.za/collections/one-piece-single-cards/products/gloriosa-alternate-art-op17-046-the-worlds-strongest-warriors-foil": "Gloriosa (Alternate Art) (OP17-046) - The World's Strongest Warriors Foil",
+        "docs/data/one_piece/missing_cards.json|https://bigbangshop.co.za/collections/one-piece-single-cards/products/loki-alternate-art-op17-119-the-worlds-strongest-warriors-foil": "Loki (Alternate Art) (OP17-119) - The World's Strongest Warriors Foil",
+        "docs/data/one_piece/missing_cards.json|https://bigbangshop.co.za/collections/one-piece-single-cards/products/lead-performers-alternate-art-op17-061-the-worlds-strongest-warriors-foil": "Lead Performers (Alternate Art) (OP17-061) - The World's Strongest Warriors Foil",
+        "docs/data/one_piece/missing_cards.json|https://bigbangshop.co.za/collections/one-piece-single-cards/products/charlotte-linlin-112-op17-112-the-worlds-strongest-warriors-foil": "Charlotte Linlin (112) (OP17-112) - The World's Strongest Warriors Foil",
+        "docs/data/one_piece/missing_cards.json|https://bigbangshop.co.za/collections/one-piece-single-cards/products/rocks-d-xebec-118-op17-118-the-worlds-strongest-warriors-foil": "Rocks.D.Xebec (118) (OP17-118) - The World's Strongest Warriors Foil",
+        "docs/data/one_piece/missing_cards.json|https://bigbangshop.co.za/collections/one-piece-single-cards/products/shanks-022-alternate-art-op17-022-the-worlds-strongest-warriors-foil": "Shanks (022) (Alternate Art) (OP17-022) - The World's Strongest Warriors Foil",
+        "docs/data/one_piece/missing_cards.json|https://bigbangshop.co.za/collections/one-piece-single-cards/products/rocks-d-xebec-118-alternate-art-op17-118-the-worlds-strongest-warriors-foil": "Rocks.D.Xebec (118) (Alternate Art) (OP17-118) - The World's Strongest Warriors Foil",
+        "docs/data/one_piece/missing_cards.json|https://bigbangshop.co.za/collections/one-piece-single-cards/products/shanks-022-op17-022-the-worlds-strongest-warriors-foil": "Shanks (022) (OP17-022) - The World's Strongest Warriors Foil",
+        "docs/data/one_piece/missing_cards.json|https://bigbangshop.co.za/collections/one-piece-single-cards/products/don-card-gol-d-roger-carrying-on-his-will-foil": "DON!! Card (Gol.D.Roger) - Carrying On His Will Foil",
+        "docs/data/one_piece/missing_cards.json|https://bigbangshop.co.za/collections/one-piece-single-cards/products/sabo-120-sp-op13-120-carrying-on-his-will-foil": "Sabo (120) (OP13-120) - Carrying On His Will Foil",
+        "docs/data/one_piece/missing_cards.json|https://bigbangshop.co.za/collections/one-piece-single-cards/products/loki-op17-119-the-worlds-strongest-warriors-foil": "Loki (OP17-119) - The World's Strongest Warriors Foil",
+        "docs/data/one_piece/missing_cards.json|https://bigbangshop.co.za/collections/one-piece-single-cards/products/kaido-062-op17-062-the-worlds-strongest-warriors-foil": "Kaido (062) (OP17-062) - The World's Strongest Warriors Foil",
+        "docs/data/one_piece/missing_cards.json|https://bigbangshop.co.za/collections/one-piece-single-cards/products/charlotte-linlin-049-alternate-art-op17-049-the-worlds-strongest-warriors-foil": "Charlotte Linlin (049) (Alternate Art) (OP17-049) - The World's Strongest Warriors Foil",
+        "docs/data/one_piece/missing_cards.json|https://bigbangshop.co.za/collections/one-piece-single-cards/products/monkey-d-luffy-p-108-mini-case-set-vol-3-sunohara-artwork-p-108-one-piece-promotion-cards-foil": "Monkey.D.Luffy (P-108) (Mini Case Set Vol. 3 Sunohara Artwork) (P-108) - One Piece Promotion Cards Foil",
+        "docs/data/one_piece/missing_cards.json|https://bigbangshop.co.za/collections/one-piece-single-cards/products/monkey-d-luffy-p-108-mini-case-set-vol-3-ryuda-artwork-p-108-one-piece-promotion-cards-foil": "Monkey.D.Luffy (P-108) (Mini Case Set Vol. 3 Ryuda Artwork) (P-108) - One Piece Promotion Cards Foil",
+        "docs/data/one_piece/missing_cards.json|https://bigbangshop.co.za/collections/one-piece-single-cards/products/edward-newgate-005-alternate-art-op17-005-the-worlds-strongest-warriors-foil": "Edward.Newgate (005) (Alternate Art) (OP17-005) - The World's Strongest Warriors Foil",
+        "docs/data/one_piece/missing_cards.json|https://bigbangshop.co.za/collections/one-piece-single-cards/products/jewelry-bonney-108-op13-108-carrying-on-his-will-foil": "Jewelry Bonney (108) (OP13-108) - Carrying On His Will Foil"
       },
-      "removed": {},
+      "removed": {
+        "docs/data/one_piece/missing_cards.json|https://bigbangshop.co.za/collections/one-piece-single-cards/products/franky-034-op18-034-the-dominance-of-god-foil": "Franky (034) (OP18-034) - The Dominance of God Foil",
+        "docs/data/one_piece/missing_cards.json|https://bigbangshop.co.za/collections/one-piece-single-cards/products/iceburg-alternate-art-op18-061-the-dominance-of-god-foil": "Iceburg (Alternate Art) (OP18-061) - The Dominance of God Foil"
+      },
       "updated": {
         "docs/data/one_piece/missing_cards.json|https://bigbangshop.co.za/collections/one-piece-single-cards/products/merry-go-one-piece-promotion-cards": "Merry Go [One Piece Promotion Cards]",
-        "docs/data/one_piece/missing_cards.json|https://bigbangshop.co.za/collections/one-piece-single-cards/products/yamato-op17-074-the-worlds-strongest-warriors-foil": "Yamato (OP17-074) - The World's Strongest Warriors Foil"
+        "docs/data/one_piece/missing_cards.json|https://bigbangshop.co.za/collections/one-piece-single-cards/products/yamato-op17-074-the-worlds-strongest-warriors-foil": "Yamato (OP17-074) - The World's Strongest Warriors Foil",
+        "docs/data/one_piece/missing_cards.json|https://bigbangshop.co.za/collections/one-piece-single-cards/products/kouzuki-hiyori-alternate-art-premium-booster-the-best": "Kouzuki Hiyori (Alternate Art) [Premium Booster -The Best-]",
+        "docs/data/one_piece/missing_cards.json|https://bigbangshop.co.za/collections/one-piece-single-cards/products/franky-034-alternate-art-op18-034-the-dominance-of-god-foil": "Franky (034) (Alternate Art) (OP18-034) - The Dominance of God Foil",
+        "docs/data/one_piece/missing_cards.json|https://bigbangshop.co.za/collections/one-piece-single-cards/products/monkey-d-luffy-eb02-061-reprint-premium-booster-the-best-vol-2": "Monkey.D.Luffy (EB02-061) (Reprint) [Premium Booster -The Best- Vol. 2]"
       }
     },
     "one-piece/collectiverse": {
       "label": "Collectiverse",
-      "runs": 1,
+      "runs": 2,
       "item_count": 1,
       "added": {},
       "removed": {},
@@ -30,7 +55,7 @@
     },
     "one-piece/geekhaven": {
       "label": "Geek Haven",
-      "runs": 1,
+      "runs": 2,
       "item_count": 0,
       "added": {},
       "removed": {},
@@ -38,7 +63,7 @@
     },
     "one-piece/knightly": {
       "label": "Knightly Gaming",
-      "runs": 1,
+      "runs": 2,
       "item_count": 31,
       "added": {},
       "removed": {},
@@ -56,7 +81,7 @@
     },
     "one-piece/tanuki": {
       "label": "Tanuki Games",
-      "runs": 1,
+      "runs": 2,
       "item_count": 2,
       "added": {},
       "removed": {},
@@ -64,7 +89,7 @@
     },
     "one-piece/products": {
       "label": "Official products",
-      "runs": 1,
+      "runs": 2,
       "item_count": 194,
       "added": {},
       "removed": {},
