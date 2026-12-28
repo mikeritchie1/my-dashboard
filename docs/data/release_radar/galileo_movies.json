@@ -3,37 +3,8 @@
   "theatre": "The Galileo Open Air Cinema",
   "items": [
     {
-      "title": "Pretty Woman",
-      "detail_title": "Pretty Woman",
-      "url": "https://thegalileo.co.za/movie/pretty-woman-2/",
-      "source": "The Galileo Open Air Cinema",
-      "status": "open_air_cinema",
-      "status_label": "Open air cinema",
-      "release_date": "2026-12-27",
-      "event_date_text": "27 December 2026",
-      "day": "Sunday",
-      "venue": "Nederburg Wine Farm",
-      "doors_open": "17h00",
-      "movie_starts": "20h30",
-      "cinema_type": "PICNIC",
-      "age_restriction": "13",
-      "run_time": "1h59",
-      "runtime_minutes": "119",
-      "genre": "Comedy , Drama , Rom-Com , Romance",
-      "genres": [
-        "Comedy , Drama , Rom-Com , Romance"
-      ],
-      "overview": "Pretty Woman is a 1990 romantic comedy film. Rich corporate raider from New York (Richard Gere) needs an escort for some social events, and hires a beautiful prostitute (Julia Roberts)… only to fall in love.",
-      "synopsis": "Pretty Woman is a 1990 romantic comedy film. Rich corporate raider from New York (Richard Gere) needs an escort for some social events, and hires a beautiful prostitute (Julia Roberts)… only to fall in love.",
-      "image": "https://thegalileo.co.za/wp-content/uploads/2023/09/The-Galileo-Open-Air-Cinema-Movie-Pretty-Woman-687x1030.webp",
-      "poster_url": "https://thegalileo.co.za/wp-content/uploads/2023/09/The-Galileo-Open-Air-Cinema-Movie-Pretty-Woman-687x1030.webp",
-      "trailer_url": "https://www.youtube.com/watch?v=2EBAVoN8L_U&t=33s",
-      "book_url": "https://www.webtickets.co.za/galileo-lineup",
-      "location_label": "Playing at Nederburg Wine Farm"
-    },
-    {
-      "title": "E.T.",
-      "detail_title": "E.T.",
+      "title": "E.T. – CANCELLED",
+      "detail_title": "E.T. – CANCELLED",
       "url": "https://thegalileo.co.za/movie/e-t/",
       "source": "The Galileo Open Air Cinema",
       "status": "open_air_cinema",
@@ -90,8 +61,8 @@
       "location_label": "Playing at Kirstenbosch Garden"
     },
     {
-      "title": "Mamma Mia!",
-      "detail_title": "Mamma Mia!",
+      "title": "Mamma Mia! – SOLD OUT",
+      "detail_title": "Mamma Mia! – SOLD OUT",
       "url": "https://thegalileo.co.za/movie/mamma-mia/",
       "source": "The Galileo Open Air Cinema",
       "status": "open_air_cinema",
@@ -289,6 +260,35 @@
       "image": "https://thegalileo.co.za/wp-content/uploads/2026/09/Zootopia-2-1-687x1030.webp",
       "poster_url": "https://thegalileo.co.za/wp-content/uploads/2026/09/Zootopia-2-1-687x1030.webp",
       "trailer_url": "https://www.youtube.com/watch?v=BjkIOU5PhyQ",
+      "book_url": "https://www.webtickets.co.za/galileo-lineup",
+      "location_label": "Playing at Kirstenbosch Garden"
+    },
+    {
+      "title": "Shawshank Redemption",
+      "detail_title": "Shawshank Redemption",
+      "url": "https://thegalileo.co.za/movie/shawshank-redemption/",
+      "source": "The Galileo Open Air Cinema",
+      "status": "open_air_cinema",
+      "status_label": "Open air cinema",
+      "release_date": "2027-01-07",
+      "event_date_text": "7 January 2027",
+      "day": "Thursday",
+      "venue": "Kirstenbosch Garden",
+      "doors_open": "18h00",
+      "movie_starts": "20h30",
+      "cinema_type": "PICNIC",
+      "age_restriction": "16 L V",
+      "run_time": "2h22",
+      "runtime_minutes": "142",
+      "genre": "Crime , Drama",
+      "genres": [
+        "Crime , Drama"
+      ],
+      "overview": "The Shawshank Redemption is a 1994 classic drama based on Stephen King’s novella. It follows Andy Dufresne (Tim Robbins), a banker sentenced to life in Shawshank prison despite claiming his innocence. Over the years, he forms an enduring friendship with fellow inmate Red (Morgan Freeman) in a powerful story of hope, resilience and friendship.",
+      "synopsis": "The Shawshank Redemption is a 1994 classic drama based on Stephen King’s novella. It follows Andy Dufresne (Tim Robbins), a banker sentenced to life in Shawshank prison despite claiming his innocence. Over the years, he forms an enduring friendship with fellow inmate Red (Morgan Freeman) in a powerful story of hope, resilience and friendship.",
+      "image": "https://thegalileo.co.za/wp-content/uploads/2023/09/The-Galileo-Open-Air-Cinema-Movie-Shawshank-Redemption-687x1030.webp",
+      "poster_url": "https://thegalileo.co.za/wp-content/uploads/2023/09/The-Galileo-Open-Air-Cinema-Movie-Shawshank-Redemption-687x1030.webp",
+      "trailer_url": "https://www.youtube.com/watch?v=PLl99DlL6b4&t=39s",
       "book_url": "https://www.webtickets.co.za/galileo-lineup",
       "location_label": "Playing at Kirstenbosch Garden"
     }

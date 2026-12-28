@@ -1,161 +1,5 @@
 [
   {
-    "title": "Sunset Social — The Summer Rooftop Affair",
-    "start": "2026-12-27T14:00:00+02:00",
-    "end": "2026-12-28T00:00:00+02:00",
-    "venue": "Rooftop on Bree",
-    "locality": "Cape Town",
-    "region": "Western Cape",
-    "address": "170 Bree Street, , Cape Town City Centre, 8000, Cape Town, Western Cape, South Africa",
-    "price": 0.0,
-    "currency": "",
-    "image": "https://images.quicket.co.za/1011060_247_247.jpeg",
-    "url": "https://www.quicket.co.za/events/403989-sunset-social-the-summer-rooftop-affair/",
-    "categories": [
-      "outdoors",
-      "date-night"
-    ],
-    "location_key": "170 Bree Street, , Cape Town City Centre, 8000, Cape Town, Western Cape, South Africa",
-    "missing_location": false,
-    "place_key": "",
-    "missing_place": true
-  },
-  {
-    "title": "SO RNB - The Last Rodeo",
-    "start": "2026-12-27T14:00:00+02:00",
-    "end": "2026-12-27T22:00:00+02:00",
-    "venue": "Tiger's Milk Kloof Street",
-    "locality": "Cape Town",
-    "region": "Western Cape",
-    "address": "55 Kloof Street, , Gardens, 8001, Cape Town, Western Cape, South Africa",
-    "price": 0.0,
-    "currency": "",
-    "image": "https://images.quicket.co.za/1037733_247_247.jpeg",
-    "url": "https://www.quicket.co.za/events/412617-so-rnb-the-last-rodeo/",
-    "categories": [],
-    "location_key": "Tiger's Milk Kloof Street",
-    "missing_location": false,
-    "place_key": "",
-    "missing_place": true
-  },
-  {
-    "title": "Grxxvy Escape - Cape Town",
-    "start": "2026-12-27T14:00:00+02:00",
-    "end": "2026-12-28T01:00:00+02:00",
-    "venue": "Black River Park",
-    "locality": "Cape Town",
-    "region": "Western Cape",
-    "address": "2 Fir St, Observatory, Cape Town, 7925, Cape Town, Western Cape, South Africa",
-    "price": 0.0,
-    "currency": "",
-    "image": "https://images.quicket.co.za/1016947_247_247.jpeg",
-    "url": "https://www.quicket.co.za/events/354300-grxxvy-escape-cape-town/",
-    "categories": [
-      "outdoors"
-    ],
-    "location_key": "2 Fir St, Observatory, Cape Town, 7925, Cape Town, Western Cape, South Africa",
-    "missing_location": false,
-    "place_key": "",
-    "missing_place": true
-  },
-  {
-    "title": "Springbok Nude Girls Live at the Brass Bell",
-    "start": "2026-12-27T15:00:00+02:00",
-    "end": "2026-12-27T19:00:00+02:00",
-    "venue": "Brass Bell Kalk Bay",
-    "locality": "Cape Town",
-    "region": "Western Cape",
-    "address": "Main Road, Kalk Bay, 7990, Cape Town, Western Cape, South Africa",
-    "price": 0.0,
-    "currency": "",
-    "image": "https://images.quicket.co.za/1021830_247_247.png",
-    "url": "https://www.quicket.co.za/events/408189-springbok-nude-girls-live-at-the-brass-bell/",
-    "categories": [],
-    "location_key": "Brass Bell Kalk Bay",
-    "missing_location": false,
-    "place_key": "",
-    "missing_place": true
-  },
-  {
-    "title": "Sunday Afternoon: Koesisters & Jazz with Genevieve Benny and Allou April",
-    "start": "2026-12-27T15:00:00+02:00",
-    "end": "2026-12-27T17:00:00+02:00",
-    "venue": "Transatlantic Jazz Exchange",
-    "locality": "Cape Town",
-    "region": "Western Cape",
-    "address": "7 Fenton Road, Salt River, 7925, Cape Town, Western Cape, South Africa",
-    "price": 0.0,
-    "currency": "",
-    "image": "https://images.quicket.co.za/1037765_247_247.png",
-    "url": "https://www.quicket.co.za/events/412638-sunday-afternoon-koesisters-jazz-with-genevieve-benny-and-allou-april/",
-    "categories": [],
-    "location_key": "7 Fenton Road, Salt River, 7925, Cape Town, Western Cape, South Africa",
-    "missing_location": false,
-    "place_key": "",
-    "missing_place": true
-  },
-  {
-    "title": "Ballyhoo’s 50 Years Celebration Tour - A Golden Circle Concert",
-    "start": "2026-12-27T16:30:00+02:00",
-    "end": "2026-12-27T20:00:00+02:00",
-    "venue": "Cafe Roux",
-    "locality": "Cape Town",
-    "region": "Western Cape",
-    "address": "Chapmans Peak Dr , Noordhoek, 7979, Cape Town, Western Cape, South Africa",
-    "price": 0.0,
-    "currency": "",
-    "image": "https://images.quicket.co.za/0946290_247_247.jpeg",
-    "url": "https://www.quicket.co.za/events/384442-ballyhoos-50-years-celebration-tour-a-golden-circle-concert/",
-    "categories": [
-      "music"
-    ],
-    "location_key": "Cafe Roux",
-    "missing_location": false,
-    "place_key": "",
-    "missing_place": true
-  },
-  {
-    "title": "Azio Clutch live a Chilli Bar",
-    "start": "2026-12-27T19:00:00+02:00",
-    "end": "2026-12-28T02:00:00+02:00",
-    "venue": "The Chilli Bar",
-    "locality": "Cape Town",
-    "region": "Western Cape",
-    "address": "5 Victoria Road, , Plumstead, 7800, Cape Town, Western Cape, South Africa",
-    "price": 0.0,
-    "currency": "",
-    "image": "https://images.quicket.co.za/1035258_247_247.jpeg",
-    "url": "https://www.quicket.co.za/events/412132-azio-clutch-live-a-chilli-bar/",
-    "categories": [
-      "bar"
-    ],
-    "location_key": "5 Victoria Road, , Plumstead, 7800, Cape Town, Western Cape, South Africa",
-    "missing_location": false,
-    "place_key": "",
-    "missing_place": true
-  },
-  {
-    "title": "Soke: Celebrate Africa | CPT | 28 December 2026",
-    "start": "2026-12-28T14:00:00+02:00",
-    "end": "2026-12-28T22:00:00+02:00",
-    "venue": "The Terrace Rooftop",
-    "locality": "Cape Town",
-    "region": "Western Cape",
-    "address": "Kremer Road 12, Salt River, 7925, Cape Town, Western Cape, South Africa",
-    "price": 0.0,
-    "currency": "",
-    "image": "https://images.quicket.co.za/1004190_247_247.jpeg",
-    "url": "https://www.quicket.co.za/events/402788-soke-celebrate-africa-cpt-28-december-2026/",
-    "categories": [
-      "sports",
-      "date-night"
-    ],
-    "location_key": "Kremer Road 12, Salt River, 7925, Cape Town, Western Cape, South Africa",
-    "missing_location": false,
-    "place_key": "",
-    "missing_place": true
-  },
-  {
     "title": "Jesse Clegg - A Summer Outdoor Concert",
     "start": "2026-12-28T16:30:00+02:00",
     "end": "2026-12-28T20:00:00+02:00",
@@ -254,27 +98,6 @@
     "missing_place": true
   },
   {
-    "title": "The block party - cape town",
-    "start": "2026-12-29T14:00:00+02:00",
-    "end": "2026-12-30T00:00:00+02:00",
-    "venue": "9 Albertus St",
-    "locality": "Cape Town",
-    "region": "Western Cape",
-    "address": "9 Albertus Street, District Six, 7925, Cape Town, Western Cape, South Africa",
-    "price": 0.0,
-    "currency": "",
-    "image": "https://images.quicket.co.za/1012875_247_247.jpeg",
-    "url": "https://www.quicket.co.za/events/405806-the-block-party-cape-town/",
-    "categories": [
-      "club",
-      "art"
-    ],
-    "location_key": "9 Albertus Street, District Six, 7925, Cape Town, Western Cape, South Africa",
-    "missing_location": false,
-    "place_key": "",
-    "missing_place": true
-  },
-  {
     "title": "90s Block Party",
     "start": "2026-12-29T14:00:00+02:00",
     "end": "2026-12-30T00:00:00+02:00",
@@ -291,6 +114,27 @@
       "art"
     ],
     "location_key": "Hotel Sky Cape Town",
+    "missing_location": false,
+    "place_key": "",
+    "missing_place": true
+  },
+  {
+    "title": "The block party - cape town",
+    "start": "2026-12-29T14:00:00+02:00",
+    "end": "2026-12-30T00:00:00+02:00",
+    "venue": "9 Albertus St",
+    "locality": "Cape Town",
+    "region": "Western Cape",
+    "address": "9 Albertus Street, District Six, 7925, Cape Town, Western Cape, South Africa",
+    "price": 0.0,
+    "currency": "",
+    "image": "https://images.quicket.co.za/1012875_247_247.jpeg",
+    "url": "https://www.quicket.co.za/events/405806-the-block-party-cape-town/",
+    "categories": [
+      "club",
+      "art"
+    ],
+    "location_key": "9 Albertus Street, District Six, 7925, Cape Town, Western Cape, South Africa",
     "missing_location": false,
     "place_key": "",
     "missing_place": true
@@ -406,6 +250,26 @@
     "missing_place": true
   },
   {
+    "title": "COOLER-BOX KARAOKE NIGHT  AND LIVE MUSIC EVENT - ICE- CHEST # JOURNEY TO CITY HALL 301226",
+    "start": "2026-12-30T19:00:00+02:00",
+    "end": "2026-12-31T00:00:00+02:00",
+    "venue": "Cape Town City Hall",
+    "locality": "Cape Town",
+    "region": "Western Cape",
+    "address": "Darling Street, , CBD, 8001, Cape Town, Western Cape, South Africa",
+    "price": 0.0,
+    "currency": "",
+    "image": "https://images.quicket.co.za/0903441_247_247.jpeg",
+    "url": "https://www.quicket.co.za/events/365180-cooler-box-karaoke-night-and-live-music-event-ice-chest-journey-to-city-hall-30/",
+    "categories": [
+      "music"
+    ],
+    "location_key": "Cape Town City Hall",
+    "missing_location": false,
+    "place_key": "",
+    "missing_place": true
+  },
+  {
     "title": "LITTLE FOREST NYE FESTIVAL 2026",
     "start": "2026-12-31T10:00:00+02:00",
     "end": "2027-01-02T16:00:00+02:00",
@@ -441,7 +305,7 @@
       "club",
       "art"
     ],
-    "location_key": "19 Atlantic Rd",
+    "location_key": "19 Atlantic Road, , Muizenberg, 7950, Cape Town, Western Cape, South Africa",
     "missing_location": false,
     "place_key": "",
     "missing_place": true
@@ -1254,7 +1118,7 @@
     "address": "50 Hout Street, , Cape Town City Centre, 8000, Cape Town, Western Cape, South Africa",
     "price": 0.0,
     "currency": "",
-    "image": "https://images.quicket.co.za/Q12_247_247.jpg",
+    "image": "https://images.quicket.co.za/Q13_247_247.jpg",
     "url": "https://www.quicket.co.za/events/411621-the-saints-techno-rebels-biblio-8-january-3-dance-floors-black-dress-code-book/",
     "categories": [
       "dj"
@@ -1414,7 +1278,7 @@
     "image": "https://images.quicket.co.za/1032435_247_247.png",
     "url": "https://www.quicket.co.za/events/410346-southern-crossroads/",
     "categories": [],
-    "location_key": "Reload Flamingo Square Centre",
+    "location_key": "Study Street, , Table View, 7441, Cape Town, Western Cape, South Africa",
     "missing_location": false,
     "place_key": "",
     "missing_place": true
@@ -1648,7 +1512,7 @@
     "address": "13 Prestwich Street, , Cape Town City Centre, 8000, Cape Town, Western Cape, South Africa",
     "price": 0.0,
     "currency": "",
-    "image": "https://images.quicket.co.za/Q12_247_247.jpg",
+    "image": "https://images.quicket.co.za/Q9_247_247.jpg",
     "url": "https://www.quicket.co.za/events/413314-beyond-the-void/",
     "categories": [],
     "location_key": "13 Prestwich St",
@@ -1885,6 +1749,26 @@
     ],
     "location_key": "Lagoon Beach Hotel & Spa",
     "missing_location": false,
+    "place_key": "",
+    "missing_place": true
+  },
+  {
+    "title": "Coastal Forage Experience with Veld & Sea - 23 January",
+    "start": "2027-01-23T09:30:00+02:00",
+    "end": "2027-01-23T14:30:00+02:00",
+    "venue": "Scarborough Beach + Veld and Sea HQ, Cape Point",
+    "locality": "Cape Town",
+    "region": "Western Cape",
+    "address": "Plateau Road 7976, Cape Peninsula, 7976, Cape Town, Western Cape, South Africa",
+    "price": 0.0,
+    "currency": "",
+    "image": "https://images.quicket.co.za/0985385_247_247.jpeg",
+    "url": "https://www.quicket.co.za/events/396697-coastal-forage-experience-with-veld-sea-23-january/",
+    "categories": [
+      "outdoors"
+    ],
+    "location_key": "Scarborough Beach + Veld and Sea HQ, Cape Point",
+    "missing_location": true,
     "place_key": "",
     "missing_place": true
   },
@@ -2718,6 +2602,27 @@
     "missing_place": true
   },
   {
+    "title": "Northern Suburbs LGBT Pride Market & Art Exhibition - Saturda 20 Feb @ Art.B Gallery, Bellville",
+    "start": "2027-02-20T10:00:00+02:00",
+    "end": "2027-02-20T16:00:00+02:00",
+    "venue": "Art B Gallery",
+    "locality": "Cape Town",
+    "region": "Western Cape",
+    "address": "Carl Van Aswegen Street, , Bellville, 7530, Cape Town, Western Cape, South Africa",
+    "price": 0.0,
+    "currency": "",
+    "image": "https://images.quicket.co.za/1039830_247_247.jpeg",
+    "url": "https://www.quicket.co.za/events/413352-northern-suburbs-lgbt-pride-market-art-exhibition-saturda-20-feb-artb-gallery-b/",
+    "categories": [
+      "market",
+      "art"
+    ],
+    "location_key": "Art B Gallery",
+    "missing_location": true,
+    "place_key": "",
+    "missing_place": true
+  },
+  {
     "title": "Glutes & Glory Dance Edition",
     "start": "2027-02-20T10:30:00+02:00",
     "end": "2027-02-20T12:00:00+02:00",
@@ -2736,21 +2641,19 @@
     "missing_place": true
   },
   {
-    "title": "Come To Your Senses (The Experience)",
-    "start": "2027-02-20T18:45:00+02:00",
-    "end": "2027-02-20T21:00:00+02:00",
-    "venue": "Rainbow House",
+    "title": "Rewire 2027: Become the Person Who Follows Through",
+    "start": "2027-02-21T09:00:00+02:00",
+    "end": "2027-02-21T13:00:00+02:00",
+    "venue": "Three Little Birds Healing Centre",
     "locality": "Cape Town",
     "region": "Western Cape",
-    "address": "93 Station Road, Observatory, 7925, Cape Town, Western Cape, South Africa",
+    "address": "129 Murray Street, , Vierlanden, 7550, Cape Town, Western Cape, South Africa",
     "price": 0.0,
     "currency": "",
-    "image": "https://images.quicket.co.za/1013261_247_247.png",
-    "url": "https://www.quicket.co.za/events/404399-come-to-your-senses-the-experience/",
-    "categories": [
-      "dj"
-    ],
-    "location_key": "93 Station Road, Observatory, 7925, Cape Town, Western Cape, South Africa",
+    "image": "https://images.quicket.co.za/1039429_247_247.png",
+    "url": "https://www.quicket.co.za/events/407283-rewire-2027-become-the-person-who-follows-through/",
+    "categories": [],
+    "location_key": "Three Little Birds Healing Centre",
     "missing_location": false,
     "place_key": "",
     "missing_place": true
@@ -2981,6 +2884,26 @@
     "missing_place": true
   },
   {
+    "title": "TRAUMA RELEASE RETREAT",
+    "start": "2027-03-06T09:30:00+02:00",
+    "end": "2027-03-06T16:00:00+02:00",
+    "venue": "14 Martingale Ave",
+    "locality": "Cape Town",
+    "region": "Western Cape",
+    "address": "14 Martingale Avenue, Hout Bay, 7806, Cape Town, Western Cape, South Africa",
+    "price": 0.0,
+    "currency": "",
+    "image": "https://images.quicket.co.za/1028678_247_247.jpeg",
+    "url": "https://www.quicket.co.za/events/409039-trauma-release-retreat/",
+    "categories": [
+      "art"
+    ],
+    "location_key": "14 Martingale Avenue, Hout Bay, 7806, Cape Town, Western Cape, South Africa",
+    "missing_location": false,
+    "place_key": "",
+    "missing_place": true
+  },
+  {
     "title": "Makeup and Me Masterclass",
     "start": "2027-03-06T12:00:00+02:00",
     "end": "2027-03-06T15:00:00+02:00",
@@ -3109,6 +3032,24 @@
     "url": "https://www.quicket.co.za/events/405792-make-room-for-community/",
     "categories": [],
     "location_key": "72 Bree Street, , Cape Town City Centre, 8001, Cape Town, Western Cape, South Africa",
+    "missing_location": false,
+    "place_key": "",
+    "missing_place": true
+  },
+  {
+    "title": "Anacy LIVE! @ café Roux",
+    "start": "2027-03-18T18:00:00+02:00",
+    "end": "2027-03-18T21:30:00+02:00",
+    "venue": "Cafe Roux",
+    "locality": "Cape Town",
+    "region": "Western Cape",
+    "address": "Chapmans Peak Dr , Noordhoek, 7979, Cape Town, Western Cape, South Africa",
+    "price": 0.0,
+    "currency": "",
+    "image": "https://images.quicket.co.za/0991479_247_247.jpeg",
+    "url": "https://www.quicket.co.za/events/398685-anacy-live-caf-roux/",
+    "categories": [],
+    "location_key": "Cafe Roux",
     "missing_location": false,
     "place_key": "",
     "missing_place": true
@@ -3244,6 +3185,24 @@
     "missing_place": true
   },
   {
+    "title": "Cape Town Encounter Conference Junior High (Grade 7-9) 2027",
+    "start": "2027-07-13T09:00:00+02:00",
+    "end": "2027-07-14T21:00:00+02:00",
+    "venue": "Hillsong Church, Century City",
+    "locality": "Cape Town",
+    "region": "Western Cape",
+    "address": "1 Kinetic Way, , Century City, 7446, Cape Town, Western Cape, South Africa",
+    "price": 0.0,
+    "currency": "",
+    "image": "https://images.quicket.co.za/0951019_247_247.jpeg",
+    "url": "https://www.quicket.co.za/events/385725-cape-town-encounter-conference-junior-high-grade-7-9-2027/",
+    "categories": [],
+    "location_key": "Hillsong Church, Century City",
+    "missing_location": false,
+    "place_key": "",
+    "missing_place": true
+  },
+  {
     "title": "ARC Conference 2027",
     "start": "2027-09-01T09:00:00+02:00",
     "end": "2027-09-02T15:00:00+02:00",
@@ -3275,6 +3234,24 @@
     "url": "https://www.quicket.co.za/events/398419-humans-under-management-south-africa-2027/",
     "categories": [],
     "location_key": "Cape Town, South Africa",
+    "missing_location": false,
+    "place_key": "",
+    "missing_place": true
+  },
+  {
+    "title": "World Nutrition Summit 2027",
+    "start": "2027-10-07T08:00:00+02:00",
+    "end": "2027-10-09T18:30:00+02:00",
+    "venue": "Cape Town",
+    "locality": "Cape Town",
+    "region": "Western Cape",
+    "address": "Cape Town, South Africa, 8000, Cape Town, Western Cape, South Africa",
+    "price": 0.0,
+    "currency": "",
+    "image": "https://images.quicket.co.za/1030368_247_247.gif",
+    "url": "https://www.quicket.co.za/events/410649-world-nutrition-summit-2027/",
+    "categories": [],
+    "location_key": "Cape Town",
     "missing_location": false,
     "place_key": "",
     "missing_place": true
