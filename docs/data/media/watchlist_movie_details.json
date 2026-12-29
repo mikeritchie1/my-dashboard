@@ -9375,6 +9375,23 @@
     ],
     "trailer_url": "https://www.youtube.com/watch?v=GgLbDsUqV60"
   },
+  "movie:digger": {
+    "title": "Digger",
+    "media_type": "movie",
+    "runtime_minutes": null,
+    "genres": null,
+    "number_of_seasons": null,
+    "tmdb_url": null,
+    "actors": null,
+    "overview": null,
+    "trailer_url": null,
+    "rating": null,
+    "description": null,
+    "release_date": null,
+    "poster_url": null,
+    "directors": null,
+    "tmdb_id": null
+  },
   "movie:dirty rotten scoundrels": {
     "title": "Dirty Rotten Scoundrels",
     "media_type": "movie",
@@ -18155,6 +18172,23 @@
     "actors": null,
     "rating": null,
     "poster_url": null
+  },
+  "movie:the hunger games sunrise on the reaping": {
+    "title": "The Hunger Games: Sunrise on the Reaping",
+    "media_type": "movie",
+    "runtime_minutes": null,
+    "genres": null,
+    "number_of_seasons": null,
+    "tmdb_url": null,
+    "actors": null,
+    "overview": null,
+    "trailer_url": null,
+    "rating": null,
+    "description": null,
+    "release_date": null,
+    "poster_url": null,
+    "directors": null,
+    "tmdb_id": null
   },
   "movie:the hunger games the ballad of songbirds and snakes": {
     "title": "The Hunger Games: The Ballad of Songbirds and Snakes",

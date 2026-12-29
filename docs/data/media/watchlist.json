@@ -3,6 +3,10 @@
   "currently_watching": {
     "movies": [
       {
+        "title": "Digger",
+        "opinion": ""
+      },
+      {
         "title": "Ray Gunn",
         "opinion": ""
       },
@@ -1453,6 +1457,11 @@
           "type": "movie",
           "title": "Wildwood",
           "opinion": "Loved"
+        },
+        {
+          "type": "movie",
+          "title": "The Hunger Games: Sunrise on the Reaping",
+          "opinion": ""
         },
         {
           "type": "series",

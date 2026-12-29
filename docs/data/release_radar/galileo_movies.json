@@ -3,35 +3,6 @@
   "theatre": "The Galileo Open Air Cinema",
   "items": [
     {
-      "title": "E.T. – CANCELLED",
-      "detail_title": "E.T. – CANCELLED",
-      "url": "https://thegalileo.co.za/movie/e-t/",
-      "source": "The Galileo Open Air Cinema",
-      "status": "open_air_cinema",
-      "status_label": "Open air cinema",
-      "release_date": "2026-12-28",
-      "event_date_text": "28 December 2026",
-      "day": "Monday",
-      "venue": "Kirstenbosch Garden",
-      "doors_open": "18h00",
-      "movie_starts": "20h30",
-      "cinema_type": "PICNIC",
-      "age_restriction": "PG",
-      "run_time": "1h55",
-      "runtime_minutes": "115",
-      "genre": "Adventure , Family Friendly , Sci-Fi",
-      "genres": [
-        "Adventure , Family Friendly , Sci-Fi"
-      ],
-      "overview": "E.T. The Extra-Terrestrial is a 1982 sci-fi adventure classic directed by Steven Spielberg. It follows Elliott, a young boy who befriends an alien stranded on Earth and, with the help of his friends and family, sets out to help E.T. find his way home. A timeless adventure made for the big screen under the stars.",
-      "synopsis": "E.T. The Extra-Terrestrial is a 1982 sci-fi adventure classic directed by Steven Spielberg. It follows Elliott, a young boy who befriends an alien stranded on Earth and, with the help of his friends and family, sets out to help E.T. find his way home. A timeless adventure made for the big screen under the stars.",
-      "image": "https://thegalileo.co.za/wp-content/uploads/2023/09/The-Galileo-Open-Air-Cinema-Movie-ET-687x1030.webp",
-      "poster_url": "https://thegalileo.co.za/wp-content/uploads/2023/09/The-Galileo-Open-Air-Cinema-Movie-ET-687x1030.webp",
-      "trailer_url": "https://www.youtube.com/watch?v=qYAETtIIClk",
-      "book_url": "https://www.webtickets.co.za/galileo-lineup",
-      "location_label": "Playing at Kirstenbosch Garden"
-    },
-    {
       "title": "500 Days Of Summer",
       "detail_title": "500 Days Of Summer",
       "url": "https://thegalileo.co.za/movie/500-days-of-summer/",
@@ -289,6 +260,35 @@
       "image": "https://thegalileo.co.za/wp-content/uploads/2023/09/The-Galileo-Open-Air-Cinema-Movie-Shawshank-Redemption-687x1030.webp",
       "poster_url": "https://thegalileo.co.za/wp-content/uploads/2023/09/The-Galileo-Open-Air-Cinema-Movie-Shawshank-Redemption-687x1030.webp",
       "trailer_url": "https://www.youtube.com/watch?v=PLl99DlL6b4&t=39s",
+      "book_url": "https://www.webtickets.co.za/galileo-lineup",
+      "location_label": "Playing at Kirstenbosch Garden"
+    },
+    {
+      "title": "10 Things I Hate About You",
+      "detail_title": "10 Things I Hate About You",
+      "url": "https://thegalileo.co.za/movie/10-things-i-hate-about-you-2/",
+      "source": "The Galileo Open Air Cinema",
+      "status": "open_air_cinema",
+      "status_label": "Open air cinema",
+      "release_date": "2027-01-08",
+      "event_date_text": "8 January 2027",
+      "day": "Friday",
+      "venue": "Kirstenbosch Garden",
+      "doors_open": "18h00",
+      "movie_starts": "20h30",
+      "cinema_type": "PICNIC",
+      "age_restriction": "PG",
+      "run_time": "1h30",
+      "runtime_minutes": "90",
+      "genre": "Comedy , Rom-Com , Romance",
+      "genres": [
+        "Comedy , Rom-Com , Romance"
+      ],
+      "overview": "10 Things I Hate About You is a 1999 teen romantic comedy film. A high-school boy, Cameron, cannot date Bianca until her anti-social older sister, Kat, has a boyfriend. So, Cameron pays a mysterious boy, Patrick, to charm Kat.",
+      "synopsis": "10 Things I Hate About You is a 1999 teen romantic comedy film. A high-school boy, Cameron, cannot date Bianca until her anti-social older sister, Kat, has a boyfriend. So, Cameron pays a mysterious boy, Patrick, to charm Kat.",
+      "image": "https://thegalileo.co.za/wp-content/uploads/2024/04/The-Galileo-Open-Air-Cinema-Movie-10-things-687x1030.webp",
+      "poster_url": "https://thegalileo.co.za/wp-content/uploads/2024/04/The-Galileo-Open-Air-Cinema-Movie-10-things-687x1030.webp",
+      "trailer_url": "https://www.youtube.com/watch?v=Ax8qnxP2TWY",
       "book_url": "https://www.webtickets.co.za/galileo-lineup",
       "location_label": "Playing at Kirstenbosch Garden"
     }

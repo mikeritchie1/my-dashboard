@@ -2,9 +2,25 @@
   "source": "https://api.rawg.io/api/games",
   "new_releases": [
     {
+      "title": "The Rise Of The Slime King",
+      "url": "https://rawg.io/games/the-rise-of-the-slime-king",
+      "image": "https://media.rawg.io/media/screenshots/6ba/6bab710322436e02d0583d19fda0a376.jpg",
+      "release_date": "2026-12-25",
+      "rating": "0.0",
+      "platforms": "PC"
+    },
+    {
       "title": "Backrooms: Beyond the Walls",
       "url": "https://rawg.io/games/backrooms-beyond-the-walls",
       "image": "https://media.rawg.io/media/screenshots/e93/e935d54b17c37a18f6588365a12b6138.jpg",
+      "release_date": "2026-12-24",
+      "rating": "0.0",
+      "platforms": "PC"
+    },
+    {
+      "title": "Battle Toy Cars",
+      "url": "https://rawg.io/games/battle-toy-cars",
+      "image": "https://media.rawg.io/media/screenshots/f1e/f1eb02c5c099cdd55b3020de3f8bdb93.jpg",
       "release_date": "2026-12-24",
       "rating": "0.0",
       "platforms": "PC"
@@ -384,22 +400,6 @@
       "release_date": "2026-12-03",
       "rating": "0.0",
       "platforms": "PC"
-    },
-    {
-      "title": "Hope Timbre",
-      "url": "https://rawg.io/games/hope-timbre",
-      "image": "https://media.rawg.io/media/screenshots/592/5927d5b617b37f4efb2dcee6d71eeebc.jpg",
-      "release_date": "2026-12-03",
-      "rating": "0.0",
-      "platforms": ""
-    },
-    {
-      "title": "Rayman Legends Retold",
-      "url": "https://rawg.io/games/rayman-legends-retold",
-      "image": "https://media.rawg.io/media/games/ed9/ed92bdc98d563301e94ae3e9663e8107.jpg",
-      "release_date": "2026-12-03",
-      "rating": "0.0",
-      "platforms": "PC, PlayStation 5, Xbox Series S/X"
     }
   ],
   "coming_soon": [
