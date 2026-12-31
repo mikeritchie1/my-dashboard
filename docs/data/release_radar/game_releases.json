@@ -2,6 +2,14 @@
   "source": "https://api.rawg.io/api/games",
   "new_releases": [
     {
+      "title": "Prince of Persia: The Sands of Time Remake",
+      "url": "https://rawg.io/games/prince-of-persia-the-sands-of-time-remake",
+      "image": "https://media.rawg.io/media/games/b92/b92b55aeab9ed1777104f71f4b22a613.jpg",
+      "release_date": "2026-12-31",
+      "rating": "3.8",
+      "platforms": "PC, PlayStation 5, Xbox One, PlayStation 4"
+    },
+    {
       "title": "The Rise Of The Slime King",
       "url": "https://rawg.io/games/the-rise-of-the-slime-king",
       "image": "https://media.rawg.io/media/screenshots/6ba/6bab710322436e02d0583d19fda0a376.jpg",
@@ -392,25 +400,9 @@
       "release_date": "2026-12-03",
       "rating": "0.0",
       "platforms": "PC, PlayStation 5, Xbox Series S/X, Nintendo Switch"
-    },
-    {
-      "title": "First Touch",
-      "url": "https://rawg.io/games/first-touch",
-      "image": "https://media.rawg.io/media/screenshots/f32/f320cdfa1573620ade7855992f4534de.jpg",
-      "release_date": "2026-12-03",
-      "rating": "0.0",
-      "platforms": "PC"
     }
   ],
   "coming_soon": [
-    {
-      "title": "Prince of Persia: The Sands of Time Remake",
-      "url": "https://rawg.io/games/prince-of-persia-the-sands-of-time-remake",
-      "image": "https://media.rawg.io/media/games/b92/b92b55aeab9ed1777104f71f4b22a613.jpg",
-      "release_date": "2026-12-31",
-      "rating": "3.8",
-      "platforms": "PC, PlayStation 5, Xbox One, PlayStation 4"
-    },
     {
       "title": "ananta",
       "url": "https://rawg.io/games/ananta",
@@ -665,6 +657,14 @@
       "image": "https://media.rawg.io/media/screenshots/06f/06f914c132e93076fb6b4919b83357a0.jpg",
       "release_date": "2027-03-27",
       "rating": "0.0",
+      "platforms": "PC, PlayStation 5, Xbox Series S/X"
+    },
+    {
+      "title": "No Rest for the Wicked",
+      "url": "https://rawg.io/games/no-rest-for-the-wicked-2024",
+      "image": "https://media.rawg.io/media/games/209/209e902168fcde856bd22a1bda90013e.jpg",
+      "release_date": "2027-03-31",
+      "rating": "3.9",
       "platforms": "PC, PlayStation 5, Xbox Series S/X"
     }
   ]
