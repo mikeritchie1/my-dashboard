@@ -1,8 +1,8 @@
 {
   "source": "https://www.webtickets.co.za/v2/client.aspx?clientcode=labia",
   "window": {
-    "start_date": "2026-12-25",
-    "end_date": "2027-01-07",
+    "start_date": "2027-01-01",
+    "end_date": "2027-01-14",
     "days": 14
   },
   "listed_window": {
@@ -11,12 +11,12 @@
   },
   "weeks": [
     {
-      "start_date": "2026-12-25",
-      "end_date": "2026-12-31"
-    },
-    {
       "start_date": "2027-01-01",
       "end_date": "2027-01-07"
+    },
+    {
+      "start_date": "2027-01-08",
+      "end_date": "2027-01-14"
     }
   ],
   "items": []
